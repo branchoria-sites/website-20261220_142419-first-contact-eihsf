@@ -1,0 +1,113 @@
+{
+  "site_id": "l1-20261220-b-first-contact-hsf",
+  "status": "measured",
+  "pages_read": 5,
+  "pages_with_violations": 0,
+  "pages": [
+    {
+      "path": "First_contact_with_extraterrestria_b12e88.md",
+      "status": "clean",
+      "audit": {
+        "schema_version": 1,
+        "landmark_sequence": [],
+        "top_level_count": 0,
+        "landmark_evidence": [],
+        "violations": [
+          {
+            "code": "no_landmarks_found",
+            "detail": "no banner/main/contentinfo region found in page HTML",
+            "evidence_truncated": false
+          }
+        ],
+        "violation_count": 1,
+        "evidence_truncated": false,
+        "verdict": "landmark_order_violation"
+      },
+      "translated_from": "no_landmarks_found"
+    },
+    {
+      "path": "First_contact_with_extraterrestria_b12e88_alien_minds_cognition_b52a7e.md",
+      "status": "clean",
+      "audit": {
+        "schema_version": 1,
+        "landmark_sequence": [],
+        "top_level_count": 0,
+        "landmark_evidence": [],
+        "violations": [
+          {
+            "code": "no_landmarks_found",
+            "detail": "no banner/main/contentinfo region found in page HTML",
+            "evidence_truncated": false
+          }
+        ],
+        "violation_count": 1,
+        "evidence_truncated": false,
+        "verdict": "landmark_order_violation"
+      },
+      "translated_from": "no_landmarks_found"
+    },
+    {
+      "path": "First_contact_with_extraterrestria_b12e88_decoding_alien_signals_3f6dad.md",
+      "status": "clean",
+      "audit": {
+        "schema_version": 1,
+        "landmark_sequence": [],
+        "top_level_count": 0,
+        "landmark_evidence": [],
+        "violations": [
+          {
+            "code": "no_landmarks_found",
+            "detail": "no banner/main/contentinfo region found in page HTML",
+            "evidence_truncated": false
+          }
+        ],
+        "violation_count": 1,
+        "evidence_truncated": false,
+        "verdict": "landmark_order_violation"
+      },
+      "translated_from": "no_landmarks_found"
+    },
+    {
+      "path": "First_contact_with_extraterrestria_b12e88_index.md",
+      "status": "clean",
+      "audit": {
+        "schema_version": 1,
+        "landmark_sequence": [],
+        "top_level_count": 0,
+        "landmark_evidence": [],
+        "violations": [
+          {
+            "code": "no_landmarks_found",
+            "detail": "no banner/main/contentinfo region found in page HTML",
+            "evidence_truncated": false
+          }
+        ],
+        "violation_count": 1,
+        "evidence_truncated": false,
+        "verdict": "landmark_order_violation"
+      },
+      "translated_from": "no_landmarks_found"
+    },
+    {
+      "path": "First_contact_with_extraterrestria_b12e88_meti_reply_debate_78215f.md",
+      "status": "clean",
+      "audit": {
+        "schema_version": 1,
+        "landmark_sequence": [],
+        "top_level_count": 0,
+        "landmark_evidence": [],
+        "violations": [
+          {
+            "code": "no_landmarks_found",
+            "detail": "no banner/main/contentinfo region found in page HTML",
+            "evidence_truncated": false
+          }
+        ],
+        "violation_count": 1,
+        "evidence_truncated": false,
+        "verdict": "landmark_order_violation"
+      },
+      "translated_from": "no_landmarks_found"
+    }
+  ]
+}

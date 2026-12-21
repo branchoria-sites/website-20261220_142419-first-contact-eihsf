@@ -1,0 +1,1100 @@
+{
+  "generated_at_utc": "2026-12-21T00:24:55.894398Z",
+  "report_schema_version": 1,
+  "commerce_render_census": {
+    "schema_version": 1,
+    "monetization_available": true,
+    "lanes_configured": {
+      "amazon_further_reading": true,
+      "ebay_marketplace_block": true,
+      "ebay_image_cards": true,
+      "temu_budget_block": false,
+      "etsy_custom_block": false
+    },
+    "any_lane_configured": true,
+    "totals": {
+      "amazon_book_cards": 5,
+      "ebay_listing_cards": 5,
+      "affiliate_search_blocks": 0,
+      "cta_suppressed_blocks": 1
+    },
+    "total_rendered_commerce_units": 10,
+    "total_pages": 4,
+    "status": "ok",
+    "cta_gate": null,
+    "cta_gate_enabled": true,
+    "cta_suppression_reason_counts": {
+      "cta_not_page_intent": 1
+    }
+  },
+  "conclusion_quality": {
+    "schema_version": 3,
+    "records_received": 4,
+    "pages_measured": 4,
+    "pages_missing_metric": 0,
+    "pages_null_metric": 0,
+    "pages_typed_unmeasured": 0,
+    "pages_unextracted": 0,
+    "pages_invalid_metric": 0,
+    "pages_not_a_record": 0,
+    "pages_repeating_introduction": 0,
+    "pages_with_uncertainty_marked": 0,
+    "flags_counted_over": "pages_measured",
+    "pages_uncertainty_unmeasured": 0,
+    "pages_repetition_unmeasured": 0,
+    "median_intro_conclusion_jaccard": 0.037,
+    "repetition_bound": 0.3,
+    "authority": "none \u2014 measurement only; never review/merge/provider authority"
+  },
+  "evidence_table_opportunities": {
+    "schema_version": 1,
+    "records_received": 4,
+    "pages_measured": 4,
+    "pages_not_a_record": 0,
+    "counters_unreadable": 0,
+    "pages_with_candidates": 0,
+    "total_candidate_regions": 0,
+    "top_pages": [],
+    "top_pages_total": 0,
+    "top_pages_truncated": 0,
+    "authority": "none \u2014 measurement only; never review/merge/provider authority"
+  },
+  "source_conflict_handling": {
+    "schema_version": 1,
+    "records_received": 4,
+    "pages_measured": 4,
+    "pages_not_a_record": 0,
+    "counters_unreadable": 0,
+    "pages_with_conflict_signals": 3,
+    "pages_with_unattributed_signals": 3,
+    "total_conflict_signal_sentences": 13,
+    "total_uncertainty_marked_sentences": 3,
+    "total_unattributed_conflict_sentences": 11,
+    "total_attributed_conflict_sentences": 2,
+    "total_sentences_below_floor": 301,
+    "total_conflict_signals_below_floor": 1,
+    "total_markup_spans_removed": 2804,
+    "total_markup_chars_removed": 140535,
+    "total_surface_chars_removed": 211852,
+    "total_source_labels_outside_conflict_sentences": 1,
+    "worst_pages": [
+      {
+        "basename": "First_contact_with_extraterrestria_b12e88_meti_reply_debate_78215f",
+        "permalink": "/should-we-answer/",
+        "unattributed": 6,
+        "signals": 8
+      },
+      {
+        "basename": "First_contact_with_extraterrestria_b12e88",
+        "permalink": "/first-contact-with-extraterrestrial/",
+        "unattributed": 3,
+        "signals": 3
+      },
+      {
+        "basename": "First_contact_with_extraterrestria_b12e88_alien_minds_cognition_b52a7e",
+        "permalink": "/what-if-the-alien-isnt-a-person-at-all/",
+        "unattributed": 2,
+        "signals": 2
+      }
+    ],
+    "worst_pages_total": 3,
+    "worst_pages_truncated": 0,
+    "authority": "none \u2014 measurement only; never review/merge/provider authority"
+  },
+  "monetisation_density": {
+    "schema_version": 1,
+    "status": "pages_flagged",
+    "measured_pages": 4,
+    "total_commercial_units": 5,
+    "unit_definition": "marked_elements",
+    "site_median_density_per_1k": 0.1355,
+    "site_relative_prong_status": "applied",
+    "site_relative_prong_applied": true,
+    "site_relative_prong_unavailable": false,
+    "site_relative_prong_unavailable_reason": null,
+    "thresholds": {
+      "informational_absolute_floor_per_1k": 8.0,
+      "informational_site_multiple": 4.0,
+      "buyer_backstop_ceiling_per_1k": 24.0,
+      "buyer_site_multiple": 10.0,
+      "min_body_words": 1200,
+      "short_page_units": 2,
+      "evidence": "fleet corpus census 2026-09-17: healthy medians 1.17-1.92 units/1k words, densest healthy page 2.79, unitful pages all >= ~2800 words, pages < 1200 words render zero units; calibrated under the family-summing numerator (one eBay card counted as two marker units) and the markup-token word_count denominator, not recalibrated for marked elements over visible words"
+    },
+    "role_counts": {
+      "informational": 4
+    },
+    "verdict_counts": {
+      "dominated": 1,
+      "ok": 3
+    },
+    "trust_surface_clause_unavailable": false,
+    "thin_page_clause_not_evaluated": 0,
+    "malformed_numeric_pages": 0,
+    "measurement_counts": {
+      "measured_clear": 4,
+      "unmeasured": 0
+    },
+    "flagged_reasons": {
+      "site_relative": 1
+    },
+    "flagged_pages": [
+      {
+        "basename": "First_contact_with_extraterrestria_b12e88",
+        "permalink": "/first-contact-with-extraterrestrial/",
+        "role": "informational",
+        "units": 4,
+        "word_count": 4782,
+        "density_per_1k": 0.836,
+        "verdict": "dominated",
+        "reason": "site_relative",
+        "word_count_basis": "commercial_word_count",
+        "measurement": "measured_clear",
+        "measurement_reason": "",
+        "malformed_numeric_fields": [],
+        "thin_page_clause": "evaluated"
+      }
+    ],
+    "flagged_total": 1,
+    "authority": "none \u2014 measurement and verdict only; never review/merge/provider authority"
+  },
+  "settings": {
+    "enable_page_quality_telemetry": true,
+    "enable_format_sensitive_cleanup": false,
+    "enable_content_list_enhancements": true,
+    "content_list_enhancement_max_blocks": 6,
+    "enable_content_callout_enhancements": true,
+    "content_callout_enhancement_max_blocks": 3,
+    "enable_content_takeaway_enhancement": true,
+    "enable_mojibake_repair": true,
+    "internal_link_scope": "root_branch",
+    "internal_link_max_per_page": 8,
+    "internal_link_max_per_paragraph": 2,
+    "enable_inline_related_reports_panel": true,
+    "related_reports_panel_max_items": 5,
+    "hide_flagged_pages_from_nav": true,
+    "nav_hide_prompt_leak_threshold": 1,
+    "nav_hide_mojibake_threshold": 1,
+    "nav_hide_structured_output_threshold": 1,
+    "quality_report_max_issue_samples": 5
+  },
+  "gates": {
+    "PHX_STAGE3_BUYER_GUIDE_CRITERIA_GATE": {
+      "raw": "",
+      "set": false,
+      "active": true,
+      "rule": "env_flag_truthy_set",
+      "decision_bound": "import_time"
+    },
+    "PHX_STAGE3_CITATION_RELEVANCE_GATE": {
+      "raw": "",
+      "set": false,
+      "active": true,
+      "rule": "disable_trio",
+      "decision_bound": "call_time"
+    },
+    "PHX_STAGE3_CLAIM_COVERAGE_GATE": {
+      "raw": "",
+      "set": false,
+      "active": true,
+      "rule": "disable_trio",
+      "decision_bound": "call_time"
+    },
+    "PHX_STAGE3_DATE_CLAIM_GATE": {
+      "raw": "",
+      "set": false,
+      "active": false,
+      "rule": "disable_trio_default_off",
+      "decision_bound": "call_time"
+    },
+    "PHX_STAGE3_ENDNOTE_DATE_CONFLICT_GATE": {
+      "raw": "",
+      "set": false,
+      "active": false,
+      "rule": "disable_trio_default_off",
+      "decision_bound": "call_time"
+    },
+    "PHX_STAGE3_ENTITY_CONSISTENCY_GATE": {
+      "raw": "",
+      "set": false,
+      "active": true,
+      "rule": "disable_trio",
+      "decision_bound": "call_time"
+    },
+    "PHX_STAGE3_UNIT_CONVERSION_GATE": {
+      "raw": "",
+      "set": false,
+      "active": false,
+      "rule": "disable_trio_default_off",
+      "decision_bound": "call_time"
+    }
+  },
+  "summary": {
+    "total_pages": 4,
+    "pages_needing_review": 0,
+    "total_entity_encoded_liquid_hits": 0,
+    "pages_hidden_from_navigation": 0,
+    "average_word_count": 3748,
+    "median_readability_grade": 327.0857552786013,
+    "pages_with_endnotes_heading": 4,
+    "pages_with_structured_content_panels": 0,
+    "total_content_enhancement_panels": 0,
+    "total_content_callout_panels": 0,
+    "pages_with_takeaway_panels": 0,
+    "pages_with_three_infographics": 4,
+    "pages_with_overview_images": 4,
+    "pages_with_amazon_book_cards": 2,
+    "total_amazon_book_cards": 5,
+    "untracked_book_cards_suppressed": 0,
+    "pages_with_ebay_listing_cards": 2,
+    "total_ebay_listing_cards": 5,
+    "pages_with_affiliate_search_blocks": 0,
+    "total_affiliate_search_blocks": 0,
+    "average_inline_internal_links_per_page": 2.0,
+    "total_inline_internal_links": 8,
+    "total_internal_link_opportunities": 4,
+    "total_internal_link_unselected_matches": 0,
+    "total_internal_link_duplicate_target_matches": 1,
+    "internal_link_opportunity_utilization": 2.0,
+    "pages_with_internal_link_opportunities": 4,
+    "pages_with_internal_link_opportunities_but_no_inline_links": 0,
+    "average_internal_linked_targets_per_page": 1.0,
+    "pages_hitting_internal_link_page_cap": 0,
+    "pages_hitting_internal_link_paragraph_cap": 0,
+    "pages_with_related_reports_panel": 4,
+    "total_related_report_entries": 16,
+    "total_prompt_leak_hits": 0,
+    "total_mojibake_hits": 0,
+    "total_structured_output_hits": 0,
+    "total_broken_citation_artifact_hits": 0,
+    "total_inline_citation_domain_fallbacks": 0,
+    "total_unresolved_plain_citation_hits": 0,
+    "total_placeholder_citation_hits": 0,
+    "total_malformed_heading_artifact_hits": 0,
+    "total_suspicious_markdown_link_boundary_hits": 0,
+    "total_embed_integrity_hits": 0,
+    "total_doi_destination_whitespace_split_hits": 0,
+    "total_doi_destination_glued_suffix_hits": 0,
+    "total_doi_destination_malformed_token_hits": 0,
+    "total_doi_destinations_skipped": 0,
+    "pages_with_doi_destination_defects": 0,
+    "doi_destinations_checked": 1,
+    "total_selected_youtube_videos": 0,
+    "total_youtube_fallbacks": 0,
+    "pages_with_youtube_fallbacks": 0,
+    "total_duplicate_parent_content_hits": 0
+  },
+  "pages": [
+    {
+      "basename": "First_contact_with_extraterrestria_b12e88",
+      "title": "How Would Humanity Handle First Contact With an Alien Mind?",
+      "permalink": "/first-contact-with-extraterrestrial/",
+      "word_count": 4782,
+      "word_count_source": "joined_page_body_lines_visible_text",
+      "word_count_input_sha256": "0e75f6f3f0beb016f79d71bfc9a084ef2d17ae093275aef6dc90dcefabe59267",
+      "char_count": 107050,
+      "readability_grade": 326.99918483543195,
+      "line_count": 115,
+      "heading_count": 9,
+      "h2_count": 9,
+      "h3_count": 0,
+      "endnote_heading_count": 1,
+      "footnote_definition_count": 0,
+      "numbered_endnote_count": 38,
+      "url_count": 287,
+      "youtube_embed_count": 0,
+      "content_enhancement_panel_count": 0,
+      "content_callout_panel_count": 0,
+      "takeaway_panel_count": 0,
+      "infographic_count": 3,
+      "overview_image_count": 1,
+      "amazon_book_card_count": 4,
+      "untracked_book_cards_suppressed": 0,
+      "ebay_listing_card_count": 4,
+      "affiliate_search_block_count": 0,
+      "conclusion_sentence_count": 84,
+      "conclusion_repeats_introduction": false,
+      "conclusion_intro_jaccard": 0.035,
+      "conclusion_synthesis_marked": false,
+      "conclusion_uncertainty_marked": false,
+      "conclusion_novel_token_ratio": 0.444,
+      "conclusion_ungrounded": false,
+      "evidence_table_candidate_regions": 0,
+      "source_conflict_status": "conflict_unattributed",
+      "source_conflict_signal_count": 3,
+      "source_conflict_unattributed_count": 3,
+      "source_conflict_sentences_below_floor": 92,
+      "source_conflict_conflict_signals_below_floor": 0,
+      "source_labels_outside_conflict_sentences": 1,
+      "markup_spans_removed": 1003,
+      "markup_chars_removed": 56213,
+      "source_conflict_uncertainty_marked_count": 0,
+      "surface_chars_removed": 83725,
+      "doi_destinations_checked": 0,
+      "doi_destination_whitespace_split_hit_count": 0,
+      "doi_destination_glued_suffix_hit_count": 0,
+      "doi_destination_malformed_token_hit_count": 0,
+      "skipped_destination_count": 0,
+      "doi_destination_samples": [],
+      "commercial_unit_role": "informational",
+      "commercial_unit_count": 4,
+      "commercial_unit_density_per_1k": 0.836,
+      "commercial_word_count": 4782,
+      "measurement": "measured_clear",
+      "measurement_reason": "",
+      "density_word_count_basis": {
+        "field": "commercial_word_count",
+        "source": "count_visible_words",
+        "raw_word_count": 4782
+      },
+      "density_unit_count_basis": {
+        "field": "commercial_unit_count",
+        "source": "count_commercial_units",
+        "definition": "marked_elements"
+      },
+      "selected_youtube_video_count": 0,
+      "selected_youtube_video_ids": [],
+      "selected_youtube_videos": [],
+      "youtube_fallback_count": 0,
+      "has_related_reports_panel": true,
+      "internal_link_candidate_pool_size": 38,
+      "internal_link_eligible_match_count": 1,
+      "inline_internal_link_count": 2,
+      "internal_link_unselected_match_count": 0,
+      "internal_link_duplicate_target_match_count": 0,
+      "internal_linked_target_count": 1,
+      "selected_internal_link_texts": [
+        "Alien Minds"
+      ],
+      "selected_internal_link_targets": [
+        "/what-if-the-alien-isnt-a-person-at-all/"
+      ],
+      "related_report_count": 4,
+      "internal_link_hit_page_cap": false,
+      "internal_link_hit_paragraph_cap": false,
+      "prompt_leak_hit_count": 0,
+      "mojibake_hit_count": 0,
+      "structured_output_hit_count": 0,
+      "broken_citation_artifact_hit_count": 0,
+      "inline_citation_domain_fallback_count": 0,
+      "unresolved_plain_citation_hit_count": 0,
+      "placeholder_citation_hit_count": 0,
+      "malformed_heading_artifact_hit_count": 0,
+      "suspicious_markdown_link_boundary_hit_count": 0,
+      "embed_integrity_hit_count": 0,
+      "entity_encoded_liquid_hit_count": 0,
+      "entity_encoded_liquid_samples": [],
+      "needs_review": false,
+      "hide_from_navigation": false,
+      "issue_samples": [],
+      "gate_evaluation": [
+        {
+          "gate": "commercial_rank_neutrality",
+          "evaluated_count": 1,
+          "withheld_count": 0,
+          "defect_count": 0,
+          "defects": []
+        },
+        {
+          "gate": "cta_relevance",
+          "evaluated_count": 1,
+          "withheld_count": 0,
+          "defect_count": 0,
+          "defects": []
+        }
+      ],
+      "cta_gate_evaluated_block_count": 1,
+      "cta_suppressed_block_count": 0,
+      "cta_suppression_reason_counts": {},
+      "cta_suppressed_block_kind_counts": {},
+      "cta_suppressed_block_samples": [],
+      "citation_balance_schema_version": 1,
+      "citation_balance_mode": "observation_only",
+      "citation_balance_measured_at": "post_prune",
+      "citation_balance_body_form": "anchor-form",
+      "citation_balance_metrics": {
+        "inline_reference_count": 72,
+        "endnote_entry_count": 38,
+        "uncited_endnote_count": 0,
+        "uncited_endnote_ids": [],
+        "body_word_count": 2094,
+        "citations_per_100_body_words": 3.438,
+        "max_consecutive_cited_sentences": 2,
+        "reference_block_boundary": "## Endnotes\n"
+      },
+      "citation_balance_flags": [
+        {
+          "type": "overcited_density",
+          "detail": "3.438 inline citations per 100 body words exceeds the 3.0 balance ceiling",
+          "density_per_100_words": 3.438
+        }
+      ],
+      "citation_balance_claim_citation_coverage": {
+        "sentences_total": 63,
+        "sentences_cited": 31,
+        "uncited_sentence_count": 32,
+        "uncited_examples": [
+          "<!-- phoenix-provider: api model=deepseek-v4.1-flash-1214:free mode=thinking+web_search source=https://api.vultrinferenc",
+          "For the wider context, see [Should Humanity Reply to an Alien Signal]({{ 'should-we-answer/' | relative_url }}).",
+          "In hard science fiction, first contact with extraterrestrial intelligence is usually less a handshake than a problem of "
+        ]
+      },
+      "citation_balance_grants_authority": false,
+      "content_distinctiveness": {
+        "tokens": 6165,
+        "type_token_ratio": 0.1888,
+        "prose_sentences": 236,
+        "distinct_prose_sentences": 190,
+        "worst_repeated_sentence": "var timezonerules    market   ebay ie   pattern   europe dublin   market   ebay gb   pattern   europe london belfast   market   ebay ca   pattern   america toro",
+        "worst_repeat_count": 1,
+        "repeated_span_token_share": 0.0146,
+        "judged": true,
+        "filler_suspect": false
+      },
+      "content_distinctiveness_armed": false,
+      "content_distinctiveness_state": "not_armed"
+    },
+    {
+      "basename": "First_contact_with_extraterrestria_b12e88_alien_minds_cognition_b52a7e",
+      "title": "What If the Alien Isn't a Person at All?",
+      "permalink": "/what-if-the-alien-isnt-a-person-at-all/",
+      "word_count": 3338,
+      "word_count_source": "joined_page_body_lines_visible_text",
+      "word_count_input_sha256": "2cb8d0b0187d72091810a46128077355d8b36409dd2c9bdfdb014887c485e582",
+      "char_count": 53327,
+      "readability_grade": 327.1723257217707,
+      "line_count": 91,
+      "heading_count": 8,
+      "h2_count": 7,
+      "h3_count": 1,
+      "endnote_heading_count": 1,
+      "footnote_definition_count": 0,
+      "numbered_endnote_count": 28,
+      "url_count": 179,
+      "youtube_embed_count": 0,
+      "content_enhancement_panel_count": 0,
+      "content_callout_panel_count": 0,
+      "takeaway_panel_count": 0,
+      "infographic_count": 3,
+      "overview_image_count": 1,
+      "amazon_book_card_count": 0,
+      "untracked_book_cards_suppressed": 0,
+      "ebay_listing_card_count": 0,
+      "affiliate_search_block_count": 0,
+      "conclusion_sentence_count": 63,
+      "conclusion_repeats_introduction": false,
+      "conclusion_intro_jaccard": 0.045,
+      "conclusion_synthesis_marked": false,
+      "conclusion_uncertainty_marked": false,
+      "conclusion_novel_token_ratio": 0.428,
+      "conclusion_ungrounded": false,
+      "evidence_table_candidate_regions": 0,
+      "source_conflict_status": "conflict_unattributed",
+      "source_conflict_signal_count": 2,
+      "source_conflict_unattributed_count": 2,
+      "source_conflict_sentences_below_floor": 67,
+      "source_conflict_conflict_signals_below_floor": 0,
+      "source_labels_outside_conflict_sentences": 0,
+      "markup_spans_removed": 578,
+      "markup_chars_removed": 26639,
+      "source_conflict_uncertainty_marked_count": 0,
+      "surface_chars_removed": 37359,
+      "doi_destinations_checked": 0,
+      "doi_destination_whitespace_split_hit_count": 0,
+      "doi_destination_glued_suffix_hit_count": 0,
+      "doi_destination_malformed_token_hit_count": 0,
+      "skipped_destination_count": 0,
+      "doi_destination_samples": [],
+      "commercial_unit_role": "informational",
+      "commercial_unit_count": 0,
+      "commercial_unit_density_per_1k": 0.0,
+      "commercial_word_count": 3338,
+      "measurement": "measured_clear",
+      "measurement_reason": "",
+      "density_word_count_basis": {
+        "field": "commercial_word_count",
+        "source": "count_visible_words",
+        "raw_word_count": 3338
+      },
+      "density_unit_count_basis": {
+        "field": "commercial_unit_count",
+        "source": "count_commercial_units",
+        "definition": "marked_elements"
+      },
+      "selected_youtube_video_count": 0,
+      "selected_youtube_video_ids": [],
+      "selected_youtube_videos": [],
+      "youtube_fallback_count": 0,
+      "has_related_reports_panel": true,
+      "internal_link_candidate_pool_size": 39,
+      "internal_link_eligible_match_count": 1,
+      "inline_internal_link_count": 2,
+      "internal_link_unselected_match_count": 0,
+      "internal_link_duplicate_target_match_count": 1,
+      "internal_linked_target_count": 1,
+      "selected_internal_link_texts": [
+        "first-contact"
+      ],
+      "selected_internal_link_targets": [
+        "/first-contact-with-extraterrestrial/"
+      ],
+      "related_report_count": 4,
+      "internal_link_hit_page_cap": false,
+      "internal_link_hit_paragraph_cap": false,
+      "prompt_leak_hit_count": 0,
+      "mojibake_hit_count": 0,
+      "structured_output_hit_count": 0,
+      "broken_citation_artifact_hit_count": 0,
+      "inline_citation_domain_fallback_count": 0,
+      "unresolved_plain_citation_hit_count": 0,
+      "placeholder_citation_hit_count": 0,
+      "malformed_heading_artifact_hit_count": 0,
+      "suspicious_markdown_link_boundary_hit_count": 0,
+      "embed_integrity_hit_count": 0,
+      "entity_encoded_liquid_hit_count": 0,
+      "entity_encoded_liquid_samples": [],
+      "needs_review": false,
+      "hide_from_navigation": false,
+      "issue_samples": [],
+      "gate_evaluation": [
+        {
+          "gate": "cta_relevance",
+          "evaluated_count": 0,
+          "withheld_count": 0,
+          "defect_count": 0,
+          "defects": []
+        }
+      ],
+      "cta_gate_evaluated_block_count": 0,
+      "cta_suppressed_block_count": 0,
+      "cta_suppression_reason_counts": {},
+      "cta_suppressed_block_kind_counts": {},
+      "cta_suppressed_block_samples": [],
+      "citation_balance_schema_version": 1,
+      "citation_balance_mode": "observation_only",
+      "citation_balance_measured_at": "post_prune",
+      "citation_balance_body_form": "anchor-form",
+      "citation_balance_metrics": {
+        "inline_reference_count": 50,
+        "endnote_entry_count": 28,
+        "uncited_endnote_count": 0,
+        "uncited_endnote_ids": [],
+        "body_word_count": 1556,
+        "citations_per_100_body_words": 3.213,
+        "max_consecutive_cited_sentences": 3,
+        "reference_block_boundary": "## Endnotes\n"
+      },
+      "citation_balance_flags": [
+        {
+          "type": "overcited_density",
+          "detail": "3.213 inline citations per 100 body words exceeds the 3.0 balance ceiling",
+          "density_per_100_words": 3.213
+        },
+        {
+          "type": "citation_run",
+          "detail": "3 consecutive body sentences each carry an inline citation",
+          "run_length": 3
+        }
+      ],
+      "citation_balance_claim_citation_coverage": {
+        "sentences_total": 52,
+        "sentences_cited": 22,
+        "uncited_sentence_count": 30,
+        "uncited_examples": [
+          "<!-- phoenix-provider: api model=deepseek-v4.1-flash-1214:free mode=thinking+web_search source=https://api.vultrinferenc",
+          "For the wider context, see [Should Humanity Reply to an Alien Signal]({{ 'should-we-answer/' | relative_url }}).",
+          "In hard science fiction, the alien mind is usually the real alien."
+        ]
+      },
+      "citation_balance_grants_authority": false,
+      "content_distinctiveness": {
+        "tokens": 3631,
+        "type_token_ratio": 0.2027,
+        "prose_sentences": 127,
+        "distinct_prose_sentences": 97,
+        "worst_repeated_sentence": "the evolution of eusociality   proceedings of the national academy of sciences",
+        "worst_repeat_count": 5,
+        "repeated_span_token_share": 0.0151,
+        "judged": true,
+        "filler_suspect": false
+      },
+      "content_distinctiveness_armed": false,
+      "content_distinctiveness_state": "not_armed"
+    },
+    {
+      "basename": "First_contact_with_extraterrestria_b12e88_decoding_alien_signals_3f6dad",
+      "title": "Could We Actually Decode a Message From Another Star?",
+      "permalink": "/could-we-actually-decode-a-message/",
+      "word_count": 3177,
+      "word_count_source": "joined_page_body_lines_visible_text",
+      "word_count_input_sha256": "31e4fcd18b12481a60783048cb3f4dbb26440cc786e942a22ba76fabc1dc4038",
+      "char_count": 47949,
+      "readability_grade": 324.8881102684037,
+      "line_count": 91,
+      "heading_count": 8,
+      "h2_count": 8,
+      "h3_count": 0,
+      "endnote_heading_count": 1,
+      "footnote_definition_count": 0,
+      "numbered_endnote_count": 28,
+      "url_count": 161,
+      "youtube_embed_count": 0,
+      "content_enhancement_panel_count": 0,
+      "content_callout_panel_count": 0,
+      "takeaway_panel_count": 0,
+      "infographic_count": 3,
+      "overview_image_count": 1,
+      "amazon_book_card_count": 0,
+      "untracked_book_cards_suppressed": 0,
+      "ebay_listing_card_count": 0,
+      "affiliate_search_block_count": 0,
+      "conclusion_sentence_count": 60,
+      "conclusion_repeats_introduction": false,
+      "conclusion_intro_jaccard": 0.02,
+      "conclusion_synthesis_marked": false,
+      "conclusion_uncertainty_marked": false,
+      "conclusion_novel_token_ratio": 0.458,
+      "conclusion_ungrounded": false,
+      "evidence_table_candidate_regions": 0,
+      "source_conflict_status": "no_conflict_signals",
+      "source_conflict_signal_count": 0,
+      "source_conflict_unattributed_count": 0,
+      "source_conflict_sentences_below_floor": 72,
+      "source_conflict_conflict_signals_below_floor": 0,
+      "source_labels_outside_conflict_sentences": 0,
+      "markup_spans_removed": 518,
+      "markup_chars_removed": 23039,
+      "source_conflict_uncertainty_marked_count": 0,
+      "surface_chars_removed": 32355,
+      "doi_destinations_checked": 0,
+      "doi_destination_whitespace_split_hit_count": 0,
+      "doi_destination_glued_suffix_hit_count": 0,
+      "doi_destination_malformed_token_hit_count": 0,
+      "skipped_destination_count": 0,
+      "doi_destination_samples": [],
+      "commercial_unit_role": "informational",
+      "commercial_unit_count": 0,
+      "commercial_unit_density_per_1k": 0.0,
+      "commercial_word_count": 3177,
+      "measurement": "measured_clear",
+      "measurement_reason": "",
+      "density_word_count_basis": {
+        "field": "commercial_word_count",
+        "source": "count_visible_words",
+        "raw_word_count": 3177
+      },
+      "density_unit_count_basis": {
+        "field": "commercial_unit_count",
+        "source": "count_commercial_units",
+        "definition": "marked_elements"
+      },
+      "selected_youtube_video_count": 0,
+      "selected_youtube_video_ids": [],
+      "selected_youtube_videos": [],
+      "youtube_fallback_count": 0,
+      "has_related_reports_panel": true,
+      "internal_link_candidate_pool_size": 40,
+      "internal_link_eligible_match_count": 1,
+      "inline_internal_link_count": 2,
+      "internal_link_unselected_match_count": 0,
+      "internal_link_duplicate_target_match_count": 0,
+      "internal_linked_target_count": 1,
+      "selected_internal_link_texts": [
+        "first-contact"
+      ],
+      "selected_internal_link_targets": [
+        "/first-contact-with-extraterrestrial/"
+      ],
+      "related_report_count": 4,
+      "internal_link_hit_page_cap": false,
+      "internal_link_hit_paragraph_cap": false,
+      "prompt_leak_hit_count": 0,
+      "mojibake_hit_count": 0,
+      "structured_output_hit_count": 0,
+      "broken_citation_artifact_hit_count": 0,
+      "inline_citation_domain_fallback_count": 0,
+      "unresolved_plain_citation_hit_count": 0,
+      "placeholder_citation_hit_count": 0,
+      "malformed_heading_artifact_hit_count": 0,
+      "suspicious_markdown_link_boundary_hit_count": 0,
+      "embed_integrity_hit_count": 0,
+      "entity_encoded_liquid_hit_count": 0,
+      "entity_encoded_liquid_samples": [],
+      "needs_review": false,
+      "hide_from_navigation": false,
+      "issue_samples": [],
+      "gate_evaluation": [
+        {
+          "gate": "commercial_rank_neutrality",
+          "evaluated_count": 1,
+          "withheld_count": 0,
+          "defect_count": 0,
+          "defects": []
+        },
+        {
+          "gate": "cta_relevance",
+          "evaluated_count": 1,
+          "withheld_count": 1,
+          "defect_count": 1,
+          "defects": [
+            {
+              "index": 0,
+              "kind": "ebay_marketplace",
+              "reason_code": "cta_not_page_intent"
+            }
+          ]
+        }
+      ],
+      "cta_gate_evaluated_block_count": 1,
+      "cta_suppressed_block_count": 1,
+      "cta_suppression_reason_counts": {
+        "cta_not_page_intent": 1
+      },
+      "cta_suppressed_block_kind_counts": {
+        "ebay_marketplace": 1
+      },
+      "cta_suppressed_block_samples": [
+        {
+          "index": 0,
+          "kind": "ebay_marketplace",
+          "reason_code": "cta_not_page_intent"
+        }
+      ],
+      "citation_balance_schema_version": 1,
+      "citation_balance_mode": "observation_only",
+      "citation_balance_measured_at": "post_prune",
+      "citation_balance_body_form": "anchor-form",
+      "citation_balance_metrics": {
+        "inline_reference_count": 44,
+        "endnote_entry_count": 28,
+        "uncited_endnote_count": 0,
+        "uncited_endnote_ids": [],
+        "body_word_count": 1596,
+        "citations_per_100_body_words": 2.757,
+        "max_consecutive_cited_sentences": 3,
+        "reference_block_boundary": "## Endnotes\n"
+      },
+      "citation_balance_flags": [
+        {
+          "type": "citation_run",
+          "detail": "3 consecutive body sentences each carry an inline citation",
+          "run_length": 3
+        }
+      ],
+      "citation_balance_claim_citation_coverage": {
+        "sentences_total": 56,
+        "sentences_cited": 22,
+        "uncited_sentence_count": 34,
+        "uncited_examples": [
+          "<!-- phoenix-provider: api model=deepseek-v4.1-flash-1214:free mode=thinking+web_search source=https://api.vultrinferenc",
+          "For the wider context, see [Should Humanity Reply to an Alien Signal]({{ 'should-we-answer/' | relative_url }}).",
+          "Could we decode a message from another star?"
+        ]
+      },
+      "citation_balance_grants_authority": false,
+      "content_distinctiveness": {
+        "tokens": 3436,
+        "type_token_ratio": 0.2276,
+        "prose_sentences": 119,
+        "distinct_prose_sentences": 99,
+        "worst_repeated_sentence": "iaa seti permanent committee   declaration of principles concerning activities following the detection of extraterrestrial intelligence",
+        "worst_repeat_count": 3,
+        "repeated_span_token_share": 0.0131,
+        "judged": true,
+        "filler_suspect": false
+      },
+      "content_distinctiveness_armed": false,
+      "content_distinctiveness_state": "not_armed"
+    },
+    {
+      "basename": "First_contact_with_extraterrestria_b12e88_meti_reply_debate_78215f",
+      "title": "Should Humanity Reply to an Alien Signal?",
+      "permalink": "/should-we-answer/",
+      "word_count": 3696,
+      "word_count_source": "joined_page_body_lines_visible_text",
+      "word_count_input_sha256": "245361c85c2931d20e548ed61892f2f2ba0d1cb2682afe242a2ceee2635dd1be",
+      "char_count": 77286,
+      "readability_grade": 346.2931299915607,
+      "line_count": 91,
+      "heading_count": 8,
+      "h2_count": 8,
+      "h3_count": 0,
+      "endnote_heading_count": 1,
+      "footnote_definition_count": 0,
+      "numbered_endnote_count": 30,
+      "url_count": 198,
+      "youtube_embed_count": 0,
+      "content_enhancement_panel_count": 0,
+      "content_callout_panel_count": 0,
+      "takeaway_panel_count": 0,
+      "infographic_count": 3,
+      "overview_image_count": 1,
+      "amazon_book_card_count": 1,
+      "untracked_book_cards_suppressed": 0,
+      "ebay_listing_card_count": 1,
+      "affiliate_search_block_count": 0,
+      "conclusion_sentence_count": 75,
+      "conclusion_repeats_introduction": false,
+      "conclusion_intro_jaccard": 0.038,
+      "conclusion_synthesis_marked": false,
+      "conclusion_uncertainty_marked": false,
+      "conclusion_novel_token_ratio": 0.546,
+      "conclusion_ungrounded": true,
+      "evidence_table_candidate_regions": 0,
+      "source_conflict_status": "conflict_unattributed",
+      "source_conflict_signal_count": 8,
+      "source_conflict_unattributed_count": 6,
+      "source_conflict_sentences_below_floor": 70,
+      "source_conflict_conflict_signals_below_floor": 1,
+      "source_labels_outside_conflict_sentences": 0,
+      "markup_spans_removed": 705,
+      "markup_chars_removed": 34644,
+      "source_conflict_uncertainty_marked_count": 3,
+      "surface_chars_removed": 58413,
+      "doi_destinations_checked": 1,
+      "doi_destination_whitespace_split_hit_count": 0,
+      "doi_destination_glued_suffix_hit_count": 0,
+      "doi_destination_malformed_token_hit_count": 0,
+      "skipped_destination_count": 0,
+      "doi_destination_samples": [],
+      "commercial_unit_role": "informational",
+      "commercial_unit_count": 1,
+      "commercial_unit_density_per_1k": 0.271,
+      "commercial_word_count": 3696,
+      "measurement": "measured_clear",
+      "measurement_reason": "",
+      "density_word_count_basis": {
+        "field": "commercial_word_count",
+        "source": "count_visible_words",
+        "raw_word_count": 3696
+      },
+      "density_unit_count_basis": {
+        "field": "commercial_unit_count",
+        "source": "count_commercial_units",
+        "definition": "marked_elements"
+      },
+      "selected_youtube_video_count": 0,
+      "selected_youtube_video_ids": [],
+      "selected_youtube_videos": [],
+      "youtube_fallback_count": 0,
+      "has_related_reports_panel": true,
+      "internal_link_candidate_pool_size": 36,
+      "internal_link_eligible_match_count": 1,
+      "inline_internal_link_count": 2,
+      "internal_link_unselected_match_count": 0,
+      "internal_link_duplicate_target_match_count": 0,
+      "internal_linked_target_count": 1,
+      "selected_internal_link_texts": [
+        "first-contact"
+      ],
+      "selected_internal_link_targets": [
+        "/first-contact-with-extraterrestrial/"
+      ],
+      "related_report_count": 4,
+      "internal_link_hit_page_cap": false,
+      "internal_link_hit_paragraph_cap": false,
+      "prompt_leak_hit_count": 0,
+      "mojibake_hit_count": 0,
+      "structured_output_hit_count": 0,
+      "broken_citation_artifact_hit_count": 0,
+      "inline_citation_domain_fallback_count": 0,
+      "unresolved_plain_citation_hit_count": 0,
+      "placeholder_citation_hit_count": 0,
+      "malformed_heading_artifact_hit_count": 0,
+      "suspicious_markdown_link_boundary_hit_count": 0,
+      "embed_integrity_hit_count": 0,
+      "entity_encoded_liquid_hit_count": 0,
+      "entity_encoded_liquid_samples": [],
+      "needs_review": false,
+      "hide_from_navigation": false,
+      "issue_samples": [],
+      "gate_evaluation": [
+        {
+          "gate": "commercial_rank_neutrality",
+          "evaluated_count": 1,
+          "withheld_count": 0,
+          "defect_count": 0,
+          "defects": []
+        },
+        {
+          "gate": "cta_relevance",
+          "evaluated_count": 1,
+          "withheld_count": 0,
+          "defect_count": 0,
+          "defects": []
+        }
+      ],
+      "cta_gate_evaluated_block_count": 1,
+      "cta_suppressed_block_count": 0,
+      "cta_suppression_reason_counts": {},
+      "cta_suppressed_block_kind_counts": {},
+      "cta_suppressed_block_samples": [],
+      "citation_balance_schema_version": 1,
+      "citation_balance_mode": "observation_only",
+      "citation_balance_measured_at": "post_prune",
+      "citation_balance_body_form": "anchor-form",
+      "citation_balance_metrics": {
+        "inline_reference_count": 51,
+        "endnote_entry_count": 30,
+        "uncited_endnote_count": 1,
+        "uncited_endnote_ids": [
+          "endnote-8"
+        ],
+        "body_word_count": 1669,
+        "citations_per_100_body_words": 3.056,
+        "max_consecutive_cited_sentences": 2,
+        "reference_block_boundary": "## Endnotes\n"
+      },
+      "citation_balance_flags": [
+        {
+          "type": "overcited_density",
+          "detail": "3.056 inline citations per 100 body words exceeds the 3.0 balance ceiling",
+          "density_per_100_words": 3.056
+        }
+      ],
+      "citation_balance_claim_citation_coverage": {
+        "sentences_total": 55,
+        "sentences_cited": 21,
+        "uncited_sentence_count": 34,
+        "uncited_examples": [
+          "<!-- phoenix-provider: api model=deepseek-v4.1-flash-1214:free mode=thinking+web_search source=https://api.vultrinferenc",
+          "For the wider context, see [What If the Alien Isn't a Person at All]({{ 'what-if-the-alien-isnt-a-person-at-all/' | rela",
+          "The question is not whether listening is safe; it is whether answering is."
+        ]
+      },
+      "citation_balance_grants_authority": false,
+      "content_distinctiveness": {
+        "tokens": 4978,
+        "type_token_ratio": 0.2063,
+        "prose_sentences": 198,
+        "distinct_prose_sentences": 163,
+        "worst_repeated_sentence": "international academy of astronautics seti permanent committee   declaration of principles concerning activities following the detection of extraterrestrial int",
+        "worst_repeat_count": 7,
+        "repeated_span_token_share": 0.0253,
+        "judged": true,
+        "filler_suspect": false
+      },
+      "content_distinctiveness_armed": false,
+      "content_distinctiveness_state": "not_armed"
+    }
+  ],
+  "permalink_identity": {
+    "checked": 5,
+    "flagged": 2,
+    "samples": [
+      {
+        "permalink": "/could-we-actually-decode-a-message/",
+        "display_title": "Decoding Signals",
+        "reasons": [
+          "no_title_token_overlap"
+        ]
+      },
+      {
+        "permalink": "/first-contact-with-extraterrestrial-intelligence-i/contents/",
+        "display_title": "All Topics",
+        "reasons": [
+          "no_title_token_overlap"
+        ]
+      }
+    ]
+  },
+  "permalink_duplicates": {
+    "checked": 5,
+    "duplicated_permalinks": 0,
+    "samples": []
+  },
+  "brand_coherence": {
+    "schema_version": 2,
+    "generated_at": "2026-12-21T00:24:55",
+    "brand_name": "Hard Contact",
+    "brand_tokens_searched": [
+      "hard",
+      "contact"
+    ],
+    "page_sources_scanned": 6,
+    "page_sources_unread": 0,
+    "page_sources_unread_paths": [],
+    "full_phrase_match_count": 1,
+    "token_match_count": 5,
+    "verdict": "coherent",
+    "warning": false,
+    "brand_config_error": "",
+    "message": "Configured brand appears verbatim in page sources. evidence=index.md: \"...terrestrial/' | relative_url }}\" title=\"hard contact\" aria-label=\"open page: hard contact\">...\""
+  },
+  "image_selection_relevance": {
+    "schema_version": 1,
+    "mode": "advisory",
+    "gating": false,
+    "advisory": true,
+    "articles_audited": 5,
+    "poor_choices": 5,
+    "unreadable_rows": 0,
+    "findings": [
+      {
+        "path": "First_contact_with_extraterrestria_b12e88.md",
+        "verdict": "no_image_attached",
+        "suspect_seam": "unknown",
+        "evidence": "article carries no image in the manifest"
+      },
+      {
+        "path": "First_contact_with_extraterrestria_b12e88_alien_minds_cognition_b52a7e.md",
+        "verdict": "no_image_attached",
+        "suspect_seam": "unknown",
+        "evidence": "article carries no image in the manifest"
+      },
+      {
+        "path": "First_contact_with_extraterrestria_b12e88_decoding_alien_signals_3f6dad.md",
+        "verdict": "no_image_attached",
+        "suspect_seam": "unknown",
+        "evidence": "article carries no image in the manifest"
+      },
+      {
+        "path": "First_contact_with_extraterrestria_b12e88_index.md",
+        "verdict": "no_image_attached",
+        "suspect_seam": "unknown",
+        "evidence": "article carries no image in the manifest"
+      },
+      {
+        "path": "First_contact_with_extraterrestria_b12e88_meti_reply_debate_78215f.md",
+        "verdict": "no_image_attached",
+        "suspect_seam": "unknown",
+        "evidence": "article carries no image in the manifest"
+      }
+    ],
+    "grants_authority": false
+  },
+  "card_image_legibility": {
+    "strict": true,
+    "measured": 0,
+    "admitted": 0,
+    "rejected": 0,
+    "module_vetoed": 16,
+    "withheld": 0,
+    "shipped_rejected": 0,
+    "reject_rate": 0.0,
+    "reasons": {}
+  },
+  "home_card_cta": {
+    "evaluated": 8,
+    "replaced": 8,
+    "withheld": 0,
+    "reasons": {}
+  },
+  "branding_fallback": {
+    "schema_version": 1,
+    "kind": "stage3_branding_fallback",
+    "advisory": true,
+    "record_count": 1,
+    "records": [
+      {
+        "schema_version": 1,
+        "kind": "stage3_branding_fallback",
+        "reason": "placeholder_replaced_by_site_title",
+        "site_url_host": "",
+        "placeholder_brand": "Branchoria",
+        "resolved_brand": "Hard Contact",
+        "grants_authority": false
+      }
+    ]
+  }
+}

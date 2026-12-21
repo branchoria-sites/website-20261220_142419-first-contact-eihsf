@@ -1,0 +1,2930 @@
+{
+ "schema": "phoenix-knowledge/1",
+ "page_count": 4,
+ "source_count": 64,
+ "pages": [
+  {
+   "url": "/first-contact-with-extraterrestrial/",
+   "title": "How Would Humanity Handle First Contact With an Alien Mind?",
+   "description": "In hard science fiction, first contact with extraterrestrial intelligence is usually less a handshake than a problem of evidence, translation and risk.",
+   "word_count": 1995,
+   "section_count": 9,
+   "sections": [
+    {
+     "level": 2,
+     "text": "Introduction"
+    },
+    {
+     "level": 2,
+     "text": "Hard SF Turns Contact into an Evidence Problem"
+    },
+    {
+     "level": 2,
+     "text": "Signals, Mathematics and the Limits of Decoding"
+    },
+    {
+     "level": 2,
+     "text": "Language, Time and the Myth of the Universal Translator"
+    },
+    {
+     "level": 2,
+     "text": "[Alien Minds]({{ 'what-if-the-alien-isnt-a-person-at-all/' | relative_url }}) That Are Not Human Minds"
+    },
+    {
+     "level": 2,
+     "text": "Contact as Politics, Ethics and Survival"
+    },
+    {
+     "level": 2,
+     "text": "What Hard SF Gets Right—and What It Compresses"
+    },
+    {
+     "level": 2,
+     "text": "A Short Shelf by Question"
+    },
+    {
+     "level": 2,
+     "text": "Endnotes"
+    }
+   ],
+   "citation_count": 72,
+   "unique_sources": 38,
+   "modality_counts": {
+    "statement": 39,
+    "reported_fact": 5,
+    "inference": 3,
+    "speculation": 9
+   }
+  },
+  {
+   "url": "/what-if-the-alien-isnt-a-person-at-all/",
+   "title": "What If the Alien Isn't a Person at All?",
+   "description": "Many hard SF encounters turn not on language but on biology, asking whether intelligence can exist without human-style consciousness or intent.",
+   "word_count": 1495,
+   "section_count": 8,
+   "sections": [
+    {
+     "level": 2,
+     "text": "Introduction"
+    },
+    {
+     "level": 2,
+     "text": "Intelligence Without a Human-Style Self"
+    },
+    {
+     "level": 2,
+     "text": "Bodies Build Minds"
+    },
+    {
+     "level": 3,
+     "text": "Distributed Minds and Collective Selves"
+    },
+    {
+     "level": 2,
+     "text": "Reading Intent Across a Species Gap"
+    },
+    {
+     "level": 2,
+     "text": "What Would Count as Contact With a Non-Human Mind?"
+    },
+    {
+     "level": 2,
+     "text": "Where Hard SF Stops and Real Biology Begins"
+    },
+    {
+     "level": 2,
+     "text": "Endnotes"
+    }
+   ],
+   "citation_count": 50,
+   "unique_sources": 28,
+   "modality_counts": {
+    "statement": 38,
+    "reported_fact": 3,
+    "speculation": 6,
+    "inference": 4,
+    "disputed": 1
+   }
+  },
+  {
+   "url": "/could-we-actually-decode-a-message/",
+   "title": "Could We Actually Decode a Message From Another Star?",
+   "description": "Mathematical handshakes such as Lincos and the Arecibo message offer a starting point, but a clear channel can still carry meaning no human can read.",
+   "word_count": 1528,
+   "section_count": 8,
+   "sections": [
+    {
+     "level": 2,
+     "text": "Introduction"
+    },
+    {
+     "level": 2,
+     "text": "Mathematics Gives a Handshake, Not a Dictionary"
+    },
+    {
+     "level": 2,
+     "text": "A Clear Channel Can Still Be Semantically Empty"
+    },
+    {
+     "level": 2,
+     "text": "Lem’s Master’s Voice and the Limits of Interpretation"
+    },
+    {
+     "level": 2,
+     "text": "Language and Metaphor Break the Mathematical Handshake"
+    },
+    {
+     "level": 2,
+     "text": "The Long Reply Is a Generational Problem"
+    },
+    {
+     "level": 2,
+     "text": "Four Tests for a Believable Decoding Story"
+    },
+    {
+     "level": 2,
+     "text": "Endnotes"
+    }
+   ],
+   "citation_count": 44,
+   "unique_sources": 28,
+   "modality_counts": {
+    "statement": 41,
+    "speculation": 4,
+    "inference": 7,
+    "reported_fact": 1
+   }
+  },
+  {
+   "url": "/should-we-answer/",
+   "title": "Should Humanity Reply to an Alien Signal?",
+   "description": "Post-detection principles call for verification and consultation, but they do not settle whether deliberately transmitting a reply is wise.",
+   "word_count": 1624,
+   "section_count": 8,
+   "sections": [
+    {
+     "level": 2,
+     "text": "Introduction"
+    },
+    {
+     "level": 2,
+     "text": "What Post-Detection Principles Actually Require"
+    },
+    {
+     "level": 2,
+     "text": "Why Answering Is Not the Same as Listening"
+    },
+    {
+     "level": 2,
+     "text": "The Dark Forest Case for Silence"
+    },
+    {
+     "level": 2,
+     "text": "Who Speaks for Earth?"
+    },
+    {
+     "level": 2,
+     "text": "What Hard SF Adds to the Policy Debate"
+    },
+    {
+     "level": 2,
+     "text": "Where the Debate Stands"
+    },
+    {
+     "level": 2,
+     "text": "Endnotes"
+    }
+   ],
+   "citation_count": 51,
+   "unique_sources": 29,
+   "modality_counts": {
+    "statement": 38,
+    "disputed": 2,
+    "reported_fact": 3,
+    "inference": 5,
+    "speculation": 6
+   }
+  }
+ ],
+ "sources": [
+  {
+   "href": "https://iaaseti.org/en/declaration-of-principles/",
+   "label": "IAA SETI Permanent Committee, “Declaration of Principles Concerning Activities Following the Detection of Extraterrestrial Intelligence.” https://iaaseti.org/en/declaration-of-principles/. Accessed December 21, 2026",
+   "domain": "iaaseti.org",
+   "cited_by": 12
+  },
+  {
+   "href": "https://www.seti.org/post-detection-protocol",
+   "label": "SETI Institute, “Post-Detection Protocol.” https://www.seti.org/post-detection-protocol. Accessed December 21, 2026",
+   "domain": "seti.org",
+   "cited_by": 9
+  },
+  {
+   "href": "https://www.simonandschuster.com/books/Contact/Carl-Sagan/9780671004101",
+   "label": "Simon & Schuster, *Contact* by Carl Sagan. https://www.simonandschuster.com/books/Contact/Carl-Sagan/9780671004101. Accessed December 21, 2026",
+   "domain": "simonandschuster.com",
+   "cited_by": 9
+  },
+  {
+   "href": "https://www.seti.org/technosignatures",
+   "label": "SETI Institute, “Technosignatures.” https://www.seti.org/technosignatures. Accessed December 21, 2026",
+   "domain": "seti.org",
+   "cited_by": 7
+  },
+  {
+   "href": "https://english.lem.pl/works/novels/solaris",
+   "label": "Stanisław Lem, *Solaris*, official author site. https://english.lem.pl/works/novels/solaris. Accessed December 21, 2026",
+   "domain": "english.lem.pl",
+   "cited_by": 7
+  },
+  {
+   "href": "https://meti.org/",
+   "label": "METI International. https://meti.org/. Accessed December 21, 2026",
+   "domain": "meti.org",
+   "cited_by": 7
+  },
+  {
+   "href": "https://www.penguinrandomhouse.com/books/21018/the-sparrow-by-mary-doria-russell/",
+   "label": "Penguin Random House, *The Sparrow* by Mary Doria Russell. https://www.penguinrandomhouse.com/books/21018/the-sparrow-by-mary-doria-russell/. Accessed December 21, 2026",
+   "domain": "penguinrandomhouse.com",
+   "cited_by": 7
+  },
+  {
+   "href": "https://sf-encyclopedia.com/entry/hard_sf",
+   "label": "Science Fiction Encyclopedia, “Hard SF.” https://sf-encyclopedia.com/entry/hard_sf. Accessed December 21, 2026",
+   "domain": "sf-encyclopedia.com",
+   "cited_by": 6
+  },
+  {
+   "href": "https://science.nasa.gov/universe/search-for-life/searching-for-life-in-the-universe/",
+   "label": "NASA, “Searching for Life in the Universe.” https://science.nasa.gov/universe/search-for-life/searching-for-life-in-the-universe/. Accessed December 21, 2026",
+   "domain": "science.nasa.gov",
+   "cited_by": 6
+  },
+  {
+   "href": "https://www.simonandschuster.com/books/Dragons-Egg/Robert-L-Forward/9780345435293",
+   "label": "Simon & Schuster, *Dragon’s Egg* by Robert L. Forward. https://www.simonandschuster.com/books/Dragons-Egg/Robert-L-Forward/9780345435293. Accessed December 21, 2026",
+   "domain": "simonandschuster.com",
+   "cited_by": 6
+  },
+  {
+   "href": "https://sf-encyclopedia.com/entry/first_contact",
+   "label": "Science Fiction Encyclopedia, “First Contact.” https://sf-encyclopedia.com/entry/first_contact. Accessed December 21, 2026",
+   "domain": "sf-encyclopedia.com",
+   "cited_by": 5
+  },
+  {
+   "href": "https://science.nasa.gov/exoplanets/are-we-alone/",
+   "label": "NASA, “Are We Alone?” https://science.nasa.gov/exoplanets/are-we-alone/. Accessed December 21, 2026",
+   "domain": "science.nasa.gov",
+   "cited_by": 5
+  },
+  {
+   "href": "https://en.wikipedia.org/wiki/The_Listeners_(novel)",
+   "label": "Wikipedia, “The Listeners (novel).” https://en.wikipedia.org/wiki/The_Listeners_(novel). Accessed December 21, 2026",
+   "domain": "en.wikipedia.org",
+   "cited_by": 5
+  },
+  {
+   "href": "https://www.rifters.com/real/Blindsight.htm",
+   "label": "Peter Watts, *Blindsight*, official text page. https://www.rifters.com/real/Blindsight.htm. Accessed December 21, 2026",
+   "domain": "rifters.com",
+   "cited_by": 5
+  },
+  {
+   "href": "https://en.wikipedia.org/wiki/Mission_of_Gravity",
+   "label": "Wikipedia, “Mission of Gravity.” https://en.wikipedia.org/wiki/Mission_of_Gravity. Accessed December 21, 2026",
+   "domain": "en.wikipedia.org",
+   "cited_by": 5
+  },
+  {
+   "href": "https://us.macmillan.com/books/9780765382030/thethreebodyproblem",
+   "label": "Macmillan, *The Three-Body Problem* by Cixin Liu. https://us.macmillan.com/books/9780765382030/thethreebodyproblem. Accessed December 21, 2026",
+   "domain": "us.macmillan.com",
+   "cited_by": 5
+  },
+  {
+   "href": "https://www.chicagoreviewpress.com/roadside-picnic-products-9781613743416.php",
+   "label": "Chicago Review Press, *Roadside Picnic* by Arkady and Boris Strugatsky. https://www.chicagoreviewpress.com/roadside-picnic-products-9781613743416.php. Accessed December 21, 2026",
+   "domain": "chicagoreviewpress.com",
+   "cited_by": 5
+  },
+  {
+   "href": "https://www.seti.org/fermi-paradox",
+   "label": "SETI Institute, “Fermi Paradox.” https://www.seti.org/fermi-paradox. Accessed December 21, 2026",
+   "domain": "seti.org",
+   "cited_by": 4
+  },
+  {
+   "href": "https://en.wikipedia.org/wiki/Lincos_language",
+   "label": "Wikipedia, “Lincos language.” https://en.wikipedia.org/wiki/Lincos_language. Accessed December 21, 2026",
+   "domain": "en.wikipedia.org",
+   "cited_by": 4
+  },
+  {
+   "href": "https://mitpress.mit.edu/9780262621052/his-masters-voice/",
+   "label": "MIT Press, *His Master’s Voice* by Stanisław Lem. https://mitpress.mit.edu/9780262621052/his-masters-voice/. Accessed December 21, 2026",
+   "domain": "mitpress.mit.edu",
+   "cited_by": 4
+  },
+  {
+   "href": "https://people.math.harvard.edu/~ctm/home/text/others/shannon/entropy/entropy.pdf",
+   "label": "Claude E. Shannon, “A Mathematical Theory of Communication.” https://people.math.harvard.edu/~ctm/home/text/others/shannon/entropy/entropy.pdf. Accessed December 21, 2026",
+   "domain": "people.math.harvard.edu",
+   "cited_by": 4
+  },
+  {
+   "href": "https://www.penguinrandomhouse.com/books/115655/stories-of-your-life-and-others-by-ted-chiang/",
+   "label": "Penguin Random House, *Stories of Your Life and Others* by Ted Chiang. https://www.penguinrandomhouse.com/books/115655/stories-of-your-life-and-others-by-ted-chiang/. Accessed December 21, 2026",
+   "domain": "penguinrandomhouse.com",
+   "cited_by": 4
+  },
+  {
+   "href": "https://www.penguinrandomhouse.com/books/205661/embassytown-by-china-mieville/",
+   "label": "Penguin Random House, *Embassytown* by China Miéville. https://www.penguinrandomhouse.com/books/205661/embassytown-by-china-mieville/. Accessed December 21, 2026",
+   "domain": "penguinrandomhouse.com",
+   "cited_by": 4
+  },
+  {
+   "href": "https://us.macmillan.com/books/9780812515282/afireuponthedeep",
+   "label": "Macmillan, *A Fire Upon the Deep* by Vernor Vinge. https://us.macmillan.com/books/9780812515282/afireuponthedeep. Accessed December 21, 2026",
+   "domain": "us.macmillan.com",
+   "cited_by": 4
+  },
+  {
+   "href": "https://en.wikipedia.org/wiki/Cephalopod_intelligence",
+   "label": "Wikipedia, “Cephalopod intelligence.” https://en.wikipedia.org/wiki/Cephalopod_intelligence. Accessed December 21, 2026",
+   "domain": "en.wikipedia.org",
+   "cited_by": 4
+  },
+  {
+   "href": "https://www.pnas.org/doi/10.1073/pnas.1001821107",
+   "label": "“The evolution of eusociality,” *Proceedings of the National Academy of Sciences*. https://www.pnas.org/doi/10.1073/pnas.1001821107. Accessed December 21, 2026",
+   "domain": "pnas.org",
+   "cited_by": 4
+  },
+  {
+   "href": "https://en.wikipedia.org/wiki/A_for_Andromeda",
+   "label": "Wikipedia, “A for Andromeda.” https://en.wikipedia.org/wiki/A_for_Andromeda. Accessed December 21, 2026",
+   "domain": "en.wikipedia.org",
+   "cited_by": 4
+  },
+  {
+   "href": "https://www.seti.org/arecibo-message",
+   "label": "SETI Institute, “Arecibo Message.” https://www.seti.org/arecibo-message. Accessed December 21, 2026",
+   "domain": "seti.org",
+   "cited_by": 3
+  },
+  {
+   "href": "https://plato.stanford.edu/entries/chinese-room/",
+   "label": "Stanford Encyclopedia of Philosophy, “The Chinese Room Argument.” https://plato.stanford.edu/entries/chinese-room/. Accessed December 21, 2026",
+   "domain": "plato.stanford.edu",
+   "cited_by": 3
+  },
+  {
+   "href": "https://www.penguinrandomhouse.com/books/610257/project-hail-mary-by-andy-weir/",
+   "label": "Penguin Random House, *Project Hail Mary* by Andy Weir. https://www.penguinrandomhouse.com/books/610257/project-hail-mary-by-andy-weir/. Accessed December 21, 2026",
+   "domain": "penguinrandomhouse.com",
+   "cited_by": 3
+  },
+  {
+   "href": "https://www.simonandschuster.com/books/The-Mote-in-Gods-Eye/Larry-Niven/9780671749214",
+   "label": "Simon & Schuster, *The Mote in God’s Eye* by Larry Niven and Jerry Pournelle. https://www.simonandschuster.com/books/The-Mote-in-Gods-Eye/Larry-Niven/9780671749214. Accessed December 21, 2026",
+   "domain": "simonandschuster.com",
+   "cited_by": 3
+  },
+  {
+   "href": "https://en.wikipedia.org/wiki/The_Black_Cloud",
+   "label": "Wikipedia, “The Black Cloud.” https://en.wikipedia.org/wiki/The_Black_Cloud. Accessed December 21, 2026",
+   "domain": "en.wikipedia.org",
+   "cited_by": 3
+  },
+  {
+   "href": "https://science.nasa.gov/exoplanets/what-is-a-light-year/",
+   "label": "NASA, “What Is a Light-Year?” https://science.nasa.gov/exoplanets/what-is-a-light-year/. Accessed December 21, 2026",
+   "domain": "science.nasa.gov",
+   "cited_by": 3
+  },
+  {
+   "href": "https://www.seti.org/drake-equation",
+   "label": "SETI Institute, “Drake Equation.” https://www.seti.org/drake-equation. Accessed December 21, 2026",
+   "domain": "seti.org",
+   "cited_by": 2
+  },
+  {
+   "href": "https://science.nasa.gov/resource/pioneer-plaque/",
+   "label": "NASA, “Pioneer Plaque.” https://science.nasa.gov/resource/pioneer-plaque/. Accessed December 21, 2026",
+   "domain": "science.nasa.gov",
+   "cited_by": 2
+  },
+  {
+   "href": "https://science.nasa.gov/resource/voyager-golden-record/",
+   "label": "NASA, “Voyager Golden Record.” https://science.nasa.gov/resource/voyager-golden-record/. Accessed December 21, 2026",
+   "domain": "science.nasa.gov",
+   "cited_by": 2
+  },
+  {
+   "href": "https://en.wikipedia.org/wiki/The_Hercules_Text",
+   "label": "Wikipedia, “The Hercules Text.” https://en.wikipedia.org/wiki/The_Hercules_Text. Accessed December 21, 2026",
+   "domain": "en.wikipedia.org",
+   "cited_by": 2
+  },
+  {
+   "href": "https://www.panmacmillan.com/authors/adrian-tchaikovsky/children-of-time/9781447273301",
+   "label": "Pan Macmillan, *Children of Time* by Adrian Tchaikovsky. https://www.panmacmillan.com/authors/adrian-tchaikovsky/children-of-time/9781447273301. Accessed December 21, 2026",
+   "domain": "panmacmillan.com",
+   "cited_by": 2
+  },
+  {
+   "href": "https://en.wikipedia.org/wiki/Rendezvous_with_Rama",
+   "label": "Wikipedia, “Rendezvous with Rama.” https://en.wikipedia.org/wiki/Rendezvous_with_Rama. Accessed December 21, 2026",
+   "domain": "en.wikipedia.org",
+   "cited_by": 2
+  },
+  {
+   "href": "https://astrobiology.nasa.gov/research/life/",
+   "label": "NASA Astrobiology, “The Search for Life.” https://astrobiology.nasa.gov/research/life/. Accessed December 21, 2026",
+   "domain": "astrobiology.nasa.gov",
+   "cited_by": 2
+  },
+  {
+   "href": "https://en.wikipedia.org/wiki/A_Darkling_Sea",
+   "label": "Wikipedia, “A Darkling Sea.” https://en.wikipedia.org/wiki/A_Darkling_Sea. Accessed December 21, 2026",
+   "domain": "en.wikipedia.org",
+   "cited_by": 2
+  },
+  {
+   "href": "https://evolution.berkeley.edu/evolution-101/mechanisms-the-processes-of-evolution/convergence/",
+   "label": "Understanding Evolution, “Convergence.” https://evolution.berkeley.edu/evolution-101/mechanisms-the-processes-of-evolution/convergence/. Accessed December 21, 2026",
+   "domain": "evolution.berkeley.edu",
+   "cited_by": 2
+  },
+  {
+   "href": "https://plato.stanford.edu/entries/information/",
+   "label": "Stanford Encyclopedia of Philosophy, “Information.” https://plato.stanford.edu/entries/information/. Accessed December 21, 2026",
+   "domain": "plato.stanford.edu",
+   "cited_by": 2
+  },
+  {
+   "href": "https://www.nature.com/articles/184844a0",
+   "label": "Giuseppe Cocconi and Philip Morrison, “Searching for Interstellar Communications,” *Nature*, 1959. https://www.nature.com/articles/184844a0. Accessed December 21, 2026",
+   "domain": "nature.com",
+   "cited_by": 2
+  },
+  {
+   "href": "https://www.seti.org/wow-signal",
+   "label": "SETI Institute, “Wow! Signal.” https://www.seti.org/wow-signal. Accessed December 21, 2026",
+   "domain": "seti.org",
+   "cited_by": 2
+  },
+  {
+   "href": "https://www.unoosa.org/oosa/en/ourwork/spacelaw/treaties/outerspacetreaty.html",
+   "label": "United Nations Office for Outer Space Affairs, “Treaty on Principles Governing the Activities of States in the Exploration and Use of Outer Space, including the Moon and Other Celestial Bodies.” https://www.unoosa.org/oosa/en/ourwork/spacelaw/treaties/outerspacetreaty.html. Accessed December 21, 2026",
+   "domain": "unoosa.org",
+   "cited_by": 2
+  },
+  {
+   "href": "https://www.unoosa.org/oosa/en/ourwork/copuos/index.html",
+   "label": "United Nations Office for Outer Space Affairs, “Committee on the Peaceful Uses of Outer Space.” https://www.unoosa.org/oosa/en/ourwork/copuos/index.html. Accessed December 21, 2026",
+   "domain": "unoosa.org",
+   "cited_by": 2
+  },
+  {
+   "href": "https://doi.org/10.1016/j.actaastro.2006.08.005",
+   "label": "Ivan Almar and H. Paul Shuch, “The San Marino Scale: A new analytical tool for assessing transmission risk,” *Acta Astronautica*. https://doi.org/10.1016/j.actaastro.2006.08.005. Accessed December 21, 2026",
+   "domain": "doi.org",
+   "cited_by": 2
+  },
+  {
+   "href": "https://en.wikipedia.org/wiki/Communication_with_extraterrestrial_intelligence",
+   "label": "Wikipedia, “Communication with extraterrestrial intelligence.” https://en.wikipedia.org/wiki/Communication_with_extraterrestrial_intelligence. Accessed December 21, 2026",
+   "domain": "en.wikipedia.org",
+   "cited_by": 2
+  },
+  {
+   "href": "https://lifeboat.com/ex/shouting.at.the.cosmos",
+   "label": "David Brin, “Shouting at the Cosmos.” https://lifeboat.com/ex/shouting.at.the.cosmos. Accessed December 21, 2026",
+   "domain": "lifeboat.com",
+   "cited_by": 2
+  },
+  {
+   "href": "https://nickbostrom.com/papers/greatfilter.html",
+   "label": "Nick Bostrom, “The Great Filter.” https://nickbostrom.com/papers/greatfilter.html. Accessed December 21, 2026",
+   "domain": "nickbostrom.com",
+   "cited_by": 1
+  },
+  {
+   "href": "https://www.imdb.com/title/tt2543164/",
+   "label": "IMDb, *Arrival*. https://www.imdb.com/title/tt2543164/. Accessed December 21, 2026",
+   "domain": "imdb.com",
+   "cited_by": 1
+  },
+  {
+   "href": "https://www.seti.org/interspecies-communication",
+   "label": "SETI Institute, “Interspecies Communication.” https://www.seti.org/interspecies-communication. Accessed December 21, 2026",
+   "domain": "seti.org",
+   "cited_by": 1
+  },
+  {
+   "href": "https://plato.stanford.edu/entries/consciousness/",
+   "label": "Stanford Encyclopedia of Philosophy, “Consciousness.” https://plato.stanford.edu/entries/consciousness/. Accessed December 21, 2026",
+   "domain": "plato.stanford.edu",
+   "cited_by": 1
+  },
+  {
+   "href": "https://plato.stanford.edu/entries/multiple-realizability/",
+   "label": "Stanford Encyclopedia of Philosophy, “Multiple Realizability.” https://plato.stanford.edu/entries/multiple-realizability/. Accessed December 21, 2026",
+   "domain": "plato.stanford.edu",
+   "cited_by": 1
+  },
+  {
+   "href": "https://sf-encyclopedia.com/entry/aliens",
+   "label": "Science Fiction Encyclopedia, “Aliens.” https://sf-encyclopedia.com/entry/aliens. Accessed December 21, 2026",
+   "domain": "sf-encyclopedia.com",
+   "cited_by": 1
+  },
+  {
+   "href": "https://plato.stanford.edu/entries/intentionality/",
+   "label": "Stanford Encyclopedia of Philosophy, “Intentionality.” https://plato.stanford.edu/entries/intentionality/. Accessed December 21, 2026",
+   "domain": "plato.stanford.edu",
+   "cited_by": 1
+  },
+  {
+   "href": "https://plato.stanford.edu/entries/cognition-animal/",
+   "label": "Stanford Encyclopedia of Philosophy, “Animal Cognition.” https://plato.stanford.edu/entries/cognition-animal/. Accessed December 21, 2026",
+   "domain": "plato.stanford.edu",
+   "cited_by": 1
+  },
+  {
+   "href": "https://science.nasa.gov/exoplanet-catalog/proxima-centauri-b/",
+   "label": "NASA, “Proxima Centauri b.” https://science.nasa.gov/exoplanet-catalog/proxima-centauri-b/. Accessed December 21, 2026",
+   "domain": "science.nasa.gov",
+   "cited_by": 1
+  },
+  {
+   "href": "https://iaaseti.org/",
+   "label": "International Academy of Astronautics SETI Permanent Committee. https://iaaseti.org/. Accessed December 21, 2026",
+   "domain": "iaaseti.org",
+   "cited_by": 1
+  },
+  {
+   "href": "https://arxiv.org/abs/2204.11841",
+   "label": "Jonathan Jiang et al., “A Beacon in the Galaxy: Updated Arecibo Message for Potential ETI.” https://arxiv.org/abs/2204.11841. Accessed December 21, 2026",
+   "domain": "arxiv.org",
+   "cited_by": 1
+  },
+  {
+   "href": "https://www.theguardian.com/science/2010/apr/25/stephen-hawking-aliens",
+   "label": "*The Guardian*, “Stephen Hawking warns over alien contact.” https://www.theguardian.com/science/2010/apr/25/stephen-hawking-aliens. Accessed December 21, 2026",
+   "domain": "theguardian.com",
+   "cited_by": 1
+  },
+  {
+   "href": "https://www.bbc.com/news/uk-10782002",
+   "label": "BBC News, “Hawking warns over alien contact.” https://www.bbc.com/news/uk-10782002. Accessed December 21, 2026",
+   "domain": "bbc.com",
+   "cited_by": 1
+  },
+  {
+   "href": "https://www.scientificamerican.com/article/should-we-send-messages-to-aliens/",
+   "label": "*Scientific American*, “Should We Send Messages to Aliens?” https://www.scientificamerican.com/article/should-we-send-messages-to-aliens/. Accessed December 21, 2026",
+   "domain": "scientificamerican.com",
+   "cited_by": 1
+  }
+ ],
+ "claims": [
+  {
+   "page": "/first-contact-with-extraterrestrial/",
+   "text": "The genre’s strongest treatments ask how humans could recognise an alien mind, establish that a signal is artificial, decode it without a shared biology, and decide whether answering is wise—all while respecting the speed of light, the cost of interstellar travel and the possibility that the other mind is not built like ours. That matters because real searches for extraterrestrial intelligence are already built around such inferences: telescopes collect ambiguous traces, protocols govern what to do after a candidate signal, and no message from another civilisation has yet been confirmed. Hard SF is at its best when it turns that uncertainty into drama rather than dissolving it with a universal translator.",
+   "modality": "reported_fact",
+   "markers": [
+    1,
+    2,
+    4,
+    5,
+    6
+   ],
+   "refs": [
+    {
+     "marker": 1,
+     "href": "https://sf-encyclopedia.com/entry/hard_sf",
+     "domain": "sf-encyclopedia.com",
+     "label": "Science Fiction Encyclopedia, “Hard SF.” https://sf-encyclopedia.com/entry/hard_sf. Accessed December 21, 2026"
+    },
+    {
+     "marker": 2,
+     "href": "https://sf-encyclopedia.com/entry/first_contact",
+     "domain": "sf-encyclopedia.com",
+     "label": "Science Fiction Encyclopedia, “First Contact.” https://sf-encyclopedia.com/entry/first_contact. Accessed December 21, 2026"
+    },
+    {
+     "marker": 4,
+     "href": "https://iaaseti.org/en/declaration-of-principles/",
+     "domain": "iaaseti.org",
+     "label": "IAA SETI Permanent Committee, “Declaration of Principles Concerning Activities Following the Detection of Extraterrestrial Intelligence.” https://iaaseti.org/en/declaration-of-principles/. Accessed December 21, 2026"
+    },
+    {
+     "marker": 5,
+     "href": "https://www.seti.org/post-detection-protocol",
+     "domain": "seti.org",
+     "label": "SETI Institute, “Post-Detection Protocol.” https://www.seti.org/post-detection-protocol. Accessed December 21, 2026"
+    },
+    {
+     "marker": 6,
+     "href": "https://science.nasa.gov/universe/search-for-life/searching-for-life-in-the-universe/",
+     "domain": "science.nasa.gov",
+     "label": "NASA, “Searching for Life in the Universe.” https://science.nasa.gov/universe/search-for-life/searching-for-life-in-the-universe/. Accessed December 21, 2026"
+    }
+   ]
+  },
+  {
+   "page": "/first-contact-with-extraterrestrial/",
+   "text": "Hard science fiction is less a fixed rulebook than a spectrum of conventions: extrapolation from known or plausible science, respect for physical limits, and interest in how those limits shape human choices. First-contact stories sit across that spectrum, and they differ sharply in what “contact” means.",
+   "modality": "reported_fact",
+   "markers": [
+    1
+   ],
+   "refs": [
+    {
+     "marker": 1,
+     "href": "https://sf-encyclopedia.com/entry/hard_sf",
+     "domain": "sf-encyclopedia.com",
+     "label": "Science Fiction Encyclopedia, “Hard SF.” https://sf-encyclopedia.com/entry/hard_sf. Accessed December 21, 2026"
+    }
+   ]
+  },
+  {
+   "page": "/first-contact-with-extraterrestrial/",
+   "text": "It can be a radio signal, an artefact, a distant observation, a physical meeting or a message that arrives after its sender is long dead. The interesting question is not simply “what do they look like?” but “what would count as knowledge, and who gets to decide?”",
+   "modality": "statement",
+   "markers": [
+    2
+   ],
+   "refs": [
+    {
+     "marker": 2,
+     "href": "https://sf-encyclopedia.com/entry/first_contact",
+     "domain": "sf-encyclopedia.com",
+     "label": "Science Fiction Encyclopedia, “First Contact.” https://sf-encyclopedia.com/entry/first_contact. Accessed December 21, 2026"
+    }
+   ]
+  },
+  {
+   "page": "/first-contact-with-extraterrestrial/",
+   "text": "The Drake equation is a framework for thinking about the number of communicative civilisations, not a measurement of them. The Fermi paradox asks why, if intelligent life is common, the evidence is not more obvious; the “Great Filter” is one family of proposed answers. Technosignature searches broaden the target beyond radio broadcasts to any observable trace of technology. The IAA’s post-detection principles call for verification, notification and international consultation before any reply is sent, while the SETI Institute’s protocol describes a similar sequence of checking and consultation. No confirmed technological signal has been announced, and NASA’s exoplanet programme has catalogued thousands of worlds without confirming a biosignature.",
+   "modality": "inference",
+   "markers": [
+    3,
+    4,
+    5,
+    6,
+    7,
+    8,
+    9,
+    38
+   ],
+   "refs": [
+    {
+     "marker": 3,
+     "href": "https://www.seti.org/drake-equation",
+     "domain": "seti.org",
+     "label": "SETI Institute, “Drake Equation.” https://www.seti.org/drake-equation. Accessed December 21, 2026"
+    },
+    {
+     "marker": 4,
+     "href": "https://iaaseti.org/en/declaration-of-principles/",
+     "domain": "iaaseti.org",
+     "label": "IAA SETI Permanent Committee, “Declaration of Principles Concerning Activities Following the Detection of Extraterrestrial Intelligence.” https://iaaseti.org/en/declaration-of-principles/. Accessed December 21, 2026"
+    },
+    {
+     "marker": 5,
+     "href": "https://www.seti.org/post-detection-protocol",
+     "domain": "seti.org",
+     "label": "SETI Institute, “Post-Detection Protocol.” https://www.seti.org/post-detection-protocol. Accessed December 21, 2026"
+    },
+    {
+     "marker": 6,
+     "href": "https://science.nasa.gov/universe/search-for-life/searching-for-life-in-the-universe/",
+     "domain": "science.nasa.gov",
+     "label": "NASA, “Searching for Life in the Universe.” https://science.nasa.gov/universe/search-for-life/searching-for-life-in-the-universe/. Accessed December 21, 2026"
+    },
+    {
+     "marker": 7,
+     "href": "https://www.seti.org/technosignatures",
+     "domain": "seti.org",
+     "label": "SETI Institute, “Technosignatures.” https://www.seti.org/technosignatures. Accessed December 21, 2026"
+    },
+    {
+     "marker": 8,
+     "href": "https://www.seti.org/fermi-paradox",
+     "domain": "seti.org",
+     "label": "SETI Institute, “Fermi Paradox.” https://www.seti.org/fermi-paradox. Accessed December 21, 2026"
+    },
+    {
+     "marker": 9,
+     "href": "https://nickbostrom.com/papers/greatfilter.html",
+     "domain": "nickbostrom.com",
+     "label": "Nick Bostrom, “The Great Filter.” https://nickbostrom.com/papers/greatfilter.html. Accessed December 21, 2026"
+    },
+    {
+     "marker": 38,
+     "href": "https://science.nasa.gov/exoplanets/are-we-alone/",
+     "domain": "science.nasa.gov",
+     "label": "NASA, “Are We Alone?” https://science.nasa.gov/exoplanets/are-we-alone/. Accessed December 21, 2026"
+    }
+   ]
+  },
+  {
+   "page": "/first-contact-with-extraterrestrial/",
+   "text": "Carl Sagan’s Contact and James Gunn’s The Listeners both treat listening as an institutional, political and philosophical activity, not a single heroic moment. The drama lies in the interval between detection and certainty.",
+   "modality": "statement",
+   "markers": [
+    17,
+    18
+   ],
+   "refs": [
+    {
+     "marker": 17,
+     "href": "https://www.simonandschuster.com/books/Contact/Carl-Sagan/9780671004101",
+     "domain": "simonandschuster.com",
+     "label": "Simon & Schuster, *Contact* by Carl Sagan. https://www.simonandschuster.com/books/Contact/Carl-Sagan/9780671004101. Accessed December 21, 2026"
+    },
+    {
+     "marker": 18,
+     "href": "https://en.wikipedia.org/wiki/The_Listeners_(novel)",
+     "domain": "en.wikipedia.org",
+     "label": "Wikipedia, “The Listeners (novel).” https://en.wikipedia.org/wiki/The_Listeners_(novel). Accessed December 21, 2026"
+    }
+   ]
+  },
+  {
+   "page": "/first-contact-with-extraterrestrial/",
+   "text": "The 1974 Arecibo message used a radio pulse pattern to convey basic information about humans and the Solar System. The Pioneer plaques and Voyager Golden Record used diagrams, mathematical relationships and pictures to make a message that might be intelligible to a technological species. Lincos, designed by Hans Freudenthal, was a more ambitious attempt to construct a “cosmic language” from mathematical and logical building blocks. These projects share an assumption: mathematics, physics and shared observational facts might provide a starting point when there is no common language.",
+   "modality": "speculation",
+   "markers": [
+    10,
+    11,
+    12,
+    13
+   ],
+   "refs": [
+    {
+     "marker": 10,
+     "href": "https://www.seti.org/arecibo-message",
+     "domain": "seti.org",
+     "label": "SETI Institute, “Arecibo Message.” https://www.seti.org/arecibo-message. Accessed December 21, 2026"
+    },
+    {
+     "marker": 11,
+     "href": "https://science.nasa.gov/resource/pioneer-plaque/",
+     "domain": "science.nasa.gov",
+     "label": "NASA, “Pioneer Plaque.” https://science.nasa.gov/resource/pioneer-plaque/. Accessed December 21, 2026"
+    },
+    {
+     "marker": 12,
+     "href": "https://science.nasa.gov/resource/voyager-golden-record/",
+     "domain": "science.nasa.gov",
+     "label": "NASA, “Voyager Golden Record.” https://science.nasa.gov/resource/voyager-golden-record/. Accessed December 21, 2026"
+    },
+    {
+     "marker": 13,
+     "href": "https://en.wikipedia.org/wiki/Lincos_language",
+     "domain": "en.wikipedia.org",
+     "label": "Wikipedia, “Lincos language.” https://en.wikipedia.org/wiki/Lincos_language. Accessed December 21, 2026"
+    }
+   ]
+  },
+  {
+   "page": "/first-contact-with-extraterrestrial/",
+   "text": "Sagan’s Contact uses a mathematical pattern as a kind of shared handshake, and it ties the discovery to public institutions, politics and the question of what evidence would persuade a sceptical world. Jack McDevitt’s The Hercules Text follows a received signal into scientific, political and religious consequences. Stanisław Lem’s His Master’s Voice presses much harder: a signal may be real, artificial and important, yet still resist secure interpretation because the humans lack the context that would make it meaningful. Lem’s Solaris takes the problem further by presenting an alien intelligence that may be present but is not readable on human terms at all; the ocean’s behaviour is the puzzle, and human theories say as much about humans as about the alien.",
+   "modality": "speculation",
+   "markers": [
+    15,
+    16,
+    17,
+    19
+   ],
+   "refs": [
+    {
+     "marker": 15,
+     "href": "https://mitpress.mit.edu/9780262621052/his-masters-voice/",
+     "domain": "mitpress.mit.edu",
+     "label": "MIT Press, *His Master’s Voice* by Stanisław Lem. https://mitpress.mit.edu/9780262621052/his-masters-voice/. Accessed December 21, 2026"
+    },
+    {
+     "marker": 16,
+     "href": "https://english.lem.pl/works/novels/solaris",
+     "domain": "english.lem.pl",
+     "label": "Stanisław Lem, *Solaris*, official author site. https://english.lem.pl/works/novels/solaris. Accessed December 21, 2026"
+    },
+    {
+     "marker": 17,
+     "href": "https://www.simonandschuster.com/books/Contact/Carl-Sagan/9780671004101",
+     "domain": "simonandschuster.com",
+     "label": "Simon & Schuster, *Contact* by Carl Sagan. https://www.simonandschuster.com/books/Contact/Carl-Sagan/9780671004101. Accessed December 21, 2026"
+    },
+    {
+     "marker": 19,
+     "href": "https://en.wikipedia.org/wiki/The_Hercules_Text",
+     "domain": "en.wikipedia.org",
+     "label": "Wikipedia, “The Hercules Text.” https://en.wikipedia.org/wiki/The_Hercules_Text. Accessed December 21, 2026"
+    }
+   ]
+  },
+  {
+   "page": "/first-contact-with-extraterrestrial/",
+   "text": "Shannon’s account of communication explains how symbols can be transmitted reliably through a noisy channel, but it does not supply a dictionary of meanings. A message can be information-rich and still be semantically opaque.",
+   "modality": "statement",
+   "markers": [
+    36
+   ],
+   "refs": [
+    {
+     "marker": 36,
+     "href": "https://people.math.harvard.edu/~ctm/home/text/others/shannon/entropy/entropy.pdf",
+     "domain": "people.math.harvard.edu",
+     "label": "Claude E. Shannon, “A Mathematical Theory of Communication.” https://people.math.harvard.edu/~ctm/home/text/others/shannon/entropy/entropy.pdf. Accessed December 21, 2026"
+    }
+   ]
+  },
+  {
+   "page": "/first-contact-with-extraterrestrial/",
+   "text": "METI International exists to promote research on deliberate transmission, but the wider field is divided over whether sending is a scientific duty, a reasonable gamble or an unnecessary risk. The IAA principles focus on what to do after a detection rather than settling the ethics of deliberate transmission in advance. Hard SF is unusually well suited to that ambiguity because it can show how a decision made by one group becomes a fact for everyone else.",
+   "modality": "statement",
+   "markers": [
+    4,
+    14
+   ],
+   "refs": [
+    {
+     "marker": 4,
+     "href": "https://iaaseti.org/en/declaration-of-principles/",
+     "domain": "iaaseti.org",
+     "label": "IAA SETI Permanent Committee, “Declaration of Principles Concerning Activities Following the Detection of Extraterrestrial Intelligence.” https://iaaseti.org/en/declaration-of-principles/. Accessed December 21, 2026"
+    },
+    {
+     "marker": 14,
+     "href": "https://meti.org/",
+     "domain": "meti.org",
+     "label": "METI International. https://meti.org/. Accessed December 21, 2026"
+    }
+   ]
+  },
+  {
+   "page": "/first-contact-with-extraterrestrial/",
+   "text": "Ted Chiang’s “Story of Your Life” asks whether a radically different language could restructure a speaker’s perception of time; the film Arrival made that question widely visible. The story does not treat translation as a gadget.",
+   "modality": "statement",
+   "markers": [
+    20,
+    21
+   ],
+   "refs": [
+    {
+     "marker": 20,
+     "href": "https://www.penguinrandomhouse.com/books/115655/stories-of-your-life-and-others-by-ted-chiang/",
+     "domain": "penguinrandomhouse.com",
+     "label": "Penguin Random House, *Stories of Your Life and Others* by Ted Chiang. https://www.penguinrandomhouse.com/books/115655/stories-of-your-life-and-others-by-ted-chiang/. Accessed December 21, 2026"
+    },
+    {
+     "marker": 21,
+     "href": "https://www.imdb.com/title/tt2543164/",
+     "domain": "imdb.com",
+     "label": "IMDb, *Arrival*. https://www.imdb.com/title/tt2543164/. Accessed December 21, 2026"
+    }
+   ]
+  },
+  {
+   "page": "/first-contact-with-extraterrestrial/",
+   "text": "Its alien Language is bound to truth and to a social order, so human attempts to speak it become ethical and political interventions rather than neutral translation. The novel is a useful corrective to stories in which aliens simply speak a coded version of English.",
+   "modality": "statement",
+   "markers": [
+    22
+   ],
+   "refs": [
+    {
+     "marker": 22,
+     "href": "https://www.penguinrandomhouse.com/books/205661/embassytown-by-china-mieville/",
+     "domain": "penguinrandomhouse.com",
+     "label": "Penguin Random House, *Embassytown* by China Miéville. https://www.penguinrandomhouse.com/books/205661/embassytown-by-china-mieville/. Accessed December 21, 2026"
+    }
+   ]
+  },
+  {
+   "page": "/first-contact-with-extraterrestrial/",
+   "text": "Animal signals are evolved, context-dependent and tied to bodies, senses and social systems; they are not a code waiting for a dictionary. That does not make alien communication impossible.",
+   "modality": "statement",
+   "markers": [
+    37
+   ],
+   "refs": [
+    {
+     "marker": 37,
+     "href": "https://www.seti.org/interspecies-communication",
+     "domain": "seti.org",
+     "label": "SETI Institute, “Interspecies Communication.” https://www.seti.org/interspecies-communication. Accessed December 21, 2026"
+    }
+   ]
+  },
+  {
+   "page": "/first-contact-with-extraterrestrial/",
+   "text": "Shannon’s framework explains why the channel can be studied without solving meaning. Hard SF works best when it preserves that distinction.",
+   "modality": "statement",
+   "markers": [
+    36
+   ],
+   "refs": [
+    {
+     "marker": 36,
+     "href": "https://people.math.harvard.edu/~ctm/home/text/others/shannon/entropy/entropy.pdf",
+     "domain": "people.math.harvard.edu",
+     "label": "Claude E. Shannon, “A Mathematical Theory of Communication.” https://people.math.harvard.edu/~ctm/home/text/others/shannon/entropy/entropy.pdf. Accessed December 21, 2026"
+    }
+   ]
+  },
+  {
+   "page": "/first-contact-with-extraterrestrial/",
+   "text": "It asks whether consciousness is necessary for intelligence, and it stages an encounter with entities that may be competent, strategic and smart without being minds in the human sense. The philosophical background is familiar from the “Chinese Room” argument: symbol manipulation can look like understanding without settling whether understanding is present. Blindsight turns that thought experiment into a first-contact problem.",
+   "modality": "speculation",
+   "markers": [
+    23,
+    24
+   ],
+   "refs": [
+    {
+     "marker": 23,
+     "href": "https://www.rifters.com/real/Blindsight.htm",
+     "domain": "rifters.com",
+     "label": "Peter Watts, *Blindsight*, official text page. https://www.rifters.com/real/Blindsight.htm. Accessed December 21, 2026"
+    },
+    {
+     "marker": 24,
+     "href": "https://plato.stanford.edu/entries/chinese-room/",
+     "domain": "plato.stanford.edu",
+     "label": "Stanford Encyclopedia of Philosophy, “The Chinese Room Argument.” https://plato.stanford.edu/entries/chinese-room/. Accessed December 21, 2026"
+    }
+   ]
+  },
+  {
+   "page": "/first-contact-with-extraterrestrial/",
+   "text": "Vernor Vinge’s A Fire Upon the Deep imagines “zones of thought” in which the physics of intelligence and communication differ across space, and it includes pack minds whose identity is distributed across several bodies. Robert L.",
+   "modality": "speculation",
+   "markers": [
+    25
+   ],
+   "refs": [
+    {
+     "marker": 25,
+     "href": "https://us.macmillan.com/books/9780812515282/afireuponthedeep",
+     "domain": "us.macmillan.com",
+     "label": "Macmillan, *A Fire Upon the Deep* by Vernor Vinge. https://us.macmillan.com/books/9780812515282/afireuponthedeep. Accessed December 21, 2026"
+    }
+   ]
+  },
+  {
+   "page": "/first-contact-with-extraterrestrial/",
+   "text": "Forward’s Dragon’s Egg places a civilisation on a neutron star, where gravity and time rates create a contact problem in which a human conversation spans generations of alien life. Hal Clement’s Mission of Gravity builds its aliens and its engineering around a high-gravity world, so that practical cooperation matters more than philosophical debate. Adrian Tchaikovsky’s Children of Time asks how a non-human intelligence might arise through evolution and whether communication can cross species boundaries. Andy Weir’s Project Hail Mary extends the engineering-first tradition into a mutual survival problem, where a shared vocabulary is built from practical need.",
+   "modality": "statement",
+   "markers": [
+    26,
+    27,
+    28,
+    29
+   ],
+   "refs": [
+    {
+     "marker": 26,
+     "href": "https://www.simonandschuster.com/books/Dragons-Egg/Robert-L-Forward/9780345435293",
+     "domain": "simonandschuster.com",
+     "label": "Simon & Schuster, *Dragon’s Egg* by Robert L. Forward. https://www.simonandschuster.com/books/Dragons-Egg/Robert-L-Forward/9780345435293. Accessed December 21, 2026"
+    },
+    {
+     "marker": 27,
+     "href": "https://en.wikipedia.org/wiki/Mission_of_Gravity",
+     "domain": "en.wikipedia.org",
+     "label": "Wikipedia, “Mission of Gravity.” https://en.wikipedia.org/wiki/Mission_of_Gravity. Accessed December 21, 2026"
+    },
+    {
+     "marker": 28,
+     "href": "https://www.panmacmillan.com/authors/adrian-tchaikovsky/children-of-time/9781447273301",
+     "domain": "panmacmillan.com",
+     "label": "Pan Macmillan, *Children of Time* by Adrian Tchaikovsky. https://www.panmacmillan.com/authors/adrian-tchaikovsky/children-of-time/9781447273301. Accessed December 21, 2026"
+    },
+    {
+     "marker": 29,
+     "href": "https://www.penguinrandomhouse.com/books/610257/project-hail-mary-by-andy-weir/",
+     "domain": "penguinrandomhouse.com",
+     "label": "Penguin Random House, *Project Hail Mary* by Andy Weir. https://www.penguinrandomhouse.com/books/610257/project-hail-mary-by-andy-weir/. Accessed December 21, 2026"
+    }
+   ]
+  },
+  {
+   "page": "/first-contact-with-extraterrestrial/",
+   "text": "The aliens’ behaviour is shaped by their life cycle and social history, and the humans must distinguish cultural misunderstanding from strategic threat without a clean answer. The common thread is that the alien is not a costume.",
+   "modality": "statement",
+   "markers": [
+    30
+   ],
+   "refs": [
+    {
+     "marker": 30,
+     "href": "https://www.simonandschuster.com/books/The-Mote-in-Gods-Eye/Larry-Niven/9780671749214",
+     "domain": "simonandschuster.com",
+     "label": "Simon & Schuster, *The Mote in God’s Eye* by Larry Niven and Jerry Pournelle. https://www.simonandschuster.com/books/The-Mote-in-Gods-Eye/Larry-Niven/9780671749214. Accessed December 21, 2026"
+    }
+   ]
+  },
+  {
+   "page": "/first-contact-with-extraterrestrial/",
+   "text": "Liu Cixin’s The Three-Body Problem turns a received signal into a strategic problem: whether to answer, what a more advanced civilisation might infer, and how trust behaves across an enormous power gap. Its “dark forest” logic is a narrative thought experiment about why advanced civilisations might stay silent; it is not a scientific consensus, and the Fermi paradox admits many other explanations. The novel is valuable precisely because it makes the METI debate feel like a real political choice rather than an abstract policy question.",
+   "modality": "speculation",
+   "markers": [
+    8,
+    14,
+    31
+   ],
+   "refs": [
+    {
+     "marker": 8,
+     "href": "https://www.seti.org/fermi-paradox",
+     "domain": "seti.org",
+     "label": "SETI Institute, “Fermi Paradox.” https://www.seti.org/fermi-paradox. Accessed December 21, 2026"
+    },
+    {
+     "marker": 14,
+     "href": "https://meti.org/",
+     "domain": "meti.org",
+     "label": "METI International. https://meti.org/. Accessed December 21, 2026"
+    },
+    {
+     "marker": 31,
+     "href": "https://us.macmillan.com/books/9780765382030/thethreebodyproblem",
+     "domain": "us.macmillan.com",
+     "label": "Macmillan, *The Three-Body Problem* by Cixin Liu. https://us.macmillan.com/books/9780765382030/thethreebodyproblem. Accessed December 21, 2026"
+    }
+   ]
+  },
+  {
+   "page": "/first-contact-with-extraterrestrial/",
+   "text": "Arkady and Boris Strugatsky’s Roadside Picnic imagines alien visitation that leaves a dangerous Zone and no dialogue; the aliens are indifferent, and humans scavenge. Arthur C.",
+   "modality": "speculation",
+   "markers": [
+    32
+   ],
+   "refs": [
+    {
+     "marker": 32,
+     "href": "https://www.chicagoreviewpress.com/roadside-picnic-products-9781613743416.php",
+     "domain": "chicagoreviewpress.com",
+     "label": "Chicago Review Press, *Roadside Picnic* by Arkady and Boris Strugatsky. https://www.chicagoreviewpress.com/roadside-picnic-products-9781613743416.php. Accessed December 21, 2026"
+    }
+   ]
+  },
+  {
+   "page": "/first-contact-with-extraterrestrial/",
+   "text": "Clarke’s Rendezvous with Rama makes contact an engineering and procedural problem: the object is enormous, alien and silent, and the tension lies in exploring it responsibly. Fred Hoyle’s The Black Cloud imagines an intelligence in an interstellar cloud, with communication constrained by physics and biology rather than by a convenient translator. Mary Doria Russell’s The Sparrow is softer SF, but it is valuable for treating first contact as an anthropological and theological disaster shaped by colonial habits.",
+   "modality": "speculation",
+   "markers": [
+    33,
+    34,
+    35
+   ],
+   "refs": [
+    {
+     "marker": 33,
+     "href": "https://www.penguinrandomhouse.com/books/21018/the-sparrow-by-mary-doria-russell/",
+     "domain": "penguinrandomhouse.com",
+     "label": "Penguin Random House, *The Sparrow* by Mary Doria Russell. https://www.penguinrandomhouse.com/books/21018/the-sparrow-by-mary-doria-russell/. Accessed December 21, 2026"
+    },
+    {
+     "marker": 34,
+     "href": "https://en.wikipedia.org/wiki/Rendezvous_with_Rama",
+     "domain": "en.wikipedia.org",
+     "label": "Wikipedia, “Rendezvous with Rama.” https://en.wikipedia.org/wiki/Rendezvous_with_Rama. Accessed December 21, 2026"
+    },
+    {
+     "marker": 35,
+     "href": "https://en.wikipedia.org/wiki/The_Black_Cloud",
+     "domain": "en.wikipedia.org",
+     "label": "Wikipedia, “The Black Cloud.” https://en.wikipedia.org/wiki/The_Black_Cloud. Accessed December 21, 2026"
+    }
+   ]
+  },
+  {
+   "page": "/first-contact-with-extraterrestrial/",
+   "text": "Sagan’s Contact remains the canonical “public proof” novel: the discovery is entangled with institutions, media, scepticism and the politics of who speaks for Earth. The Sparrow shows the opposite risk: that the human party may arrive with a mission, a theology and a set of assumptions that make violence more likely than understanding. Between them, these novels make clear that first contact is never only an encounter between species.",
+   "modality": "inference",
+   "markers": [
+    17,
+    33
+   ],
+   "refs": [
+    {
+     "marker": 17,
+     "href": "https://www.simonandschuster.com/books/Contact/Carl-Sagan/9780671004101",
+     "domain": "simonandschuster.com",
+     "label": "Simon & Schuster, *Contact* by Carl Sagan. https://www.simonandschuster.com/books/Contact/Carl-Sagan/9780671004101. Accessed December 21, 2026"
+    },
+    {
+     "marker": 33,
+     "href": "https://www.penguinrandomhouse.com/books/21018/the-sparrow-by-mary-doria-russell/",
+     "domain": "penguinrandomhouse.com",
+     "label": "Penguin Random House, *The Sparrow* by Mary Doria Russell. https://www.penguinrandomhouse.com/books/21018/the-sparrow-by-mary-doria-russell/. Accessed December 21, 2026"
+    }
+   ]
+  },
+  {
+   "page": "/first-contact-with-extraterrestrial/",
+   "text": "It also often understands that the most important decisions are made by institutions, not by a lone scientist with a radio.",
+   "modality": "statement",
+   "markers": [
+    4,
+    5
+   ],
+   "refs": [
+    {
+     "marker": 4,
+     "href": "https://iaaseti.org/en/declaration-of-principles/",
+     "domain": "iaaseti.org",
+     "label": "IAA SETI Permanent Committee, “Declaration of Principles Concerning Activities Following the Detection of Extraterrestrial Intelligence.” https://iaaseti.org/en/declaration-of-principles/. Accessed December 21, 2026"
+    },
+    {
+     "marker": 5,
+     "href": "https://www.seti.org/post-detection-protocol",
+     "domain": "seti.org",
+     "label": "SETI Institute, “Post-Detection Protocol.” https://www.seti.org/post-detection-protocol. Accessed December 21, 2026"
+    }
+   ]
+  },
+  {
+   "page": "/first-contact-with-extraterrestrial/",
+   "text": "Fiction routinely shortens decades of listening into a single narrative, invents faster-than-light communication or travel, and supplies a shared vocabulary sooner than a real contact would allow. “Hard” is a spectrum, not a certificate. The best works use their constraints as plot engines.",
+   "modality": "statement",
+   "markers": [
+    1
+   ],
+   "refs": [
+    {
+     "marker": 1,
+     "href": "https://sf-encyclopedia.com/entry/hard_sf",
+     "domain": "sf-encyclopedia.com",
+     "label": "Science Fiction Encyclopedia, “Hard SF.” https://sf-encyclopedia.com/entry/hard_sf. Accessed December 21, 2026"
+    }
+   ]
+  },
+  {
+   "page": "/first-contact-with-extraterrestrial/",
+   "text": "No confirmed extraterrestrial technological signal exists, no confirmed biosignature has been found, and the post-detection principles are non-binding guidance for a situation that has not occurred. What the genre can do is map the failure modes: mistaking noise for message, message for understanding, understanding for agreement, and agreement for safety.",
+   "modality": "reported_fact",
+   "markers": [
+    6,
+    38
+   ],
+   "refs": [
+    {
+     "marker": 6,
+     "href": "https://science.nasa.gov/universe/search-for-life/searching-for-life-in-the-universe/",
+     "domain": "science.nasa.gov",
+     "label": "NASA, “Searching for Life in the Universe.” https://science.nasa.gov/universe/search-for-life/searching-for-life-in-the-universe/. Accessed December 21, 2026"
+    },
+    {
+     "marker": 38,
+     "href": "https://science.nasa.gov/exoplanets/are-we-alone/",
+     "domain": "science.nasa.gov",
+     "label": "NASA, “Are We Alone?” https://science.nasa.gov/exoplanets/are-we-alone/. Accessed December 21, 2026"
+    }
+   ]
+  },
+  {
+   "page": "/first-contact-with-extraterrestrial/",
+   "text": "For the classic signal-and-protocol novel: Carl Sagan’s Contact and James Gunn’s The Listeners. For the limits of interpretation: Stanisław Lem’s His Master’s Voice and Solaris. For language and cognition: Ted Chiang’s Stories of Your Life and Others and China Miéville’s Embassytown. For non-human minds: Peter Watts’s Blindsight, Vernor Vinge’s A Fire Upon the Deep and Robert L.",
+   "modality": "reported_fact",
+   "markers": [
+    15,
+    16,
+    17,
+    18,
+    20,
+    22
+   ],
+   "refs": [
+    {
+     "marker": 15,
+     "href": "https://mitpress.mit.edu/9780262621052/his-masters-voice/",
+     "domain": "mitpress.mit.edu",
+     "label": "MIT Press, *His Master’s Voice* by Stanisław Lem. https://mitpress.mit.edu/9780262621052/his-masters-voice/. Accessed December 21, 2026"
+    },
+    {
+     "marker": 16,
+     "href": "https://english.lem.pl/works/novels/solaris",
+     "domain": "english.lem.pl",
+     "label": "Stanisław Lem, *Solaris*, official author site. https://english.lem.pl/works/novels/solaris. Accessed December 21, 2026"
+    },
+    {
+     "marker": 17,
+     "href": "https://www.simonandschuster.com/books/Contact/Carl-Sagan/9780671004101",
+     "domain": "simonandschuster.com",
+     "label": "Simon & Schuster, *Contact* by Carl Sagan. https://www.simonandschuster.com/books/Contact/Carl-Sagan/9780671004101. Accessed December 21, 2026"
+    },
+    {
+     "marker": 18,
+     "href": "https://en.wikipedia.org/wiki/The_Listeners_(novel)",
+     "domain": "en.wikipedia.org",
+     "label": "Wikipedia, “The Listeners (novel).” https://en.wikipedia.org/wiki/The_Listeners_(novel). Accessed December 21, 2026"
+    },
+    {
+     "marker": 20,
+     "href": "https://www.penguinrandomhouse.com/books/115655/stories-of-your-life-and-others-by-ted-chiang/",
+     "domain": "penguinrandomhouse.com",
+     "label": "Penguin Random House, *Stories of Your Life and Others* by Ted Chiang. https://www.penguinrandomhouse.com/books/115655/stories-of-your-life-and-others-by-ted-chiang/. Accessed December 21, 2026"
+    },
+    {
+     "marker": 22,
+     "href": "https://www.penguinrandomhouse.com/books/205661/embassytown-by-china-mieville/",
+     "domain": "penguinrandomhouse.com",
+     "label": "Penguin Random House, *Embassytown* by China Miéville. https://www.penguinrandomhouse.com/books/205661/embassytown-by-china-mieville/. Accessed December 21, 2026"
+    }
+   ]
+  },
+  {
+   "page": "/first-contact-with-extraterrestrial/",
+   "text": "Forward’s Dragon’s Egg. For contact as strategy and ethics: Liu Cixin’s The Three-Body Problem, Larry Niven and Jerry Pournelle’s The Mote in God’s Eye, Mary Doria Russell’s The Sparrow and Arkady and Boris Strugatsky’s Roadside Picnic. For artefact and engineering: Arthur C.",
+   "modality": "statement",
+   "markers": [
+    23,
+    25,
+    26,
+    30,
+    31,
+    32,
+    33
+   ],
+   "refs": [
+    {
+     "marker": 23,
+     "href": "https://www.rifters.com/real/Blindsight.htm",
+     "domain": "rifters.com",
+     "label": "Peter Watts, *Blindsight*, official text page. https://www.rifters.com/real/Blindsight.htm. Accessed December 21, 2026"
+    },
+    {
+     "marker": 25,
+     "href": "https://us.macmillan.com/books/9780812515282/afireuponthedeep",
+     "domain": "us.macmillan.com",
+     "label": "Macmillan, *A Fire Upon the Deep* by Vernor Vinge. https://us.macmillan.com/books/9780812515282/afireuponthedeep. Accessed December 21, 2026"
+    },
+    {
+     "marker": 26,
+     "href": "https://www.simonandschuster.com/books/Dragons-Egg/Robert-L-Forward/9780345435293",
+     "domain": "simonandschuster.com",
+     "label": "Simon & Schuster, *Dragon’s Egg* by Robert L. Forward. https://www.simonandschuster.com/books/Dragons-Egg/Robert-L-Forward/9780345435293. Accessed December 21, 2026"
+    },
+    {
+     "marker": 30,
+     "href": "https://www.simonandschuster.com/books/The-Mote-in-Gods-Eye/Larry-Niven/9780671749214",
+     "domain": "simonandschuster.com",
+     "label": "Simon & Schuster, *The Mote in God’s Eye* by Larry Niven and Jerry Pournelle. https://www.simonandschuster.com/books/The-Mote-in-Gods-Eye/Larry-Niven/9780671749214. Accessed December 21, 2026"
+    },
+    {
+     "marker": 31,
+     "href": "https://us.macmillan.com/books/9780765382030/thethreebodyproblem",
+     "domain": "us.macmillan.com",
+     "label": "Macmillan, *The Three-Body Problem* by Cixin Liu. https://us.macmillan.com/books/9780765382030/thethreebodyproblem. Accessed December 21, 2026"
+    },
+    {
+     "marker": 32,
+     "href": "https://www.chicagoreviewpress.com/roadside-picnic-products-9781613743416.php",
+     "domain": "chicagoreviewpress.com",
+     "label": "Chicago Review Press, *Roadside Picnic* by Arkady and Boris Strugatsky. https://www.chicagoreviewpress.com/roadside-picnic-products-9781613743416.php. Accessed December 21, 2026"
+    },
+    {
+     "marker": 33,
+     "href": "https://www.penguinrandomhouse.com/books/21018/the-sparrow-by-mary-doria-russell/",
+     "domain": "penguinrandomhouse.com",
+     "label": "Penguin Random House, *The Sparrow* by Mary Doria Russell. https://www.penguinrandomhouse.com/books/21018/the-sparrow-by-mary-doria-russell/. Accessed December 21, 2026"
+    }
+   ]
+  },
+  {
+   "page": "/first-contact-with-extraterrestrial/",
+   "text": "Clarke’s Rendezvous with Rama, Hal Clement’s Mission of Gravity and Fred Hoyle’s The Black Cloud. For a recent engineering-led contact story: Andy Weir’s Project Hail Mary.",
+   "modality": "statement",
+   "markers": [
+    27,
+    29,
+    34,
+    35
+   ],
+   "refs": [
+    {
+     "marker": 27,
+     "href": "https://en.wikipedia.org/wiki/Mission_of_Gravity",
+     "domain": "en.wikipedia.org",
+     "label": "Wikipedia, “Mission of Gravity.” https://en.wikipedia.org/wiki/Mission_of_Gravity. Accessed December 21, 2026"
+    },
+    {
+     "marker": 29,
+     "href": "https://www.penguinrandomhouse.com/books/610257/project-hail-mary-by-andy-weir/",
+     "domain": "penguinrandomhouse.com",
+     "label": "Penguin Random House, *Project Hail Mary* by Andy Weir. https://www.penguinrandomhouse.com/books/610257/project-hail-mary-by-andy-weir/. Accessed December 21, 2026"
+    },
+    {
+     "marker": 34,
+     "href": "https://en.wikipedia.org/wiki/Rendezvous_with_Rama",
+     "domain": "en.wikipedia.org",
+     "label": "Wikipedia, “Rendezvous with Rama.” https://en.wikipedia.org/wiki/Rendezvous_with_Rama. Accessed December 21, 2026"
+    },
+    {
+     "marker": 35,
+     "href": "https://en.wikipedia.org/wiki/The_Black_Cloud",
+     "domain": "en.wikipedia.org",
+     "label": "Wikipedia, “The Black Cloud.” https://en.wikipedia.org/wiki/The_Black_Cloud. Accessed December 21, 2026"
+    }
+   ]
+  },
+  {
+   "page": "/what-if-the-alien-isnt-a-person-at-all/",
+   "text": "Forward’s Dragon’s Egg and Hal Clement’s Mission of Gravity make bodies and planetary physics shape cognition itself. That matters because real biology supplies one technological species and several non-human intelligences—octopuses, social insects, corvids—but no second example of a technological civilisation. Hard SF is a way of testing which assumptions about minds are load-bearing.",
+   "modality": "inference",
+   "markers": [
+    1,
+    5,
+    7,
+    8,
+    21,
+    22,
+    23
+   ],
+   "refs": [
+    {
+     "marker": 1,
+     "href": "https://www.rifters.com/real/Blindsight.htm",
+     "domain": "rifters.com",
+     "label": "Peter Watts, *Blindsight*, official text page. https://www.rifters.com/real/Blindsight.htm. Accessed December 21, 2026"
+    },
+    {
+     "marker": 5,
+     "href": "https://english.lem.pl/works/novels/solaris",
+     "domain": "english.lem.pl",
+     "label": "Stanisław Lem, *Solaris*, official author site. https://english.lem.pl/works/novels/solaris. Accessed December 21, 2026"
+    },
+    {
+     "marker": 7,
+     "href": "https://en.wikipedia.org/wiki/Mission_of_Gravity",
+     "domain": "en.wikipedia.org",
+     "label": "Wikipedia, “Mission of Gravity.” https://en.wikipedia.org/wiki/Mission_of_Gravity. Accessed December 21, 2026"
+    },
+    {
+     "marker": 8,
+     "href": "https://www.simonandschuster.com/books/Dragons-Egg/Robert-L-Forward/9780345435293",
+     "domain": "simonandschuster.com",
+     "label": "Simon & Schuster, *Dragon’s Egg* by Robert L. Forward. https://www.simonandschuster.com/books/Dragons-Egg/Robert-L-Forward/9780345435293. Accessed December 21, 2026"
+    },
+    {
+     "marker": 21,
+     "href": "https://en.wikipedia.org/wiki/Cephalopod_intelligence",
+     "domain": "en.wikipedia.org",
+     "label": "Wikipedia, “Cephalopod intelligence.” https://en.wikipedia.org/wiki/Cephalopod_intelligence. Accessed December 21, 2026"
+    },
+    {
+     "marker": 22,
+     "href": "https://www.pnas.org/doi/10.1073/pnas.1001821107",
+     "domain": "pnas.org",
+     "label": "“The evolution of eusociality,” *Proceedings of the National Academy of Sciences*. https://www.pnas.org/doi/10.1073/pnas.1001821107. Accessed December 21, 2026"
+    },
+    {
+     "marker": 23,
+     "href": "https://astrobiology.nasa.gov/research/life/",
+     "domain": "astrobiology.nasa.gov",
+     "label": "NASA Astrobiology, “The Search for Life.” https://astrobiology.nasa.gov/research/life/. Accessed December 21, 2026"
+    }
+   ]
+  },
+  {
+   "page": "/what-if-the-alien-isnt-a-person-at-all/",
+   "text": "These are not the same thing, and there is no consensus definition of consciousness. In philosophy, multiple realizability is the idea that the same mental state could in principle be implemented in different physical systems. The Chinese Room argument asks whether symbol manipulation alone could produce understanding. Hard SF is unusually well placed to turn those abstractions into a first-contact problem.",
+   "modality": "speculation",
+   "markers": [
+    2,
+    3,
+    4
+   ],
+   "refs": [
+    {
+     "marker": 2,
+     "href": "https://plato.stanford.edu/entries/consciousness/",
+     "domain": "plato.stanford.edu",
+     "label": "Stanford Encyclopedia of Philosophy, “Consciousness.” https://plato.stanford.edu/entries/consciousness/. Accessed December 21, 2026"
+    },
+    {
+     "marker": 3,
+     "href": "https://plato.stanford.edu/entries/chinese-room/",
+     "domain": "plato.stanford.edu",
+     "label": "Stanford Encyclopedia of Philosophy, “The Chinese Room Argument.” https://plato.stanford.edu/entries/chinese-room/. Accessed December 21, 2026"
+    },
+    {
+     "marker": 4,
+     "href": "https://plato.stanford.edu/entries/multiple-realizability/",
+     "domain": "plato.stanford.edu",
+     "label": "Stanford Encyclopedia of Philosophy, “Multiple Realizability.” https://plato.stanford.edu/entries/multiple-realizability/. Accessed December 21, 2026"
+    }
+   ]
+  },
+  {
+   "page": "/what-if-the-alien-isnt-a-person-at-all/",
+   "text": "The novel’s aliens are intelligent and dangerous, but the book’s central challenge is whether consciousness adds anything to intelligence. Watts uses neurology and evolutionary biology to make the question concrete; it is a thought experiment, not a claim that real aliens would be like this.",
+   "modality": "speculation",
+   "markers": [
+    1
+   ],
+   "refs": [
+    {
+     "marker": 1,
+     "href": "https://www.rifters.com/real/Blindsight.htm",
+     "domain": "rifters.com",
+     "label": "Peter Watts, *Blindsight*, official text page. https://www.rifters.com/real/Blindsight.htm. Accessed December 21, 2026"
+    }
+   ]
+  },
+  {
+   "page": "/what-if-the-alien-isnt-a-person-at-all/",
+   "text": "Lem’s Solaris makes the alien an ocean whose behaviour prompts endless human theories; the novel is less about decoding a message than about the failure of human categories. Fred Hoyle’s The Black Cloud presents an interstellar intelligence with no human-like body, forcing humans to ask what counts as a person.",
+   "modality": "inference",
+   "markers": [
+    5,
+    6
+   ],
+   "refs": [
+    {
+     "marker": 5,
+     "href": "https://english.lem.pl/works/novels/solaris",
+     "domain": "english.lem.pl",
+     "label": "Stanisław Lem, *Solaris*, official author site. https://english.lem.pl/works/novels/solaris. Accessed December 21, 2026"
+    },
+    {
+     "marker": 6,
+     "href": "https://en.wikipedia.org/wiki/The_Black_Cloud",
+     "domain": "en.wikipedia.org",
+     "label": "Wikipedia, “The Black Cloud.” https://en.wikipedia.org/wiki/The_Black_Cloud. Accessed December 21, 2026"
+    }
+   ]
+  },
+  {
+   "page": "/what-if-the-alien-isnt-a-person-at-all/",
+   "text": "The genre’s aliens range from humanoid to radically inhuman, but the strongest hard-SF examples make the difference structural rather than decorative.",
+   "modality": "statement",
+   "markers": [
+    28
+   ],
+   "refs": [
+    {
+     "marker": 28,
+     "href": "https://sf-encyclopedia.com/entry/aliens",
+     "domain": "sf-encyclopedia.com",
+     "label": "Science Fiction Encyclopedia, “Aliens.” https://sf-encyclopedia.com/entry/aliens. Accessed December 21, 2026"
+    }
+   ]
+  },
+  {
+   "page": "/what-if-the-alien-isnt-a-person-at-all/",
+   "text": "Hal Clement’s Mission of Gravity is set on a high-gravity world whose native life is small and many-legged and built for crushing weight; the human expedition must work with aliens whose engineering and movement follow from that environment. Robert L.",
+   "modality": "statement",
+   "markers": [
+    7
+   ],
+   "refs": [
+    {
+     "marker": 7,
+     "href": "https://en.wikipedia.org/wiki/Mission_of_Gravity",
+     "domain": "en.wikipedia.org",
+     "label": "Wikipedia, “Mission of Gravity.” https://en.wikipedia.org/wiki/Mission_of_Gravity. Accessed December 21, 2026"
+    }
+   ]
+  },
+  {
+   "page": "/what-if-the-alien-isnt-a-person-at-all/",
+   "text": "Forward’s Dragon’s Egg places a civilisation on a neutron star, where extreme gravity and time rates make human contact unfold across many alien generations. Adrian Tchaikovsky’s Children of Time imagines a civilisation arising from arachnid biology, with senses and social patterns that are not human. James L.",
+   "modality": "speculation",
+   "markers": [
+    8,
+    9
+   ],
+   "refs": [
+    {
+     "marker": 8,
+     "href": "https://www.simonandschuster.com/books/Dragons-Egg/Robert-L-Forward/9780345435293",
+     "domain": "simonandschuster.com",
+     "label": "Simon & Schuster, *Dragon’s Egg* by Robert L. Forward. https://www.simonandschuster.com/books/Dragons-Egg/Robert-L-Forward/9780345435293. Accessed December 21, 2026"
+    },
+    {
+     "marker": 9,
+     "href": "https://www.panmacmillan.com/authors/adrian-tchaikovsky/children-of-time/9781447273301",
+     "domain": "panmacmillan.com",
+     "label": "Pan Macmillan, *Children of Time* by Adrian Tchaikovsky. https://www.panmacmillan.com/authors/adrian-tchaikovsky/children-of-time/9781447273301. Accessed December 21, 2026"
+    }
+   ]
+  },
+  {
+   "page": "/what-if-the-alien-isnt-a-person-at-all/",
+   "text": "Cambias’s A Darkling Sea sets first contact in an ocean under ice, where the natives’ sensory world is shaped by water and sonar rather than air and sight. Andy Weir’s Project Hail Mary makes cooperation depend on two very differently designed bodies and senses.",
+   "modality": "statement",
+   "markers": [
+    12,
+    13
+   ],
+   "refs": [
+    {
+     "marker": 12,
+     "href": "https://en.wikipedia.org/wiki/A_Darkling_Sea",
+     "domain": "en.wikipedia.org",
+     "label": "Wikipedia, “A Darkling Sea.” https://en.wikipedia.org/wiki/A_Darkling_Sea. Accessed December 21, 2026"
+    },
+    {
+     "marker": 13,
+     "href": "https://www.penguinrandomhouse.com/books/610257/project-hail-mary-by-andy-weir/",
+     "domain": "penguinrandomhouse.com",
+     "label": "Penguin Random House, *Project Hail Mary* by Andy Weir. https://www.penguinrandomhouse.com/books/610257/project-hail-mary-by-andy-weir/. Accessed December 21, 2026"
+    }
+   ]
+  },
+  {
+   "page": "/what-if-the-alien-isnt-a-person-at-all/",
+   "text": "Cephalopods are a separate evolutionary experiment in intelligence; octopuses have large nervous systems distributed through their arms, with many neurons outside the central brain, and their behaviour is flexible in ways that are not human-like. Eusocial insects show how complex collective behaviour can emerge from many simple individuals, although a colony is not necessarily a mind. Convergent evolution has produced camera eyes, wings and intelligence independently on Earth, but contingency remains. These examples do not prove that alien intelligence will be distributed or hive-like.",
+   "modality": "statement",
+   "markers": [
+    21,
+    22,
+    27
+   ],
+   "refs": [
+    {
+     "marker": 21,
+     "href": "https://en.wikipedia.org/wiki/Cephalopod_intelligence",
+     "domain": "en.wikipedia.org",
+     "label": "Wikipedia, “Cephalopod intelligence.” https://en.wikipedia.org/wiki/Cephalopod_intelligence. Accessed December 21, 2026"
+    },
+    {
+     "marker": 22,
+     "href": "https://www.pnas.org/doi/10.1073/pnas.1001821107",
+     "domain": "pnas.org",
+     "label": "“The evolution of eusociality,” *Proceedings of the National Academy of Sciences*. https://www.pnas.org/doi/10.1073/pnas.1001821107. Accessed December 21, 2026"
+    },
+    {
+     "marker": 27,
+     "href": "https://evolution.berkeley.edu/evolution-101/mechanisms-the-processes-of-evolution/convergence/",
+     "domain": "evolution.berkeley.edu",
+     "label": "Understanding Evolution, “Convergence.” https://evolution.berkeley.edu/evolution-101/mechanisms-the-processes-of-evolution/convergence/. Accessed December 21, 2026"
+    }
+   ]
+  },
+  {
+   "page": "/what-if-the-alien-isnt-a-person-at-all/",
+   "text": "Vernor Vinge’s A Fire Upon the Deep is the classic hard-SF study of a distributed mind: its “Tines” are packs of dog-like animals that together form a single person, so identity, memory and consent are shared. That is a stronger thought experiment than a hive-mind because it asks what happens when one person has several bodies.",
+   "modality": "speculation",
+   "markers": [
+    10
+   ],
+   "refs": [
+    {
+     "marker": 10,
+     "href": "https://us.macmillan.com/books/9780812515282/afireuponthedeep",
+     "domain": "us.macmillan.com",
+     "label": "Macmillan, *A Fire Upon the Deep* by Vernor Vinge. https://us.macmillan.com/books/9780812515282/afireuponthedeep. Accessed December 21, 2026"
+    }
+   ]
+  },
+  {
+   "page": "/what-if-the-alien-isnt-a-person-at-all/",
+   "text": "Octopus arms can act semi-autonomously, and social insect colonies coordinate without central control; neither is a human-like person with multiple bodies. The value of Vinge’s invention is that it makes the difference visible.",
+   "modality": "statement",
+   "markers": [
+    21,
+    22
+   ],
+   "refs": [
+    {
+     "marker": 21,
+     "href": "https://en.wikipedia.org/wiki/Cephalopod_intelligence",
+     "domain": "en.wikipedia.org",
+     "label": "Wikipedia, “Cephalopod intelligence.” https://en.wikipedia.org/wiki/Cephalopod_intelligence. Accessed December 21, 2026"
+    },
+    {
+     "marker": 22,
+     "href": "https://www.pnas.org/doi/10.1073/pnas.1001821107",
+     "domain": "pnas.org",
+     "label": "“The evolution of eusociality,” *Proceedings of the National Academy of Sciences*. https://www.pnas.org/doi/10.1073/pnas.1001821107. Accessed December 21, 2026"
+    }
+   ]
+  },
+  {
+   "page": "/what-if-the-alien-isnt-a-person-at-all/",
+   "text": "In philosophy this is sometimes called the intentional stance—predicting a system by treating it as if it had beliefs and desires—and it is a useful shortcut that can be wrong. Animal cognition research faces the same trap: a clever octopus, crow or bee may solve a task without having human-like motives, and researchers must design experiments that do not assume them.",
+   "modality": "statement",
+   "markers": [
+    20,
+    25
+   ],
+   "refs": [
+    {
+     "marker": 20,
+     "href": "https://plato.stanford.edu/entries/cognition-animal/",
+     "domain": "plato.stanford.edu",
+     "label": "Stanford Encyclopedia of Philosophy, “Animal Cognition.” https://plato.stanford.edu/entries/cognition-animal/. Accessed December 21, 2026"
+    },
+    {
+     "marker": 25,
+     "href": "https://plato.stanford.edu/entries/intentionality/",
+     "domain": "plato.stanford.edu",
+     "label": "Stanford Encyclopedia of Philosophy, “Intentionality.” https://plato.stanford.edu/entries/intentionality/. Accessed December 21, 2026"
+    }
+   ]
+  },
+  {
+   "page": "/what-if-the-alien-isnt-a-person-at-all/",
+   "text": "Arkady and Boris Strugatsky’s Roadside Picnic imagines alien visitation that leaves a dangerous Zone and no dialogue; the aliens’ purposes are never available to the humans who scavenge the remains. Lem’s Solaris makes the ocean a screen for human projections rather than a personality. Mary Doria Russell’s The Sparrow follows a mission whose theological and cultural assumptions shape how it reads an alien civilisation, with costly results. China Miéville’s Embassytown makes language part of the aliens’ biology and social order, so human attempts to speak it become interventions rather than neutral translation. Larry Niven and Jerry Pournelle’s The Mote in God’s Eye builds a species whose life cycle drives social behaviour, forcing humans to separate biological compulsion from deliberate strategy.",
+   "modality": "speculation",
+   "markers": [
+    5,
+    11,
+    14,
+    15,
+    16
+   ],
+   "refs": [
+    {
+     "marker": 5,
+     "href": "https://english.lem.pl/works/novels/solaris",
+     "domain": "english.lem.pl",
+     "label": "Stanisław Lem, *Solaris*, official author site. https://english.lem.pl/works/novels/solaris. Accessed December 21, 2026"
+    },
+    {
+     "marker": 11,
+     "href": "https://www.simonandschuster.com/books/The-Mote-in-Gods-Eye/Larry-Niven/9780671749214",
+     "domain": "simonandschuster.com",
+     "label": "Simon & Schuster, *The Mote in God’s Eye* by Larry Niven and Jerry Pournelle. https://www.simonandschuster.com/books/The-Mote-in-Gods-Eye/Larry-Niven/9780671749214. Accessed December 21, 2026"
+    },
+    {
+     "marker": 14,
+     "href": "https://www.chicagoreviewpress.com/roadside-picnic-products-9781613743416.php",
+     "domain": "chicagoreviewpress.com",
+     "label": "Chicago Review Press, *Roadside Picnic* by Arkady and Boris Strugatsky. https://www.chicagoreviewpress.com/roadside-picnic-products-9781613743416.php. Accessed December 21, 2026"
+    },
+    {
+     "marker": 15,
+     "href": "https://www.penguinrandomhouse.com/books/21018/the-sparrow-by-mary-doria-russell/",
+     "domain": "penguinrandomhouse.com",
+     "label": "Penguin Random House, *The Sparrow* by Mary Doria Russell. https://www.penguinrandomhouse.com/books/21018/the-sparrow-by-mary-doria-russell/. Accessed December 21, 2026"
+    },
+    {
+     "marker": 16,
+     "href": "https://www.penguinrandomhouse.com/books/205661/embassytown-by-china-mieville/",
+     "domain": "penguinrandomhouse.com",
+     "label": "Penguin Random House, *Embassytown* by China Miéville. https://www.penguinrandomhouse.com/books/205661/embassytown-by-china-mieville/. Accessed December 21, 2026"
+    }
+   ]
+  },
+  {
+   "page": "/what-if-the-alien-isnt-a-person-at-all/",
+   "text": "Ted Chiang’s “Story of Your Life” is less about first contact with a body than about whether learning an alien language changes the learner’s cognition. It belongs here because it treats communication as a cognitive intervention, not a translation exercise.",
+   "modality": "inference",
+   "markers": [
+    17
+   ],
+   "refs": [
+    {
+     "marker": 17,
+     "href": "https://www.penguinrandomhouse.com/books/115655/stories-of-your-life-and-others-by-ted-chiang/",
+     "domain": "penguinrandomhouse.com",
+     "label": "Penguin Random House, *Stories of Your Life and Others* by Ted Chiang. https://www.penguinrandomhouse.com/books/115655/stories-of-your-life-and-others-by-ted-chiang/. Accessed December 21, 2026"
+    }
+   ]
+  },
+  {
+   "page": "/what-if-the-alien-isnt-a-person-at-all/",
+   "text": "Mission of Gravity, Dragon’s Egg and A Darkling Sea make bodies, gravity and senses part of the puzzle rather than costume design. Is it individual or distributed?",
+   "modality": "statement",
+   "markers": [
+    7,
+    8,
+    12
+   ],
+   "refs": [
+    {
+     "marker": 7,
+     "href": "https://en.wikipedia.org/wiki/Mission_of_Gravity",
+     "domain": "en.wikipedia.org",
+     "label": "Wikipedia, “Mission of Gravity.” https://en.wikipedia.org/wiki/Mission_of_Gravity. Accessed December 21, 2026"
+    },
+    {
+     "marker": 8,
+     "href": "https://www.simonandschuster.com/books/Dragons-Egg/Robert-L-Forward/9780345435293",
+     "domain": "simonandschuster.com",
+     "label": "Simon & Schuster, *Dragon’s Egg* by Robert L. Forward. https://www.simonandschuster.com/books/Dragons-Egg/Robert-L-Forward/9780345435293. Accessed December 21, 2026"
+    },
+    {
+     "marker": 12,
+     "href": "https://en.wikipedia.org/wiki/A_Darkling_Sea",
+     "domain": "en.wikipedia.org",
+     "label": "Wikipedia, “A Darkling Sea.” https://en.wikipedia.org/wiki/A_Darkling_Sea. Accessed December 21, 2026"
+    }
+   ]
+  },
+  {
+   "page": "/what-if-the-alien-isnt-a-person-at-all/",
+   "text": "A Fire Upon the Deep and eusocial insects raise the question of who counts as one person. Can it be intelligent without being conscious?",
+   "modality": "statement",
+   "markers": [
+    10,
+    22
+   ],
+   "refs": [
+    {
+     "marker": 10,
+     "href": "https://us.macmillan.com/books/9780812515282/afireuponthedeep",
+     "domain": "us.macmillan.com",
+     "label": "Macmillan, *A Fire Upon the Deep* by Vernor Vinge. https://us.macmillan.com/books/9780812515282/afireuponthedeep. Accessed December 21, 2026"
+    },
+    {
+     "marker": 22,
+     "href": "https://www.pnas.org/doi/10.1073/pnas.1001821107",
+     "domain": "pnas.org",
+     "label": "“The evolution of eusociality,” *Proceedings of the National Academy of Sciences*. https://www.pnas.org/doi/10.1073/pnas.1001821107. Accessed December 21, 2026"
+    }
+   ]
+  },
+  {
+   "page": "/what-if-the-alien-isnt-a-person-at-all/",
+   "text": "Blindsight and the Chinese Room argument make this a live possibility rather than a contradiction. Is its intent legible?",
+   "modality": "statement",
+   "markers": [
+    1,
+    3
+   ],
+   "refs": [
+    {
+     "marker": 1,
+     "href": "https://www.rifters.com/real/Blindsight.htm",
+     "domain": "rifters.com",
+     "label": "Peter Watts, *Blindsight*, official text page. https://www.rifters.com/real/Blindsight.htm. Accessed December 21, 2026"
+    },
+    {
+     "marker": 3,
+     "href": "https://plato.stanford.edu/entries/chinese-room/",
+     "domain": "plato.stanford.edu",
+     "label": "Stanford Encyclopedia of Philosophy, “The Chinese Room Argument.” https://plato.stanford.edu/entries/chinese-room/. Accessed December 21, 2026"
+    }
+   ]
+  },
+  {
+   "page": "/what-if-the-alien-isnt-a-person-at-all/",
+   "text": "Roadside Picnic, Solaris and The Sparrow show how easily humans project purpose onto indifference or misread a culture.",
+   "modality": "statement",
+   "markers": [
+    5,
+    14,
+    15
+   ],
+   "refs": [
+    {
+     "marker": 5,
+     "href": "https://english.lem.pl/works/novels/solaris",
+     "domain": "english.lem.pl",
+     "label": "Stanisław Lem, *Solaris*, official author site. https://english.lem.pl/works/novels/solaris. Accessed December 21, 2026"
+    },
+    {
+     "marker": 14,
+     "href": "https://www.chicagoreviewpress.com/roadside-picnic-products-9781613743416.php",
+     "domain": "chicagoreviewpress.com",
+     "label": "Chicago Review Press, *Roadside Picnic* by Arkady and Boris Strugatsky. https://www.chicagoreviewpress.com/roadside-picnic-products-9781613743416.php. Accessed December 21, 2026"
+    },
+    {
+     "marker": 15,
+     "href": "https://www.penguinrandomhouse.com/books/21018/the-sparrow-by-mary-doria-russell/",
+     "domain": "penguinrandomhouse.com",
+     "label": "Penguin Random House, *The Sparrow* by Mary Doria Russell. https://www.penguinrandomhouse.com/books/21018/the-sparrow-by-mary-doria-russell/. Accessed December 21, 2026"
+    }
+   ]
+  },
+  {
+   "page": "/what-if-the-alien-isnt-a-person-at-all/",
+   "text": "NASA’s exoplanet programme has catalogued thousands of worlds but no confirmed biosignature, and SETI has no confirmed technological signal. Claims about alien cognition are therefore extrapolations from one planet’s biology.",
+   "modality": "inference",
+   "markers": [
+    24,
+    26
+   ],
+   "refs": [
+    {
+     "marker": 24,
+     "href": "https://science.nasa.gov/exoplanets/are-we-alone/",
+     "domain": "science.nasa.gov",
+     "label": "NASA, “Are We Alone?” https://science.nasa.gov/exoplanets/are-we-alone/. Accessed December 21, 2026"
+    },
+    {
+     "marker": 26,
+     "href": "https://www.seti.org/technosignatures",
+     "domain": "seti.org",
+     "label": "SETI Institute, “Technosignatures.” https://www.seti.org/technosignatures. Accessed December 21, 2026"
+    }
+   ]
+  },
+  {
+   "page": "/what-if-the-alien-isnt-a-person-at-all/",
+   "text": "That is a thin base, and it should make readers cautious about confident claims that aliens will be hive-minded, predatory, peaceful or incomprehensible.",
+   "modality": "disputed",
+   "markers": [
+    23
+   ],
+   "refs": [
+    {
+     "marker": 23,
+     "href": "https://astrobiology.nasa.gov/research/life/",
+     "domain": "astrobiology.nasa.gov",
+     "label": "NASA Astrobiology, “The Search for Life.” https://astrobiology.nasa.gov/research/life/. Accessed December 21, 2026"
+    }
+   ]
+  },
+  {
+   "page": "/what-if-the-alien-isnt-a-person-at-all/",
+   "text": "Earth’s history shows that intelligence evolved at least once in a technological form, and independently in cephalopods, birds, mammals and insects in less technological forms. It does not tell us whether intelligence is common, whether technological intelligence is common, or whether minds like ours are typical.",
+   "modality": "statement",
+   "markers": [
+    21,
+    27
+   ],
+   "refs": [
+    {
+     "marker": 21,
+     "href": "https://en.wikipedia.org/wiki/Cephalopod_intelligence",
+     "domain": "en.wikipedia.org",
+     "label": "Wikipedia, “Cephalopod intelligence.” https://en.wikipedia.org/wiki/Cephalopod_intelligence. Accessed December 21, 2026"
+    },
+    {
+     "marker": 27,
+     "href": "https://evolution.berkeley.edu/evolution-101/mechanisms-the-processes-of-evolution/convergence/",
+     "domain": "evolution.berkeley.edu",
+     "label": "Understanding Evolution, “Convergence.” https://evolution.berkeley.edu/evolution-101/mechanisms-the-processes-of-evolution/convergence/. Accessed December 21, 2026"
+    }
+   ]
+  },
+  {
+   "page": "/what-if-the-alien-isnt-a-person-at-all/",
+   "text": "It can show what would follow if a mind were distributed, non-conscious, aquatic or shaped by high gravity; it cannot tell us that such minds exist.",
+   "modality": "statement",
+   "markers": [
+    18,
+    19
+   ],
+   "refs": [
+    {
+     "marker": 18,
+     "href": "https://sf-encyclopedia.com/entry/hard_sf",
+     "domain": "sf-encyclopedia.com",
+     "label": "Science Fiction Encyclopedia, “Hard SF.” https://sf-encyclopedia.com/entry/hard_sf. Accessed December 21, 2026"
+    },
+    {
+     "marker": 19,
+     "href": "https://sf-encyclopedia.com/entry/first_contact",
+     "domain": "sf-encyclopedia.com",
+     "label": "Science Fiction Encyclopedia, “First Contact.” https://sf-encyclopedia.com/entry/first_contact. Accessed December 21, 2026"
+    }
+   ]
+  },
+  {
+   "page": "/could-we-actually-decode-a-message/",
+   "text": "But a clear channel does not supply a dictionary, and Shannon-style information theory measures how well symbols survive noise, not what they mean. A real reply would be separated by years or decades at the nearest stars, and no extraterrestrial technological signal has yet been confirmed. That gap between signal and meaning is the engine of the best hard science fiction about decoding.",
+   "modality": "inference",
+   "markers": [
+    6,
+    7,
+    12,
+    28
+   ],
+   "refs": [
+    {
+     "marker": 6,
+     "href": "https://people.math.harvard.edu/~ctm/home/text/others/shannon/entropy/entropy.pdf",
+     "domain": "people.math.harvard.edu",
+     "label": "Claude E. Shannon, “A Mathematical Theory of Communication,” 1948. https://people.math.harvard.edu/~ctm/home/text/others/shannon/entropy/entropy.pdf. Accessed December 21, 2026"
+    },
+    {
+     "marker": 7,
+     "href": "https://plato.stanford.edu/entries/information/",
+     "domain": "plato.stanford.edu",
+     "label": "Stanford Encyclopedia of Philosophy, “Information.” https://plato.stanford.edu/entries/information/. Accessed December 21, 2026"
+    },
+    {
+     "marker": 12,
+     "href": "https://science.nasa.gov/exoplanets/what-is-a-light-year/",
+     "domain": "science.nasa.gov",
+     "label": "NASA, “What Is a Light-Year?” https://science.nasa.gov/exoplanets/what-is-a-light-year/. Accessed December 21, 2026"
+    },
+    {
+     "marker": 28,
+     "href": "https://science.nasa.gov/exoplanets/are-we-alone/",
+     "domain": "science.nasa.gov",
+     "label": "NASA, “Are We Alone?” https://science.nasa.gov/exoplanets/are-we-alone/. Accessed December 21, 2026"
+    }
+   ]
+  },
+  {
+   "page": "/could-we-actually-decode-a-message/",
+   "text": "In 1959 Giuseppe Cocconi and Philip Morrison suggested listening near the 21-centimetre hydrogen line, a frequency set by neutral hydrogen and therefore plausible for another civilisation to choose. The assumption is not that aliens speak English but that they share the periodic table and the speed of light.",
+   "modality": "inference",
+   "markers": [
+    1
+   ],
+   "refs": [
+    {
+     "marker": 1,
+     "href": "https://www.nature.com/articles/184844a0",
+     "domain": "nature.com",
+     "label": "Giuseppe Cocconi and Philip Morrison, “Searching for Interstellar Communications,” *Nature*, 1959. https://www.nature.com/articles/184844a0. Accessed December 21, 2026"
+    }
+   ]
+  },
+  {
+   "page": "/could-we-actually-decode-a-message/",
+   "text": "The 1974 Arecibo message made the same bet in a deliberately symbolic form: a 1,679-bit pattern that can be arranged as a 23-by-73 grid to reveal numbers, atomic data, a DNA-like double helix, a human figure and the Solar System. The Pioneer plaque used the hyperfine transition of hydrogen to define time and distance, and the Voyager Golden Record took a more pictorial and musical route.",
+   "modality": "statement",
+   "markers": [
+    2,
+    3,
+    4
+   ],
+   "refs": [
+    {
+     "marker": 2,
+     "href": "https://www.seti.org/arecibo-message",
+     "domain": "seti.org",
+     "label": "SETI Institute, “Arecibo Message.” https://www.seti.org/arecibo-message. Accessed December 21, 2026"
+    },
+    {
+     "marker": 3,
+     "href": "https://science.nasa.gov/resource/pioneer-plaque/",
+     "domain": "science.nasa.gov",
+     "label": "NASA, “Pioneer Plaque.” https://science.nasa.gov/resource/pioneer-plaque/. Accessed December 21, 2026"
+    },
+    {
+     "marker": 4,
+     "href": "https://science.nasa.gov/resource/voyager-golden-record/",
+     "domain": "science.nasa.gov",
+     "label": "NASA, “Voyager Golden Record.” https://science.nasa.gov/resource/voyager-golden-record/. Accessed December 21, 2026"
+    }
+   ]
+  },
+  {
+   "page": "/could-we-actually-decode-a-message/",
+   "text": "Lincos, designed by Hans Freudenthal, was more systematic: a language built from mathematical logic and related formal tools, intended to be taught by radio to an unknown listener. These projects show what a mathematical handshake can do.",
+   "modality": "statement",
+   "markers": [
+    5
+   ],
+   "refs": [
+    {
+     "marker": 5,
+     "href": "https://en.wikipedia.org/wiki/Lincos_language",
+     "domain": "en.wikipedia.org",
+     "label": "Wikipedia, “Lincos language.” https://en.wikipedia.org/wiki/Lincos_language. Accessed December 21, 2026"
+    }
+   ]
+  },
+  {
+   "page": "/could-we-actually-decode-a-message/",
+   "text": "Claude Shannon’s 1948 model treated communication as a problem of transmitting symbols through a noisy channel; it gave engineers entropy, channel capacity and coding. It did not pretend to define semantic content.",
+   "modality": "statement",
+   "markers": [
+    6
+   ],
+   "refs": [
+    {
+     "marker": 6,
+     "href": "https://people.math.harvard.edu/~ctm/home/text/others/shannon/entropy/entropy.pdf",
+     "domain": "people.math.harvard.edu",
+     "label": "Claude E. Shannon, “A Mathematical Theory of Communication,” 1948. https://people.math.harvard.edu/~ctm/home/text/others/shannon/entropy/entropy.pdf. Accessed December 21, 2026"
+    }
+   ]
+  },
+  {
+   "page": "/could-we-actually-decode-a-message/",
+   "text": "The distinction is standard in philosophy: Shannon information is about how much a message narrows a set of possibilities, while meaning depends on interpretation and context. A signal can be high-information, error-corrected and clearly artificial, and still be semantically opaque—like a compressed file with no codec, or a page in an unknown script.",
+   "modality": "inference",
+   "markers": [
+    7
+   ],
+   "refs": [
+    {
+     "marker": 7,
+     "href": "https://plato.stanford.edu/entries/information/",
+     "domain": "plato.stanford.edu",
+     "label": "Stanford Encyclopedia of Philosophy, “Information.” https://plato.stanford.edu/entries/information/. Accessed December 21, 2026"
+    }
+   ]
+  },
+  {
+   "page": "/could-we-actually-decode-a-message/",
+   "text": "What does it mean? The 1977 “Wow!” signal is the classic caution: a strong narrow-band candidate recorded for 72 seconds at the Ohio State Big Ear telescope, it was never detected again and remains a tantalising candidate rather than a decoded message. Modern technosignature work widens the target to anomalous narrow-band radio, optical pulses, structures or other artefacts that do not match known natural sources. No confirmed extraterrestrial technological signal has been announced.",
+   "modality": "reported_fact",
+   "markers": [
+    8,
+    9,
+    11,
+    14
+   ],
+   "refs": [
+    {
+     "marker": 8,
+     "href": "https://www.seti.org/technosignatures",
+     "domain": "seti.org",
+     "label": "SETI Institute, “Technosignatures.” https://www.seti.org/technosignatures. Accessed December 21, 2026"
+    },
+    {
+     "marker": 9,
+     "href": "https://www.seti.org/post-detection-protocol",
+     "domain": "seti.org",
+     "label": "SETI Institute, “Post-Detection Protocol.” https://www.seti.org/post-detection-protocol. Accessed December 21, 2026"
+    },
+    {
+     "marker": 11,
+     "href": "https://science.nasa.gov/universe/search-for-life/searching-for-life-in-the-universe/",
+     "domain": "science.nasa.gov",
+     "label": "NASA, “Searching for Life in the Universe.” https://science.nasa.gov/universe/search-for-life/searching-for-life-in-the-universe/. Accessed December 21, 2026"
+    },
+    {
+     "marker": 14,
+     "href": "https://www.seti.org/wow-signal",
+     "domain": "seti.org",
+     "label": "SETI Institute, “Wow! Signal.” https://www.seti.org/wow-signal. Accessed December 21, 2026"
+    }
+   ]
+  },
+  {
+   "page": "/could-we-actually-decode-a-message/",
+   "text": "A scientific project detects a neutrino stream from space and spends years trying to extract a message; the problem is not lack of signal but the absence of a shared framework for interpreting it. Lem’s Solaris goes further by removing the radio-signal frame: the alien ocean behaves in ways that provoke human theories but never yields a clean conversation. Together they make a point hard SF often forgets: decoding is not a gadget, and contact is not the same as comprehension.",
+   "modality": "statement",
+   "markers": [
+    16,
+    17
+   ],
+   "refs": [
+    {
+     "marker": 16,
+     "href": "https://mitpress.mit.edu/9780262621052/his-masters-voice/",
+     "domain": "mitpress.mit.edu",
+     "label": "MIT Press, *His Master’s Voice* by Stanisław Lem. https://mitpress.mit.edu/9780262621052/his-masters-voice/. Accessed December 21, 2026"
+    },
+    {
+     "marker": 17,
+     "href": "https://english.lem.pl/works/novels/solaris",
+     "domain": "english.lem.pl",
+     "label": "Stanisław Lem, *Solaris*, official author site. https://english.lem.pl/works/novels/solaris. Accessed December 21, 2026"
+    }
+   ]
+  },
+  {
+   "page": "/could-we-actually-decode-a-message/",
+   "text": "James Gunn’s The Listeners follows a long-running listening programme and treats detection as an institutional, generational activity. Jack McDevitt’s The Hercules Text follows a received signal into scientific and political consequences; the text can change a society before anyone fully understands it. Fred Hoyle and John Elliot’s A for Andromeda turns a radio message into a construction programme, making the practical stakes of decoding concrete. Carl Sagan’s Contact uses a mathematical pattern as the first layer of contact and then ties later layers to public proof, politics and scepticism.",
+   "modality": "statement",
+   "markers": [
+    15,
+    18,
+    19,
+    24
+   ],
+   "refs": [
+    {
+     "marker": 15,
+     "href": "https://www.simonandschuster.com/books/Contact/Carl-Sagan/9780671004101",
+     "domain": "simonandschuster.com",
+     "label": "Simon & Schuster, *Contact* by Carl Sagan. https://www.simonandschuster.com/books/Contact/Carl-Sagan/9780671004101. Accessed December 21, 2026"
+    },
+    {
+     "marker": 18,
+     "href": "https://en.wikipedia.org/wiki/The_Listeners_(novel)",
+     "domain": "en.wikipedia.org",
+     "label": "Wikipedia, “The Listeners (novel).” https://en.wikipedia.org/wiki/The_Listeners_(novel). Accessed December 21, 2026"
+    },
+    {
+     "marker": 19,
+     "href": "https://en.wikipedia.org/wiki/The_Hercules_Text",
+     "domain": "en.wikipedia.org",
+     "label": "Wikipedia, “The Hercules Text.” https://en.wikipedia.org/wiki/The_Hercules_Text. Accessed December 21, 2026"
+    },
+    {
+     "marker": 24,
+     "href": "https://en.wikipedia.org/wiki/A_for_Andromeda",
+     "domain": "en.wikipedia.org",
+     "label": "Wikipedia, “A for Andromeda.” https://en.wikipedia.org/wiki/A_for_Andromeda. Accessed December 21, 2026"
+    }
+   ]
+  },
+  {
+   "page": "/could-we-actually-decode-a-message/",
+   "text": "Ted Chiang’s “Story of Your Life” makes translation a cognitive experiment: learning an alien language is not just matching words to objects but altering how time and causality are parsed. China Miéville’s Embassytown makes language political: the alien Language is bound to truth and social order, so human attempts to speak it become interventions rather than neutral translations. Neither is a radio-decoding story in the narrow sense, but both expose the assumption behind Lincos and the Arecibo message—that a shared formal core will scale into shared meaning.",
+   "modality": "statement",
+   "markers": [
+    20,
+    21
+   ],
+   "refs": [
+    {
+     "marker": 20,
+     "href": "https://www.penguinrandomhouse.com/books/115655/stories-of-your-life-and-others-by-ted-chiang/",
+     "domain": "penguinrandomhouse.com",
+     "label": "Penguin Random House, *Stories of Your Life and Others* by Ted Chiang. https://www.penguinrandomhouse.com/books/115655/stories-of-your-life-and-others-by-ted-chiang/. Accessed December 21, 2026"
+    },
+    {
+     "marker": 21,
+     "href": "https://www.penguinrandomhouse.com/books/205661/embassytown-by-china-mieville/",
+     "domain": "penguinrandomhouse.com",
+     "label": "Penguin Random House, *Embassytown* by China Miéville. https://www.penguinrandomhouse.com/books/205661/embassytown-by-china-mieville/. Accessed December 21, 2026"
+    }
+   ]
+  },
+  {
+   "page": "/could-we-actually-decode-a-message/",
+   "text": "Against those, A for Andromeda and Contact show the opposite risk: a message that is decoded enough to be actionable. The gap between actionable and understood is where hard SF does its best work.",
+   "modality": "statement",
+   "markers": [
+    15,
+    24
+   ],
+   "refs": [
+    {
+     "marker": 15,
+     "href": "https://www.simonandschuster.com/books/Contact/Carl-Sagan/9780671004101",
+     "domain": "simonandschuster.com",
+     "label": "Simon & Schuster, *Contact* by Carl Sagan. https://www.simonandschuster.com/books/Contact/Carl-Sagan/9780671004101. Accessed December 21, 2026"
+    },
+    {
+     "marker": 24,
+     "href": "https://en.wikipedia.org/wiki/A_for_Andromeda",
+     "domain": "en.wikipedia.org",
+     "label": "Wikipedia, “A for Andromeda.” https://en.wikipedia.org/wiki/A_for_Andromeda. Accessed December 21, 2026"
+    }
+   ]
+  },
+  {
+   "page": "/could-we-actually-decode-a-message/",
+   "text": "Proxima Centauri, the nearest star, is about 4.24 light-years away, so a radio question sent today could not receive a reply for more than eight and a half years; a conversation with a civilisation thousands of light-years away would be measured in millennia. The IAA’s post-detection principles accordingly call for verification, notification of relevant authorities and international consultation before any reply is sent; the SETI Institute’s protocol describes a similar sequence. These are detection-response guidelines, not a manual for a dialogue.",
+   "modality": "inference",
+   "markers": [
+    9,
+    10,
+    12,
+    13
+   ],
+   "refs": [
+    {
+     "marker": 9,
+     "href": "https://www.seti.org/post-detection-protocol",
+     "domain": "seti.org",
+     "label": "SETI Institute, “Post-Detection Protocol.” https://www.seti.org/post-detection-protocol. Accessed December 21, 2026"
+    },
+    {
+     "marker": 10,
+     "href": "https://iaaseti.org/en/declaration-of-principles/",
+     "domain": "iaaseti.org",
+     "label": "IAA SETI Permanent Committee, “Declaration of Principles Concerning Activities Following the Detection of Extraterrestrial Intelligence.” https://iaaseti.org/en/declaration-of-principles/. Accessed December 21, 2026"
+    },
+    {
+     "marker": 12,
+     "href": "https://science.nasa.gov/exoplanets/what-is-a-light-year/",
+     "domain": "science.nasa.gov",
+     "label": "NASA, “What Is a Light-Year?” https://science.nasa.gov/exoplanets/what-is-a-light-year/. Accessed December 21, 2026"
+    },
+    {
+     "marker": 13,
+     "href": "https://science.nasa.gov/exoplanet-catalog/proxima-centauri-b/",
+     "domain": "science.nasa.gov",
+     "label": "NASA, “Proxima Centauri b.” https://science.nasa.gov/exoplanet-catalog/proxima-centauri-b/. Accessed December 21, 2026"
+    }
+   ]
+  },
+  {
+   "page": "/could-we-actually-decode-a-message/",
+   "text": "Liu Cixin’s The Three-Body Problem turns a received message into a strategic problem in which answering is itself a political act. Robert L.",
+   "modality": "statement",
+   "markers": [
+    22
+   ],
+   "refs": [
+    {
+     "marker": 22,
+     "href": "https://us.macmillan.com/books/9780765382030/thethreebodyproblem",
+     "domain": "us.macmillan.com",
+     "label": "Macmillan, *The Three-Body Problem* by Cixin Liu. https://us.macmillan.com/books/9780765382030/thethreebodyproblem. Accessed December 21, 2026"
+    }
+   ]
+  },
+  {
+   "page": "/could-we-actually-decode-a-message/",
+   "text": "Forward’s Dragon’s Egg uses the extreme time scales of a neutron-star civilisation to make a human–alien exchange span generations. Gunn’s The Listeners makes patience the central virtue.",
+   "modality": "statement",
+   "markers": [
+    23
+   ],
+   "refs": [
+    {
+     "marker": 23,
+     "href": "https://www.simonandschuster.com/books/Dragons-Egg/Robert-L-Forward/9780345435293",
+     "domain": "simonandschuster.com",
+     "label": "Simon & Schuster, *Dragon’s Egg* by Robert L. Forward. https://www.simonandschuster.com/books/Dragons-Egg/Robert-L-Forward/9780345435293. Accessed December 21, 2026"
+    }
+   ]
+  },
+  {
+   "page": "/could-we-actually-decode-a-message/",
+   "text": "Even Lincos, the most ambitious mathematical language, assumes a sender willing to teach and a receiver willing to learn over a very long time.",
+   "modality": "statement",
+   "markers": [
+    5
+   ],
+   "refs": [
+    {
+     "marker": 5,
+     "href": "https://en.wikipedia.org/wiki/Lincos_language",
+     "domain": "en.wikipedia.org",
+     "label": "Wikipedia, “Lincos language.” https://en.wikipedia.org/wiki/Lincos_language. Accessed December 21, 2026"
+    }
+   ]
+  },
+  {
+   "page": "/could-we-actually-decode-a-message/",
+   "text": "METI International promotes research on messaging extraterrestrial intelligence, but the field is divided over whether sending is a scientific duty, a reasonable gamble or an unnecessary risk. The protocol question and the decoding question interact: a message that is easy to decode may be easy to misunderstand, and a reply that is clear may commit people who never consented.",
+   "modality": "speculation",
+   "markers": [
+    25
+   ],
+   "refs": [
+    {
+     "marker": 25,
+     "href": "https://meti.org/",
+     "domain": "meti.org",
+     "label": "METI International. https://meti.org/. Accessed December 21, 2026"
+    }
+   ]
+  },
+  {
+   "page": "/could-we-actually-decode-a-message/",
+   "text": "Hard SF is a spectrum rather than a certificate, but the scientific record suggests four useful tests.",
+   "modality": "inference",
+   "markers": [
+    27
+   ],
+   "refs": [
+    {
+     "marker": 27,
+     "href": "https://sf-encyclopedia.com/entry/hard_sf",
+     "domain": "sf-encyclopedia.com",
+     "label": "Science Fiction Encyclopedia, “Hard SF.” https://sf-encyclopedia.com/entry/hard_sf. Accessed December 21, 2026"
+    }
+   ]
+  },
+  {
+   "page": "/could-we-actually-decode-a-message/",
+   "text": "A mathematical handshake can establish counting and basic physics, but not culture, history or intention. Artificiality is not meaning.",
+   "modality": "statement",
+   "markers": [
+    1,
+    5
+   ],
+   "refs": [
+    {
+     "marker": 1,
+     "href": "https://www.nature.com/articles/184844a0",
+     "domain": "nature.com",
+     "label": "Giuseppe Cocconi and Philip Morrison, “Searching for Interstellar Communications,” *Nature*, 1959. https://www.nature.com/articles/184844a0. Accessed December 21, 2026"
+    },
+    {
+     "marker": 5,
+     "href": "https://en.wikipedia.org/wiki/Lincos_language",
+     "domain": "en.wikipedia.org",
+     "label": "Wikipedia, “Lincos language.” https://en.wikipedia.org/wiki/Lincos_language. Accessed December 21, 2026"
+    }
+   ]
+  },
+  {
+   "page": "/could-we-actually-decode-a-message/",
+   "text": "A signal can pass every test for being artificial and still resist interpretation; detection and translation are separate achievements. Decoding has institutions.",
+   "modality": "statement",
+   "markers": [
+    8,
+    9
+   ],
+   "refs": [
+    {
+     "marker": 8,
+     "href": "https://www.seti.org/technosignatures",
+     "domain": "seti.org",
+     "label": "SETI Institute, “Technosignatures.” https://www.seti.org/technosignatures. Accessed December 21, 2026"
+    },
+    {
+     "marker": 9,
+     "href": "https://www.seti.org/post-detection-protocol",
+     "domain": "seti.org",
+     "label": "SETI Institute, “Post-Detection Protocol.” https://www.seti.org/post-detection-protocol. Accessed December 21, 2026"
+    }
+   ]
+  },
+  {
+   "page": "/could-we-actually-decode-a-message/",
+   "text": "Verification, consultation and the possibility of being wrong are part of the story, not obstacles to it. Reply is a separate decision.",
+   "modality": "statement",
+   "markers": [
+    10,
+    11
+   ],
+   "refs": [
+    {
+     "marker": 10,
+     "href": "https://iaaseti.org/en/declaration-of-principles/",
+     "domain": "iaaseti.org",
+     "label": "IAA SETI Permanent Committee, “Declaration of Principles Concerning Activities Following the Detection of Extraterrestrial Intelligence.” https://iaaseti.org/en/declaration-of-principles/. Accessed December 21, 2026"
+    },
+    {
+     "marker": 11,
+     "href": "https://science.nasa.gov/universe/search-for-life/searching-for-life-in-the-universe/",
+     "domain": "science.nasa.gov",
+     "label": "NASA, “Searching for Life in the Universe.” https://science.nasa.gov/universe/search-for-life/searching-for-life-in-the-universe/. Accessed December 21, 2026"
+    }
+   ]
+  },
+  {
+   "page": "/could-we-actually-decode-a-message/",
+   "text": "Light-speed delay and the absence of a global protocol make answering a generational and political choice, not the automatic final scene of a first-contact story.",
+   "modality": "statement",
+   "markers": [
+    12,
+    25
+   ],
+   "refs": [
+    {
+     "marker": 12,
+     "href": "https://science.nasa.gov/exoplanets/what-is-a-light-year/",
+     "domain": "science.nasa.gov",
+     "label": "NASA, “What Is a Light-Year?” https://science.nasa.gov/exoplanets/what-is-a-light-year/. Accessed December 21, 2026"
+    },
+    {
+     "marker": 25,
+     "href": "https://meti.org/",
+     "domain": "meti.org",
+     "label": "METI International. https://meti.org/. Accessed December 21, 2026"
+    }
+   ]
+  },
+  {
+   "page": "/could-we-actually-decode-a-message/",
+   "text": "First contact can begin with a signal, but it becomes a human problem the moment someone has to decide what the signal means—and what to do about it.",
+   "modality": "inference",
+   "markers": [
+    26
+   ],
+   "refs": [
+    {
+     "marker": 26,
+     "href": "https://sf-encyclopedia.com/entry/first_contact",
+     "domain": "sf-encyclopedia.com",
+     "label": "Science Fiction Encyclopedia, “First Contact.” https://sf-encyclopedia.com/entry/first_contact. Accessed December 21, 2026"
+    }
+   ]
+  },
+  {
+   "page": "/should-we-answer/",
+   "text": "The International Academy of Astronautics’ post-detection principles call for verification, notification and international consultation before any reply is sent, but they are voluntary guidance rather than binding law. Deliberate messaging to extraterrestrial intelligence—usually called METI or active SETI—remains contested.",
+   "modality": "disputed",
+   "markers": [
+    1,
+    2
+   ],
+   "refs": [
+    {
+     "marker": 1,
+     "href": "https://iaaseti.org/en/declaration-of-principles/",
+     "domain": "iaaseti.org",
+     "label": "International Academy of Astronautics SETI Permanent Committee, “Declaration of Principles Concerning Activities Following the Detection of Extraterrestrial Intelligence.” https://iaaseti.org/en/declaration-of-principles/. Accessed December 21, 2026"
+    },
+    {
+     "marker": 2,
+     "href": "https://www.seti.org/post-detection-protocol",
+     "domain": "seti.org",
+     "label": "SETI Institute, “Post-Detection Protocol.” https://www.seti.org/post-detection-protocol. Accessed December 21, 2026"
+    }
+   ]
+  },
+  {
+   "page": "/should-we-answer/",
+   "text": "METI International promotes research and public discussion of transmission, while critics argue that answering an unknown civilisation is an irreversible gamble made on behalf of everyone on Earth. No extraterrestrial technological signal has yet been confirmed, and the debate is therefore about a decision that has not arrived rather than a settled policy. Hard science fiction makes that unresolved choice concrete by turning a reply into a political act.",
+   "modality": "disputed",
+   "markers": [
+    6,
+    7,
+    9
+   ],
+   "refs": [
+    {
+     "marker": 6,
+     "href": "https://www.seti.org/technosignatures",
+     "domain": "seti.org",
+     "label": "SETI Institute, “Technosignatures.” https://www.seti.org/technosignatures. Accessed December 21, 2026"
+    },
+    {
+     "marker": 7,
+     "href": "https://science.nasa.gov/universe/search-for-life/searching-for-life-in-the-universe/",
+     "domain": "science.nasa.gov",
+     "label": "NASA, “Searching for Life in the Universe.” https://science.nasa.gov/universe/search-for-life/searching-for-life-in-the-universe/. Accessed December 21, 2026"
+    },
+    {
+     "marker": 9,
+     "href": "https://meti.org/",
+     "domain": "meti.org",
+     "label": "METI International. https://meti.org/. Accessed December 21, 2026"
+    }
+   ]
+  },
+  {
+   "page": "/should-we-answer/",
+   "text": "The most cited framework is the IAA’s Declaration of Principles Concerning Activities Following the Detection of Extraterrestrial Intelligence, adopted in 1989 and revised in 2010. It sets out a sequence: verify the signal, notify the relevant scientific bodies and authorities, and consult internationally before sending any response.",
+   "modality": "statement",
+   "markers": [
+    1
+   ],
+   "refs": [
+    {
+     "marker": 1,
+     "href": "https://iaaseti.org/en/declaration-of-principles/",
+     "domain": "iaaseti.org",
+     "label": "International Academy of Astronautics SETI Permanent Committee, “Declaration of Principles Concerning Activities Following the Detection of Extraterrestrial Intelligence.” https://iaaseti.org/en/declaration-of-principles/. Accessed December 21, 2026"
+    }
+   ]
+  },
+  {
+   "page": "/should-we-answer/",
+   "text": "The SETI Institute’s post-detection protocol follows a similar logic, describing verification, notification and consultation as the responsible path after a candidate detection. The IAA’s SETI Permanent Committee maintains these principles and provides a forum for discussing them.",
+   "modality": "statement",
+   "markers": [
+    2,
+    3
+   ],
+   "refs": [
+    {
+     "marker": 2,
+     "href": "https://www.seti.org/post-detection-protocol",
+     "domain": "seti.org",
+     "label": "SETI Institute, “Post-Detection Protocol.” https://www.seti.org/post-detection-protocol. Accessed December 21, 2026"
+    },
+    {
+     "marker": 3,
+     "href": "https://iaaseti.org/",
+     "domain": "iaaseti.org",
+     "label": "International Academy of Astronautics SETI Permanent Committee. https://iaaseti.org/. Accessed December 21, 2026"
+    }
+   ]
+  },
+  {
+   "page": "/should-we-answer/",
+   "text": "They are a professional code, not a treaty. The Outer Space Treaty, the main international agreement governing space activity, contains no specific rule on replying to an extraterrestrial signal. The United Nations Committee on the Peaceful Uses of Outer Space provides a diplomatic forum, but not a standing authority for first-contact decisions.",
+   "modality": "statement",
+   "markers": [
+    1,
+    4,
+    5
+   ],
+   "refs": [
+    {
+     "marker": 1,
+     "href": "https://iaaseti.org/en/declaration-of-principles/",
+     "domain": "iaaseti.org",
+     "label": "International Academy of Astronautics SETI Permanent Committee, “Declaration of Principles Concerning Activities Following the Detection of Extraterrestrial Intelligence.” https://iaaseti.org/en/declaration-of-principles/. Accessed December 21, 2026"
+    },
+    {
+     "marker": 4,
+     "href": "https://www.unoosa.org/oosa/en/ourwork/spacelaw/treaties/outerspacetreaty.html",
+     "domain": "unoosa.org",
+     "label": "United Nations Office for Outer Space Affairs, “Treaty on Principles Governing the Activities of States in the Exploration and Use of Outer Space, including the Moon and Other Celestial Bodies.” https://www.unoosa.org/oosa/en/ourwork/spacelaw/treaties/outerspacetreaty.html. Accessed December 21, 2026"
+    },
+    {
+     "marker": 5,
+     "href": "https://www.unoosa.org/oosa/en/ourwork/copuos/index.html",
+     "domain": "unoosa.org",
+     "label": "United Nations Office for Outer Space Affairs, “Committee on the Peaceful Uses of Outer Space.” https://www.unoosa.org/oosa/en/ourwork/copuos/index.html. Accessed December 21, 2026"
+    }
+   ]
+  },
+  {
+   "page": "/should-we-answer/",
+   "text": "Paul Shuch, it rates the significance of a transmission from Earth on a 0–10 scale, taking account of the power of the signal and the information content it carries. The scale is a risk-assessment tool, not a permission system.",
+   "modality": "statement",
+   "markers": [
+    10
+   ],
+   "refs": [
+    {
+     "marker": 10,
+     "href": "https://doi.org/10.1016/j.actaastro.2006.08.005",
+     "domain": "doi.org",
+     "label": "Ivan Almar and H. Paul Shuch, “The San Marino Scale: A new analytical tool for assessing transmission risk,” *Acta Astronautica*. https://doi.org/10.1016/j.actaastro.2006.08.005. Accessed December 21, 2026"
+    }
+   ]
+  },
+  {
+   "page": "/should-we-answer/",
+   "text": "Humanity has already sent a small number of deliberate messages: the 1974 Arecibo message used a binary pattern to describe basic facts about humans and the Solar System, and later projects including Cosmic Call, the Teen Age Message and A Message from Earth sent further transmissions from Earth. More recently, researchers proposed a new binary message, “A Beacon in the Galaxy,” intended for potential extraterrestrial intelligence. These projects are tiny compared with the radio leakage that has been escaping Earth for decades through broadcasts, radar and communications, but they are deliberate and designed to be noticed.",
+   "modality": "inference",
+   "markers": [
+    11,
+    12,
+    13
+   ],
+   "refs": [
+    {
+     "marker": 11,
+     "href": "https://www.seti.org/arecibo-message",
+     "domain": "seti.org",
+     "label": "SETI Institute, “Arecibo Message.” https://www.seti.org/arecibo-message. Accessed December 21, 2026"
+    },
+    {
+     "marker": 12,
+     "href": "https://en.wikipedia.org/wiki/Communication_with_extraterrestrial_intelligence",
+     "domain": "en.wikipedia.org",
+     "label": "Wikipedia, “Communication with extraterrestrial intelligence.” https://en.wikipedia.org/wiki/Communication_with_extraterrestrial_intelligence. Accessed December 21, 2026"
+    },
+    {
+     "marker": 13,
+     "href": "https://arxiv.org/abs/2204.11841",
+     "domain": "arxiv.org",
+     "label": "Jonathan Jiang et al., “A Beacon in the Galaxy: Updated Arecibo Message for Potential ETI.” https://arxiv.org/abs/2204.11841. Accessed December 21, 2026"
+    }
+   ]
+  },
+  {
+   "page": "/should-we-answer/",
+   "text": "METI International, founded in 2016, argues that deliberate messaging deserves serious scientific and public attention rather than being treated as an eccentric sideshow. Advocates point out that humans have already been transmitting unintentionally, that a well-designed message could be a gift to another civilisation, and that fear of contact should not foreclose a scientific opportunity.",
+   "modality": "speculation",
+   "markers": [
+    9
+   ],
+   "refs": [
+    {
+     "marker": 9,
+     "href": "https://meti.org/",
+     "domain": "meti.org",
+     "label": "METI International. https://meti.org/. Accessed December 21, 2026"
+    }
+   ]
+  },
+  {
+   "page": "/should-we-answer/",
+   "text": "These are not proofs of danger; they are reasons to treat transmission as a governance problem rather than a purely scientific one.",
+   "modality": "statement",
+   "markers": [
+    16
+   ],
+   "refs": [
+    {
+     "marker": 16,
+     "href": "https://lifeboat.com/ex/shouting.at.the.cosmos",
+     "domain": "lifeboat.com",
+     "label": "David Brin, “Shouting at the Cosmos.” https://lifeboat.com/ex/shouting.at.the.cosmos. Accessed December 21, 2026"
+    }
+   ]
+  },
+  {
+   "page": "/should-we-answer/",
+   "text": "In the novel, a received signal becomes a strategic problem: answering is itself a political act, and the consequences are not under the control of the person who answers. The dark forest is a thought experiment, not a scientific consensus.",
+   "modality": "speculation",
+   "markers": [
+    18
+   ],
+   "refs": [
+    {
+     "marker": 18,
+     "href": "https://us.macmillan.com/books/9780765382030/thethreebodyproblem",
+     "domain": "us.macmillan.com",
+     "label": "Macmillan, *The Three-Body Problem* by Cixin Liu. https://us.macmillan.com/books/9780765382030/thethreebodyproblem. Accessed December 21, 2026"
+    }
+   ]
+  },
+  {
+   "page": "/should-we-answer/",
+   "text": "It rests on assumptions—chains of suspicion, the difficulty of trust across interstellar distances, and the possibility that a first strike could be decisive—that are debated rather than established.",
+   "modality": "speculation",
+   "markers": [
+    17
+   ],
+   "refs": [
+    {
+     "marker": 17,
+     "href": "https://www.seti.org/fermi-paradox",
+     "domain": "seti.org",
+     "label": "SETI Institute, “Fermi Paradox.” https://www.seti.org/fermi-paradox. Accessed December 21, 2026"
+    }
+   ]
+  },
+  {
+   "page": "/should-we-answer/",
+   "text": "Stephen Hawking warned that contact with a more advanced civilisation could resemble the arrival of Columbus in the Americas, with the same unhappy consequences for the inhabitants already there. David Brin has argued that “shouting at the cosmos” is not the same as listening and that the risks deserve more caution than enthusiasts acknowledge. Against that, sceptics of the dark forest point out that interstellar travel is expensive, that a civilisation capable of reaching Earth may have little reason to be hostile, and that the Fermi paradox has many possible explanations besides universal silence.",
+   "modality": "statement",
+   "markers": [
+    14,
+    15,
+    16,
+    17
+   ],
+   "refs": [
+    {
+     "marker": 14,
+     "href": "https://www.theguardian.com/science/2010/apr/25/stephen-hawking-aliens",
+     "domain": "theguardian.com",
+     "label": "*The Guardian*, “Stephen Hawking warns over alien contact.” https://www.theguardian.com/science/2010/apr/25/stephen-hawking-aliens. Accessed December 21, 2026"
+    },
+    {
+     "marker": 15,
+     "href": "https://www.bbc.com/news/uk-10782002",
+     "domain": "bbc.com",
+     "label": "BBC News, “Hawking warns over alien contact.” https://www.bbc.com/news/uk-10782002. Accessed December 21, 2026"
+    },
+    {
+     "marker": 16,
+     "href": "https://lifeboat.com/ex/shouting.at.the.cosmos",
+     "domain": "lifeboat.com",
+     "label": "David Brin, “Shouting at the Cosmos.” https://lifeboat.com/ex/shouting.at.the.cosmos. Accessed December 21, 2026"
+    },
+    {
+     "marker": 17,
+     "href": "https://www.seti.org/fermi-paradox",
+     "domain": "seti.org",
+     "label": "SETI Institute, “Fermi Paradox.” https://www.seti.org/fermi-paradox. Accessed December 21, 2026"
+    }
+   ]
+  },
+  {
+   "page": "/should-we-answer/",
+   "text": "In The Listeners, detection is a long institutional process rather than a single heroic moment, and the question of what to do with a signal is inseparable from politics and patience. In Contact, a mathematical pattern becomes a public event, entangled with media, institutions and scepticism. In A for Andromeda, a received message becomes a construction programme, making the practical stakes of decoding and obeying a signal concrete. None of these novels settles the policy question.",
+   "modality": "statement",
+   "markers": [
+    19,
+    20,
+    22
+   ],
+   "refs": [
+    {
+     "marker": 19,
+     "href": "https://www.simonandschuster.com/books/Contact/Carl-Sagan/9780671004101",
+     "domain": "simonandschuster.com",
+     "label": "Simon & Schuster, *Contact* by Carl Sagan. https://www.simonandschuster.com/books/Contact/Carl-Sagan/9780671004101. Accessed December 21, 2026"
+    },
+    {
+     "marker": 20,
+     "href": "https://en.wikipedia.org/wiki/The_Listeners_(novel)",
+     "domain": "en.wikipedia.org",
+     "label": "Wikipedia, “The Listeners (novel).” https://en.wikipedia.org/wiki/The_Listeners_(novel). Accessed December 21, 2026"
+    },
+    {
+     "marker": 22,
+     "href": "https://en.wikipedia.org/wiki/A_for_Andromeda",
+     "domain": "en.wikipedia.org",
+     "label": "Wikipedia, “A for Andromeda.” https://en.wikipedia.org/wiki/A_for_Andromeda. Accessed December 21, 2026"
+    }
+   ]
+  },
+  {
+   "page": "/should-we-answer/",
+   "text": "The IAA principles are non-binding, the Outer Space Treaty does not address signals directly, and the UN Committee on the Peaceful Uses of Outer Space is a forum rather than a regulator. A private organisation, a company or a single well-funded individual could transmit a message without waiting for international agreement.",
+   "modality": "statement",
+   "markers": [
+    1,
+    4,
+    5
+   ],
+   "refs": [
+    {
+     "marker": 1,
+     "href": "https://iaaseti.org/en/declaration-of-principles/",
+     "domain": "iaaseti.org",
+     "label": "International Academy of Astronautics SETI Permanent Committee, “Declaration of Principles Concerning Activities Following the Detection of Extraterrestrial Intelligence.” https://iaaseti.org/en/declaration-of-principles/. Accessed December 21, 2026"
+    },
+    {
+     "marker": 4,
+     "href": "https://www.unoosa.org/oosa/en/ourwork/spacelaw/treaties/outerspacetreaty.html",
+     "domain": "unoosa.org",
+     "label": "United Nations Office for Outer Space Affairs, “Treaty on Principles Governing the Activities of States in the Exploration and Use of Outer Space, including the Moon and Other Celestial Bodies.” https://www.unoosa.org/oosa/en/ourwork/spacelaw/treaties/outerspacetreaty.html. Accessed December 21, 2026"
+    },
+    {
+     "marker": 5,
+     "href": "https://www.unoosa.org/oosa/en/ourwork/copuos/index.html",
+     "domain": "unoosa.org",
+     "label": "United Nations Office for Outer Space Affairs, “Committee on the Peaceful Uses of Outer Space.” https://www.unoosa.org/oosa/en/ourwork/copuos/index.html. Accessed December 21, 2026"
+    }
+   ]
+  },
+  {
+   "page": "/should-we-answer/",
+   "text": "The post-detection principles would be triggered by a detected signal, but they do not govern pre-emptive messaging.",
+   "modality": "statement",
+   "markers": [
+    2
+   ],
+   "refs": [
+    {
+     "marker": 2,
+     "href": "https://www.seti.org/post-detection-protocol",
+     "domain": "seti.org",
+     "label": "SETI Institute, “Post-Detection Protocol.” https://www.seti.org/post-detection-protocol. Accessed December 21, 2026"
+    }
+   ]
+  },
+  {
+   "page": "/should-we-answer/",
+   "text": "Contact places discovery inside public institutions and media scrutiny. The Sparrow treats a mission-driven contact as an anthropological and theological disaster shaped by colonial habits. Roadside Picnic imagines visitation that leaves a dangerous Zone and no dialogue at all, a reminder that contact need not be conversational. The Three-Body Problem makes a reply a strategic act with consequences beyond the sender’s control.",
+   "modality": "speculation",
+   "markers": [
+    18,
+    19,
+    23,
+    24
+   ],
+   "refs": [
+    {
+     "marker": 18,
+     "href": "https://us.macmillan.com/books/9780765382030/thethreebodyproblem",
+     "domain": "us.macmillan.com",
+     "label": "Macmillan, *The Three-Body Problem* by Cixin Liu. https://us.macmillan.com/books/9780765382030/thethreebodyproblem. Accessed December 21, 2026"
+    },
+    {
+     "marker": 19,
+     "href": "https://www.simonandschuster.com/books/Contact/Carl-Sagan/9780671004101",
+     "domain": "simonandschuster.com",
+     "label": "Simon & Schuster, *Contact* by Carl Sagan. https://www.simonandschuster.com/books/Contact/Carl-Sagan/9780671004101. Accessed December 21, 2026"
+    },
+    {
+     "marker": 23,
+     "href": "https://www.chicagoreviewpress.com/roadside-picnic-products-9781613743416.php",
+     "domain": "chicagoreviewpress.com",
+     "label": "Chicago Review Press, *Roadside Picnic* by Arkady and Boris Strugatsky. https://www.chicagoreviewpress.com/roadside-picnic-products-9781613743416.php. Accessed December 21, 2026"
+    },
+    {
+     "marker": 24,
+     "href": "https://www.penguinrandomhouse.com/books/21018/the-sparrow-by-mary-doria-russell/",
+     "domain": "penguinrandomhouse.com",
+     "label": "Penguin Random House, *The Sparrow* by Mary Doria Russell. https://www.penguinrandomhouse.com/books/21018/the-sparrow-by-mary-doria-russell/. Accessed December 21, 2026"
+    }
+   ]
+  },
+  {
+   "page": "/should-we-answer/",
+   "text": "The policy question is therefore not only “are aliens dangerous?” It is “who is authorised to gamble on our behalf?” The IAA principles answer that question procedurally—verify, notify, consult—but they do not create an enforcement mechanism. The San Marino Scale offers a way to compare transmissions, but it does not resolve who should decide. The debate is stuck between a professional ethic and a planetary risk.",
+   "modality": "inference",
+   "markers": [
+    1,
+    10
+   ],
+   "refs": [
+    {
+     "marker": 1,
+     "href": "https://iaaseti.org/en/declaration-of-principles/",
+     "domain": "iaaseti.org",
+     "label": "International Academy of Astronautics SETI Permanent Committee, “Declaration of Principles Concerning Activities Following the Detection of Extraterrestrial Intelligence.” https://iaaseti.org/en/declaration-of-principles/. Accessed December 21, 2026"
+    },
+    {
+     "marker": 10,
+     "href": "https://doi.org/10.1016/j.actaastro.2006.08.005",
+     "domain": "doi.org",
+     "label": "Ivan Almar and H. Paul Shuch, “The San Marino Scale: A new analytical tool for assessing transmission risk,” *Acta Astronautica*. https://doi.org/10.1016/j.actaastro.2006.08.005. Accessed December 21, 2026"
+    }
+   ]
+  },
+  {
+   "page": "/should-we-answer/",
+   "text": "It shows that detection and interpretation are separate achievements: a signal can be real and artificial without being understood, as in His Master’s Voice. It shows that contact is institutional: The Listeners and Contact make the state, the media and the scientific community part of the story. It shows that a message can be a programme rather than a conversation, as in A for Andromeda. And it shows that the human party may arrive with assumptions that make disaster more likely, as in The Sparrow.",
+   "modality": "inference",
+   "markers": [
+    19,
+    20,
+    21,
+    22,
+    24
+   ],
+   "refs": [
+    {
+     "marker": 19,
+     "href": "https://www.simonandschuster.com/books/Contact/Carl-Sagan/9780671004101",
+     "domain": "simonandschuster.com",
+     "label": "Simon & Schuster, *Contact* by Carl Sagan. https://www.simonandschuster.com/books/Contact/Carl-Sagan/9780671004101. Accessed December 21, 2026"
+    },
+    {
+     "marker": 20,
+     "href": "https://en.wikipedia.org/wiki/The_Listeners_(novel)",
+     "domain": "en.wikipedia.org",
+     "label": "Wikipedia, “The Listeners (novel).” https://en.wikipedia.org/wiki/The_Listeners_(novel). Accessed December 21, 2026"
+    },
+    {
+     "marker": 21,
+     "href": "https://mitpress.mit.edu/9780262621052/his-masters-voice/",
+     "domain": "mitpress.mit.edu",
+     "label": "MIT Press, *His Master’s Voice* by Stanisław Lem. https://mitpress.mit.edu/9780262621052/his-masters-voice/. Accessed December 21, 2026"
+    },
+    {
+     "marker": 22,
+     "href": "https://en.wikipedia.org/wiki/A_for_Andromeda",
+     "domain": "en.wikipedia.org",
+     "label": "Wikipedia, “A for Andromeda.” https://en.wikipedia.org/wiki/A_for_Andromeda. Accessed December 21, 2026"
+    },
+    {
+     "marker": 24,
+     "href": "https://www.penguinrandomhouse.com/books/21018/the-sparrow-by-mary-doria-russell/",
+     "domain": "penguinrandomhouse.com",
+     "label": "Penguin Random House, *The Sparrow* by Mary Doria Russell. https://www.penguinrandomhouse.com/books/21018/the-sparrow-by-mary-doria-russell/. Accessed December 21, 2026"
+    }
+   ]
+  },
+  {
+   "page": "/should-we-answer/",
+   "text": "Hard SF is a spectrum rather than a certificate, and many novels compress decades of light-speed delay into a single narrative or invent faster-than-light communication to keep the plot moving. The strongest first-contact fiction uses the delay as a constraint: a reply is a commitment that outlasts the people who make it. That is also the real policy problem.",
+   "modality": "statement",
+   "markers": [
+    25,
+    30
+   ],
+   "refs": [
+    {
+     "marker": 25,
+     "href": "https://sf-encyclopedia.com/entry/first_contact",
+     "domain": "sf-encyclopedia.com",
+     "label": "Science Fiction Encyclopedia, “First Contact.” https://sf-encyclopedia.com/entry/first_contact. Accessed December 21, 2026"
+    },
+    {
+     "marker": 30,
+     "href": "https://sf-encyclopedia.com/entry/hard_sf",
+     "domain": "sf-encyclopedia.com",
+     "label": "Science Fiction Encyclopedia, “Hard SF.” https://sf-encyclopedia.com/entry/hard_sf. Accessed December 21, 2026"
+    }
+   ]
+  },
+  {
+   "page": "/should-we-answer/",
+   "text": "No confirmed extraterrestrial technological signal exists, and no biosignature has been confirmed on an exoplanet. Candidate signals such as the 1977 “Wow!” detection have not been confirmed as artificial, and estimates of how many communicative civilisations might exist remain highly uncertain. METI International continues to promote research and discussion, while critics continue to argue for caution. The IAA principles remain voluntary, and there is no binding international ban on deliberate transmission.",
+   "modality": "inference",
+   "markers": [
+    1,
+    6,
+    9,
+    26,
+    28,
+    29
+   ],
+   "refs": [
+    {
+     "marker": 1,
+     "href": "https://iaaseti.org/en/declaration-of-principles/",
+     "domain": "iaaseti.org",
+     "label": "International Academy of Astronautics SETI Permanent Committee, “Declaration of Principles Concerning Activities Following the Detection of Extraterrestrial Intelligence.” https://iaaseti.org/en/declaration-of-principles/. Accessed December 21, 2026"
+    },
+    {
+     "marker": 6,
+     "href": "https://www.seti.org/technosignatures",
+     "domain": "seti.org",
+     "label": "SETI Institute, “Technosignatures.” https://www.seti.org/technosignatures. Accessed December 21, 2026"
+    },
+    {
+     "marker": 9,
+     "href": "https://meti.org/",
+     "domain": "meti.org",
+     "label": "METI International. https://meti.org/. Accessed December 21, 2026"
+    },
+    {
+     "marker": 26,
+     "href": "https://science.nasa.gov/exoplanets/are-we-alone/",
+     "domain": "science.nasa.gov",
+     "label": "NASA, “Are We Alone?” https://science.nasa.gov/exoplanets/are-we-alone/. Accessed December 21, 2026"
+    },
+    {
+     "marker": 28,
+     "href": "https://www.seti.org/wow-signal",
+     "domain": "seti.org",
+     "label": "SETI Institute, “Wow! Signal.” https://www.seti.org/wow-signal. Accessed December 21, 2026"
+    },
+    {
+     "marker": 29,
+     "href": "https://www.seti.org/drake-equation",
+     "domain": "seti.org",
+     "label": "SETI Institute, “Drake Equation.” https://www.seti.org/drake-equation. Accessed December 21, 2026"
+    }
+   ]
+  },
+  {
+   "page": "/should-we-answer/",
+   "text": "Until then, the METI debate is a test of how a species handles an irreversible decision under uncertainty—and hard SF remains one of the best places to see that test clearly.",
+   "modality": "statement",
+   "markers": [
+    27
+   ],
+   "refs": [
+    {
+     "marker": 27,
+     "href": "https://www.scientificamerican.com/article/should-we-send-messages-to-aliens/",
+     "domain": "scientificamerican.com",
+     "label": "*Scientific American*, “Should We Send Messages to Aliens?” https://www.scientificamerican.com/article/should-we-send-messages-to-aliens/. Accessed December 21, 2026"
+    }
+   ]
+  }
+ ]
+}

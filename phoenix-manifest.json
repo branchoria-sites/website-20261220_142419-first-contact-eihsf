@@ -1,0 +1,146 @@
+{
+  "schema_version": "1.2",
+  "site": {
+    "id": "l1-20261220-b-first-contact-hsf",
+    "identity_source": "legacy_job_id",
+    "network": "unassigned",
+    "title": "Hard Contact",
+    "canonical_url": "https://branchoria-sites.github.io",
+    "description": "Practical guides on Hard Contact, organized for fast browsing and comparison.",
+    "primary_focus_id": "science",
+    "focus_ids": [
+      "science",
+      "technology",
+      "logical-thinking"
+    ],
+    "primary_topic_ids": [],
+    "primary_subject_ids": []
+  },
+  "release_id": "release-d10bfe3d499709be0922",
+  "previous_release_id": "",
+  "generated_at": "2026-12-21T00:24:30Z",
+  "entity_entrypoints": [],
+  "pages": [
+    {
+      "id": "l1-20261220-b-first-contact-hsf:page:2cb1e5c0a864f1bc46cfd5f1",
+      "logical_id": "first-contact-with-extraterrestria-b12e88",
+      "identity_source": "article_manifest",
+      "canonical_url": "https://branchoria-sites.github.io/first-contact-with-extraterrestrial/",
+      "title": "How Would Humanity Handle First Contact With an Alien Mind?",
+      "summary": "In hard science fiction, first contact with extraterrestrial intelligence is usually less a handshake than a problem of evidence, translation and risk.",
+      "hierarchy": {
+        "level": 1,
+        "parent_id": null
+      },
+      "tags": [
+        "first-contact-with-extraterrestrial-intelligence-i"
+      ],
+      "entities": [],
+      "entity_ids": [],
+      "collection_ids": [],
+      "time_periods": [],
+      "topic_ids": [],
+      "geography_ids": [],
+      "content_fingerprint": "sha256:8d78a9d5bf6a5ced2ab390ae7c2eabdbeb031aa371089ffc5f107de32df2b6aa",
+      "reconciliation_fingerprint": "sha256:b559a1f88dd87f683306900f5dcf9e8b4f671a1d7eb5d4ad983b2206a2fd0503",
+      "updated_at": "2026-12-21T00:24:09Z"
+    },
+    {
+      "id": "l1-20261220-b-first-contact-hsf:page:29590d63f7e3b2d304d2898b",
+      "logical_id": "first-contact-with-extraterrestria-b12e88-alien-minds-cognition-b52a7e",
+      "identity_source": "article_manifest",
+      "canonical_url": "https://branchoria-sites.github.io/what-if-the-alien-isnt-a-person-at-all/",
+      "title": "Alien Minds",
+      "summary": "Many hard SF encounters turn not on language but on biology, asking whether intelligence can exist without human-style consciousness or intent.",
+      "hierarchy": {
+        "level": 2,
+        "parent_id": "l1-20261220-b-first-contact-hsf:page:2cb1e5c0a864f1bc46cfd5f1"
+      },
+      "tags": [
+        "first-contact-with-extraterrestrial-intelligence-i",
+        "alien-minds"
+      ],
+      "entities": [],
+      "entity_ids": [],
+      "collection_ids": [],
+      "time_periods": [],
+      "topic_ids": [],
+      "geography_ids": [],
+      "content_fingerprint": "sha256:c903ae27734b3146b2a5dde549048bbdb6e98fe060012dedb2c85da0399de8bd",
+      "reconciliation_fingerprint": "sha256:0b279c38ecc2d4b6d8874417d105f8833594b192747af4870c77bfff8990f33f",
+      "updated_at": "2026-12-21T00:24:21Z"
+    },
+    {
+      "id": "l1-20261220-b-first-contact-hsf:page:7d006133008de561c3a6d8fe",
+      "logical_id": "first-contact-with-extraterrestria-b12e88-decoding-alien-signals-3f6dad",
+      "identity_source": "article_manifest",
+      "canonical_url": "https://branchoria-sites.github.io/could-we-actually-decode-a-message/",
+      "title": "Decoding Signals",
+      "summary": "Mathematical handshakes such as Lincos and the Arecibo message offer a starting point, but a clear channel can still carry meaning no human can read.",
+      "hierarchy": {
+        "level": 2,
+        "parent_id": "l1-20261220-b-first-contact-hsf:page:2cb1e5c0a864f1bc46cfd5f1"
+      },
+      "tags": [
+        "first-contact-with-extraterrestrial-intelligence-i",
+        "decoding-signals"
+      ],
+      "entities": [],
+      "entity_ids": [],
+      "collection_ids": [],
+      "time_periods": [],
+      "topic_ids": [],
+      "geography_ids": [],
+      "content_fingerprint": "sha256:a48b66a5c191b396721328a2211f6b879fe225a8965faab4ec1e48cece48c08a",
+      "reconciliation_fingerprint": "sha256:7bcdb5d39f6621c5b4746b5e06a45fe1712648bdaef7239a417f638f75c6aecc",
+      "updated_at": "2026-12-21T00:24:25Z"
+    },
+    {
+      "id": "l1-20261220-b-first-contact-hsf:page:353bad15ea80b76d418d01e8",
+      "logical_id": "first-contact-with-extraterrestria-b12e88:index",
+      "identity_source": "generated_parent_logical_id",
+      "canonical_url": "https://branchoria-sites.github.io/first-contact-with-extraterrestrial-intelligence-i/contents/",
+      "title": "All Topics",
+      "summary": "Guide to sub-topic pages of First contact with extraterrestrial intelligence i, covering Alien Minds, Decoding Signals and Should We Answer.",
+      "hierarchy": {
+        "level": 2,
+        "parent_id": "l1-20261220-b-first-contact-hsf:page:2cb1e5c0a864f1bc46cfd5f1"
+      },
+      "tags": [],
+      "entities": [],
+      "entity_ids": [],
+      "collection_ids": [],
+      "time_periods": [],
+      "topic_ids": [],
+      "geography_ids": [],
+      "content_fingerprint": "sha256:585285f2173fc413642c35dab5ae1dc154f491ced83b3644f0daa061c9eda500",
+      "reconciliation_fingerprint": "sha256:083252504fe937b33bb0a08428e1eeaab3d7b2025a64024bf484f02422031eb0",
+      "updated_at": "2026-12-21"
+    },
+    {
+      "id": "l1-20261220-b-first-contact-hsf:page:0e34199910adcad10c69ebbd",
+      "logical_id": "first-contact-with-extraterrestria-b12e88-meti-reply-debate-78215f",
+      "identity_source": "article_manifest",
+      "canonical_url": "https://branchoria-sites.github.io/should-we-answer/",
+      "title": "Should We Answer",
+      "summary": "Post-detection principles call for verification and consultation, but they do not settle whether deliberately transmitting a reply is wise.",
+      "hierarchy": {
+        "level": 2,
+        "parent_id": "l1-20261220-b-first-contact-hsf:page:2cb1e5c0a864f1bc46cfd5f1"
+      },
+      "tags": [
+        "first-contact-with-extraterrestrial-intelligence-i",
+        "should-we-answer"
+      ],
+      "entities": [],
+      "entity_ids": [],
+      "collection_ids": [],
+      "time_periods": [],
+      "topic_ids": [],
+      "geography_ids": [],
+      "content_fingerprint": "sha256:1e952b152f76c35db4807031ded8c94257b1b7bad1281111d8421d52d9d274e2",
+      "reconciliation_fingerprint": "sha256:abdcbdd93319aafdc72fb9ab0804047464bc0a0034a866c7aa74e970ba9cdba5",
+      "updated_at": "2026-12-21T00:24:15Z"
+    }
+  ]
+}

@@ -1,0 +1,433 @@
+{
+  "site_id": "l1-20261220-b-first-contact-hsf",
+  "status": "measured",
+  "pages_read": 5,
+  "pages_with_violations": 0,
+  "total_violations": 0,
+  "pages": [
+    {
+      "path": "First_contact_with_extraterrestria_b12e88.md",
+      "audit": {
+        "schema_version": 1,
+        "headings": [
+          {
+            "level": 1,
+            "text": "How Would Humanity Handle First Contact With an Alien Mind?",
+            "position": 0,
+            "id": null
+          },
+          {
+            "level": 2,
+            "text": "Follow this branch",
+            "position": 883,
+            "id": null
+          },
+          {
+            "level": 3,
+            "text": "More in this section",
+            "position": 1028,
+            "id": null
+          },
+          {
+            "level": 2,
+            "text": "Introduction",
+            "position": 2268,
+            "id": null
+          },
+          {
+            "level": 2,
+            "text": "Hard SF Turns Contact into an Evidence Problem",
+            "position": 6842,
+            "id": null
+          },
+          {
+            "level": 2,
+            "text": "Signals, Mathematics and the Limits of Decoding",
+            "position": 16911,
+            "id": null
+          },
+          {
+            "level": 2,
+            "text": "Language, Time and the Myth of the Universal Translator",
+            "position": 28138,
+            "id": null
+          },
+          {
+            "level": 2,
+            "text": "Alien Minds That Are Not Human Minds",
+            "position": 33509,
+            "id": null
+          },
+          {
+            "level": 2,
+            "text": "Contact as Politics, Ethics and Survival",
+            "position": 42675,
+            "id": null
+          },
+          {
+            "level": 2,
+            "text": "What Hard SF Gets Right—and What It Compresses",
+            "position": 51096,
+            "id": null
+          },
+          {
+            "level": 2,
+            "text": "A Short Shelf by Question",
+            "position": 56862,
+            "id": null
+          },
+          {
+            "level": 2,
+            "text": "Marketplace Samples",
+            "position": 71507,
+            "id": "merchant-block-title"
+          },
+          {
+            "level": 3,
+            "text": "Star Trek First Contact Movie Poster 3x4 Mini Ad 1996 USS Enterprise E Sci-Fi",
+            "position": 76988,
+            "id": null
+          },
+          {
+            "level": 3,
+            "text": "Vintage 2-Sided Sci-Fi Poster - Star Trek First Contact & Mars Attacks 11\"x16\"",
+            "position": 81392,
+            "id": null
+          },
+          {
+            "level": 3,
+            "text": "Star Trek First Contact LaserDisc 1996 Sci-Fi Widescreen THX Dolby w/ poster",
+            "position": 85756,
+            "id": null
+          },
+          {
+            "level": 3,
+            "text": "Arrival (2016) Sci-Fi Movie Poster, Alien First Contact Film Wall Art",
+            "position": 90113,
+            "id": null
+          },
+          {
+            "level": 2,
+            "text": "Endnotes",
+            "position": 93634,
+            "id": null
+          }
+        ],
+        "skipped_levels": [],
+        "multiple_h1": [],
+        "no_initial_h1": false,
+        "empty_headings": [],
+        "advisories": {
+          "no_subsection_after_h1": []
+        },
+        "summary": {
+          "total_headings": 17,
+          "violation_count": 0,
+          "h1_count": 1
+        }
+      }
+    },
+    {
+      "path": "First_contact_with_extraterrestria_b12e88_alien_minds_cognition_b52a7e.md",
+      "audit": {
+        "schema_version": 1,
+        "headings": [
+          {
+            "level": 1,
+            "text": "What If the Alien Isn't a Person at All?",
+            "position": 0,
+            "id": null
+          },
+          {
+            "level": 2,
+            "text": "Follow this branch",
+            "position": 859,
+            "id": null
+          },
+          {
+            "level": 3,
+            "text": "More in this section",
+            "position": 1004,
+            "id": null
+          },
+          {
+            "level": 2,
+            "text": "Introduction",
+            "position": 2294,
+            "id": null
+          },
+          {
+            "level": 2,
+            "text": "Intelligence Without a Human-Style Self",
+            "position": 8162,
+            "id": null
+          },
+          {
+            "level": 2,
+            "text": "Bodies Build Minds",
+            "position": 15650,
+            "id": null
+          },
+          {
+            "level": 3,
+            "text": "Distributed Minds and Collective Selves",
+            "position": 23484,
+            "id": null
+          },
+          {
+            "level": 2,
+            "text": "Reading Intent Across a Species Gap",
+            "position": 27506,
+            "id": null
+          },
+          {
+            "level": 2,
+            "text": "What Would Count as Contact With a Non-Human Mind?",
+            "position": 35873,
+            "id": null
+          },
+          {
+            "level": 2,
+            "text": "Where Hard SF Stops and Real Biology Begins",
+            "position": 45241,
+            "id": null
+          },
+          {
+            "level": 2,
+            "text": "Endnotes",
+            "position": 51521,
+            "id": null
+          }
+        ],
+        "skipped_levels": [],
+        "multiple_h1": [],
+        "no_initial_h1": false,
+        "empty_headings": [],
+        "advisories": {
+          "no_subsection_after_h1": []
+        },
+        "summary": {
+          "total_headings": 11,
+          "violation_count": 0,
+          "h1_count": 1
+        }
+      }
+    },
+    {
+      "path": "First_contact_with_extraterrestria_b12e88_decoding_alien_signals_3f6dad.md",
+      "audit": {
+        "schema_version": 1,
+        "headings": [
+          {
+            "level": 1,
+            "text": "Could We Actually Decode a Message From Another Star?",
+            "position": 0,
+            "id": null
+          },
+          {
+            "level": 2,
+            "text": "Follow this branch",
+            "position": 873,
+            "id": null
+          },
+          {
+            "level": 3,
+            "text": "More in this section",
+            "position": 1018,
+            "id": null
+          },
+          {
+            "level": 2,
+            "text": "Introduction",
+            "position": 2299,
+            "id": null
+          },
+          {
+            "level": 2,
+            "text": "Mathematics Gives a Handshake, Not a Dictionary",
+            "position": 5879,
+            "id": null
+          },
+          {
+            "level": 2,
+            "text": "A Clear Channel Can Still Be Semantically Empty",
+            "position": 10702,
+            "id": null
+          },
+          {
+            "level": 2,
+            "text": "Lem’s Master’s Voice and the Limits of Interpretation",
+            "position": 18070,
+            "id": null
+          },
+          {
+            "level": 2,
+            "text": "Language and Metaphor Break the Mathematical Handshake",
+            "position": 24047,
+            "id": null
+          },
+          {
+            "level": 2,
+            "text": "The Long Reply Is a Generational Problem",
+            "position": 29255,
+            "id": null
+          },
+          {
+            "level": 2,
+            "text": "Four Tests for a Believable Decoding Story",
+            "position": 36691,
+            "id": null
+          },
+          {
+            "level": 2,
+            "text": "Endnotes",
+            "position": 45723,
+            "id": null
+          }
+        ],
+        "skipped_levels": [],
+        "multiple_h1": [],
+        "no_initial_h1": false,
+        "empty_headings": [],
+        "advisories": {
+          "no_subsection_after_h1": []
+        },
+        "summary": {
+          "total_headings": 11,
+          "violation_count": 0,
+          "h1_count": 1
+        }
+      }
+    },
+    {
+      "path": "First_contact_with_extraterrestria_b12e88_index.md",
+      "audit": {
+        "schema_version": 1,
+        "headings": [
+          {
+            "level": 1,
+            "text": "First contact with extraterrestrial intelligence i: All Topics",
+            "position": 0,
+            "id": null
+          },
+          {
+            "level": 2,
+            "text": "Explore Topics in First contact with extraterrestrial intelligence i",
+            "position": 72,
+            "id": null
+          }
+        ],
+        "skipped_levels": [],
+        "multiple_h1": [],
+        "no_initial_h1": false,
+        "empty_headings": [],
+        "advisories": {
+          "no_subsection_after_h1": []
+        },
+        "summary": {
+          "total_headings": 2,
+          "violation_count": 0,
+          "h1_count": 1
+        }
+      }
+    },
+    {
+      "path": "First_contact_with_extraterrestria_b12e88_meti_reply_debate_78215f.md",
+      "audit": {
+        "schema_version": 1,
+        "headings": [
+          {
+            "level": 1,
+            "text": "Should Humanity Reply to an Alien Signal?",
+            "position": 0,
+            "id": null
+          },
+          {
+            "level": 2,
+            "text": "Follow this branch",
+            "position": 877,
+            "id": null
+          },
+          {
+            "level": 3,
+            "text": "More in this section",
+            "position": 1022,
+            "id": null
+          },
+          {
+            "level": 2,
+            "text": "Introduction",
+            "position": 2333,
+            "id": null
+          },
+          {
+            "level": 2,
+            "text": "What Post-Detection Principles Actually Require",
+            "position": 6768,
+            "id": null
+          },
+          {
+            "level": 2,
+            "text": "Why Answering Is Not the Same as Listening",
+            "position": 15478,
+            "id": null
+          },
+          {
+            "level": 2,
+            "text": "The Dark Forest Case for Silence",
+            "position": 21561,
+            "id": null
+          },
+          {
+            "level": 2,
+            "text": "Who Speaks for Earth?",
+            "position": 30477,
+            "id": null
+          },
+          {
+            "level": 2,
+            "text": "What Hard SF Adds to the Policy Debate",
+            "position": 40756,
+            "id": null
+          },
+          {
+            "level": 2,
+            "text": "Where the Debate Stands",
+            "position": 47818,
+            "id": null
+          },
+          {
+            "level": 2,
+            "text": "Marketplace Samples",
+            "position": 54041,
+            "id": "merchant-block-title"
+          },
+          {
+            "level": 3,
+            "text": "Red Alien Signal Framed Art Print Framed Wall Art Poster Canvas Print Picture",
+            "position": 59488,
+            "id": null
+          },
+          {
+            "level": 2,
+            "text": "Endnotes",
+            "position": 62968,
+            "id": null
+          }
+        ],
+        "skipped_levels": [],
+        "multiple_h1": [],
+        "no_initial_h1": false,
+        "empty_headings": [],
+        "advisories": {
+          "no_subsection_after_h1": []
+        },
+        "summary": {
+          "total_headings": 13,
+          "violation_count": 0,
+          "h1_count": 1
+        }
+      }
+    }
+  ]
+}

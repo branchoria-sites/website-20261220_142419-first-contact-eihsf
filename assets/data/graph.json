@@ -1,0 +1,1175 @@
+{
+ "nodes": [
+  {
+   "id": "/first-contact-with-extraterrestrial/",
+   "label": "How Would Humanity Handle First Contact With an Alien Mind?",
+   "kind": "page",
+   "words": 1995
+  },
+  {
+   "id": "/what-if-the-alien-isnt-a-person-at-all/",
+   "label": "What If the Alien Isn't a Person at All?",
+   "kind": "page",
+   "words": 1495
+  },
+  {
+   "id": "/could-we-actually-decode-a-message/",
+   "label": "Could We Actually Decode a Message From Another Star?",
+   "kind": "page",
+   "words": 1528
+  },
+  {
+   "id": "/should-we-answer/",
+   "label": "Should Humanity Reply to an Alien Signal?",
+   "kind": "page",
+   "words": 1624
+  }
+ ],
+ "edges": [
+  {
+   "source": "/first-contact-with-extraterrestrial/",
+   "target": "/could-we-actually-decode-a-message/",
+   "kind": "links_to"
+  },
+  {
+   "source": "/first-contact-with-extraterrestrial/",
+   "target": "/should-we-answer/",
+   "kind": "links_to"
+  },
+  {
+   "source": "/first-contact-with-extraterrestrial/",
+   "target": "/what-if-the-alien-isnt-a-person-at-all/",
+   "kind": "links_to"
+  },
+  {
+   "source": "/first-contact-with-extraterrestrial/",
+   "target": "https://sf-encyclopedia.com/entry/hard_sf",
+   "kind": "cites"
+  },
+  {
+   "source": "/first-contact-with-extraterrestrial/",
+   "target": "https://sf-encyclopedia.com/entry/first_contact",
+   "kind": "cites"
+  },
+  {
+   "source": "/first-contact-with-extraterrestrial/",
+   "target": "https://iaaseti.org/en/declaration-of-principles/",
+   "kind": "cites"
+  },
+  {
+   "source": "/first-contact-with-extraterrestrial/",
+   "target": "https://www.seti.org/post-detection-protocol",
+   "kind": "cites"
+  },
+  {
+   "source": "/first-contact-with-extraterrestrial/",
+   "target": "https://science.nasa.gov/universe/search-for-life/searching-for-life-in-the-universe/",
+   "kind": "cites"
+  },
+  {
+   "source": "/first-contact-with-extraterrestrial/",
+   "target": "https://sf-encyclopedia.com/entry/hard_sf",
+   "kind": "cites"
+  },
+  {
+   "source": "/first-contact-with-extraterrestrial/",
+   "target": "https://sf-encyclopedia.com/entry/first_contact",
+   "kind": "cites"
+  },
+  {
+   "source": "/first-contact-with-extraterrestrial/",
+   "target": "https://www.seti.org/drake-equation",
+   "kind": "cites"
+  },
+  {
+   "source": "/first-contact-with-extraterrestrial/",
+   "target": "https://www.seti.org/fermi-paradox",
+   "kind": "cites"
+  },
+  {
+   "source": "/first-contact-with-extraterrestrial/",
+   "target": "https://nickbostrom.com/papers/greatfilter.html",
+   "kind": "cites"
+  },
+  {
+   "source": "/first-contact-with-extraterrestrial/",
+   "target": "https://www.seti.org/technosignatures",
+   "kind": "cites"
+  },
+  {
+   "source": "/first-contact-with-extraterrestrial/",
+   "target": "https://iaaseti.org/en/declaration-of-principles/",
+   "kind": "cites"
+  },
+  {
+   "source": "/first-contact-with-extraterrestrial/",
+   "target": "https://www.seti.org/post-detection-protocol",
+   "kind": "cites"
+  },
+  {
+   "source": "/first-contact-with-extraterrestrial/",
+   "target": "https://science.nasa.gov/universe/search-for-life/searching-for-life-in-the-universe/",
+   "kind": "cites"
+  },
+  {
+   "source": "/first-contact-with-extraterrestrial/",
+   "target": "https://science.nasa.gov/exoplanets/are-we-alone/",
+   "kind": "cites"
+  },
+  {
+   "source": "/first-contact-with-extraterrestrial/",
+   "target": "https://www.simonandschuster.com/books/Contact/Carl-Sagan/9780671004101",
+   "kind": "cites"
+  },
+  {
+   "source": "/first-contact-with-extraterrestrial/",
+   "target": "https://en.wikipedia.org/wiki/The_Listeners_(novel)",
+   "kind": "cites"
+  },
+  {
+   "source": "/first-contact-with-extraterrestrial/",
+   "target": "https://www.seti.org/arecibo-message",
+   "kind": "cites"
+  },
+  {
+   "source": "/first-contact-with-extraterrestrial/",
+   "target": "https://science.nasa.gov/resource/pioneer-plaque/",
+   "kind": "cites"
+  },
+  {
+   "source": "/first-contact-with-extraterrestrial/",
+   "target": "https://science.nasa.gov/resource/voyager-golden-record/",
+   "kind": "cites"
+  },
+  {
+   "source": "/first-contact-with-extraterrestrial/",
+   "target": "https://en.wikipedia.org/wiki/Lincos_language",
+   "kind": "cites"
+  },
+  {
+   "source": "/first-contact-with-extraterrestrial/",
+   "target": "https://www.simonandschuster.com/books/Contact/Carl-Sagan/9780671004101",
+   "kind": "cites"
+  },
+  {
+   "source": "/first-contact-with-extraterrestrial/",
+   "target": "https://en.wikipedia.org/wiki/The_Hercules_Text",
+   "kind": "cites"
+  },
+  {
+   "source": "/first-contact-with-extraterrestrial/",
+   "target": "https://mitpress.mit.edu/9780262621052/his-masters-voice/",
+   "kind": "cites"
+  },
+  {
+   "source": "/first-contact-with-extraterrestrial/",
+   "target": "https://english.lem.pl/works/novels/solaris",
+   "kind": "cites"
+  },
+  {
+   "source": "/first-contact-with-extraterrestrial/",
+   "target": "https://people.math.harvard.edu/~ctm/home/text/others/shannon/entropy/entropy.pdf",
+   "kind": "cites"
+  },
+  {
+   "source": "/first-contact-with-extraterrestrial/",
+   "target": "https://meti.org/",
+   "kind": "cites"
+  },
+  {
+   "source": "/first-contact-with-extraterrestrial/",
+   "target": "https://iaaseti.org/en/declaration-of-principles/",
+   "kind": "cites"
+  },
+  {
+   "source": "/first-contact-with-extraterrestrial/",
+   "target": "https://www.penguinrandomhouse.com/books/115655/stories-of-your-life-and-others-by-ted-chiang/",
+   "kind": "cites"
+  },
+  {
+   "source": "/first-contact-with-extraterrestrial/",
+   "target": "https://www.imdb.com/title/tt2543164/",
+   "kind": "cites"
+  },
+  {
+   "source": "/first-contact-with-extraterrestrial/",
+   "target": "https://www.penguinrandomhouse.com/books/205661/embassytown-by-china-mieville/",
+   "kind": "cites"
+  },
+  {
+   "source": "/first-contact-with-extraterrestrial/",
+   "target": "https://www.seti.org/interspecies-communication",
+   "kind": "cites"
+  },
+  {
+   "source": "/first-contact-with-extraterrestrial/",
+   "target": "https://people.math.harvard.edu/~ctm/home/text/others/shannon/entropy/entropy.pdf",
+   "kind": "cites"
+  },
+  {
+   "source": "/first-contact-with-extraterrestrial/",
+   "target": "https://www.rifters.com/real/Blindsight.htm",
+   "kind": "cites"
+  },
+  {
+   "source": "/first-contact-with-extraterrestrial/",
+   "target": "https://plato.stanford.edu/entries/chinese-room/",
+   "kind": "cites"
+  },
+  {
+   "source": "/first-contact-with-extraterrestrial/",
+   "target": "https://us.macmillan.com/books/9780812515282/afireuponthedeep",
+   "kind": "cites"
+  },
+  {
+   "source": "/first-contact-with-extraterrestrial/",
+   "target": "https://www.simonandschuster.com/books/Dragons-Egg/Robert-L-Forward/9780345435293",
+   "kind": "cites"
+  },
+  {
+   "source": "/first-contact-with-extraterrestrial/",
+   "target": "https://en.wikipedia.org/wiki/Mission_of_Gravity",
+   "kind": "cites"
+  },
+  {
+   "source": "/first-contact-with-extraterrestrial/",
+   "target": "https://www.panmacmillan.com/authors/adrian-tchaikovsky/children-of-time/9781447273301",
+   "kind": "cites"
+  },
+  {
+   "source": "/first-contact-with-extraterrestrial/",
+   "target": "https://www.penguinrandomhouse.com/books/610257/project-hail-mary-by-andy-weir/",
+   "kind": "cites"
+  },
+  {
+   "source": "/first-contact-with-extraterrestrial/",
+   "target": "https://www.simonandschuster.com/books/The-Mote-in-Gods-Eye/Larry-Niven/9780671749214",
+   "kind": "cites"
+  },
+  {
+   "source": "/first-contact-with-extraterrestrial/",
+   "target": "https://us.macmillan.com/books/9780765382030/thethreebodyproblem",
+   "kind": "cites"
+  },
+  {
+   "source": "/first-contact-with-extraterrestrial/",
+   "target": "https://www.seti.org/fermi-paradox",
+   "kind": "cites"
+  },
+  {
+   "source": "/first-contact-with-extraterrestrial/",
+   "target": "https://meti.org/",
+   "kind": "cites"
+  },
+  {
+   "source": "/first-contact-with-extraterrestrial/",
+   "target": "https://www.chicagoreviewpress.com/roadside-picnic-products-9781613743416.php",
+   "kind": "cites"
+  },
+  {
+   "source": "/first-contact-with-extraterrestrial/",
+   "target": "https://en.wikipedia.org/wiki/Rendezvous_with_Rama",
+   "kind": "cites"
+  },
+  {
+   "source": "/first-contact-with-extraterrestrial/",
+   "target": "https://en.wikipedia.org/wiki/The_Black_Cloud",
+   "kind": "cites"
+  },
+  {
+   "source": "/first-contact-with-extraterrestrial/",
+   "target": "https://www.penguinrandomhouse.com/books/21018/the-sparrow-by-mary-doria-russell/",
+   "kind": "cites"
+  },
+  {
+   "source": "/first-contact-with-extraterrestrial/",
+   "target": "https://www.simonandschuster.com/books/Contact/Carl-Sagan/9780671004101",
+   "kind": "cites"
+  },
+  {
+   "source": "/first-contact-with-extraterrestrial/",
+   "target": "https://www.penguinrandomhouse.com/books/21018/the-sparrow-by-mary-doria-russell/",
+   "kind": "cites"
+  },
+  {
+   "source": "/first-contact-with-extraterrestrial/",
+   "target": "https://iaaseti.org/en/declaration-of-principles/",
+   "kind": "cites"
+  },
+  {
+   "source": "/first-contact-with-extraterrestrial/",
+   "target": "https://www.seti.org/post-detection-protocol",
+   "kind": "cites"
+  },
+  {
+   "source": "/first-contact-with-extraterrestrial/",
+   "target": "https://sf-encyclopedia.com/entry/hard_sf",
+   "kind": "cites"
+  },
+  {
+   "source": "/first-contact-with-extraterrestrial/",
+   "target": "https://science.nasa.gov/universe/search-for-life/searching-for-life-in-the-universe/",
+   "kind": "cites"
+  },
+  {
+   "source": "/first-contact-with-extraterrestrial/",
+   "target": "https://science.nasa.gov/exoplanets/are-we-alone/",
+   "kind": "cites"
+  },
+  {
+   "source": "/first-contact-with-extraterrestrial/",
+   "target": "https://www.simonandschuster.com/books/Contact/Carl-Sagan/9780671004101",
+   "kind": "cites"
+  },
+  {
+   "source": "/first-contact-with-extraterrestrial/",
+   "target": "https://en.wikipedia.org/wiki/The_Listeners_(novel)",
+   "kind": "cites"
+  },
+  {
+   "source": "/first-contact-with-extraterrestrial/",
+   "target": "https://mitpress.mit.edu/9780262621052/his-masters-voice/",
+   "kind": "cites"
+  },
+  {
+   "source": "/first-contact-with-extraterrestrial/",
+   "target": "https://english.lem.pl/works/novels/solaris",
+   "kind": "cites"
+  },
+  {
+   "source": "/first-contact-with-extraterrestrial/",
+   "target": "https://www.penguinrandomhouse.com/books/115655/stories-of-your-life-and-others-by-ted-chiang/",
+   "kind": "cites"
+  },
+  {
+   "source": "/first-contact-with-extraterrestrial/",
+   "target": "https://www.penguinrandomhouse.com/books/205661/embassytown-by-china-mieville/",
+   "kind": "cites"
+  },
+  {
+   "source": "/first-contact-with-extraterrestrial/",
+   "target": "https://www.rifters.com/real/Blindsight.htm",
+   "kind": "cites"
+  },
+  {
+   "source": "/first-contact-with-extraterrestrial/",
+   "target": "https://us.macmillan.com/books/9780812515282/afireuponthedeep",
+   "kind": "cites"
+  },
+  {
+   "source": "/first-contact-with-extraterrestrial/",
+   "target": "https://www.simonandschuster.com/books/Dragons-Egg/Robert-L-Forward/9780345435293",
+   "kind": "cites"
+  },
+  {
+   "source": "/first-contact-with-extraterrestrial/",
+   "target": "https://us.macmillan.com/books/9780765382030/thethreebodyproblem",
+   "kind": "cites"
+  },
+  {
+   "source": "/first-contact-with-extraterrestrial/",
+   "target": "https://www.simonandschuster.com/books/The-Mote-in-Gods-Eye/Larry-Niven/9780671749214",
+   "kind": "cites"
+  },
+  {
+   "source": "/first-contact-with-extraterrestrial/",
+   "target": "https://www.penguinrandomhouse.com/books/21018/the-sparrow-by-mary-doria-russell/",
+   "kind": "cites"
+  },
+  {
+   "source": "/first-contact-with-extraterrestrial/",
+   "target": "https://www.chicagoreviewpress.com/roadside-picnic-products-9781613743416.php",
+   "kind": "cites"
+  },
+  {
+   "source": "/first-contact-with-extraterrestrial/",
+   "target": "https://en.wikipedia.org/wiki/Rendezvous_with_Rama",
+   "kind": "cites"
+  },
+  {
+   "source": "/first-contact-with-extraterrestrial/",
+   "target": "https://en.wikipedia.org/wiki/Mission_of_Gravity",
+   "kind": "cites"
+  },
+  {
+   "source": "/first-contact-with-extraterrestrial/",
+   "target": "https://en.wikipedia.org/wiki/The_Black_Cloud",
+   "kind": "cites"
+  },
+  {
+   "source": "/first-contact-with-extraterrestrial/",
+   "target": "https://www.penguinrandomhouse.com/books/610257/project-hail-mary-by-andy-weir/",
+   "kind": "cites"
+  },
+  {
+   "source": "/what-if-the-alien-isnt-a-person-at-all/",
+   "target": "/could-we-actually-decode-a-message/",
+   "kind": "links_to"
+  },
+  {
+   "source": "/what-if-the-alien-isnt-a-person-at-all/",
+   "target": "/first-contact-with-extraterrestrial/",
+   "kind": "links_to"
+  },
+  {
+   "source": "/what-if-the-alien-isnt-a-person-at-all/",
+   "target": "/should-we-answer/",
+   "kind": "links_to"
+  },
+  {
+   "source": "/what-if-the-alien-isnt-a-person-at-all/",
+   "target": "https://www.rifters.com/real/Blindsight.htm",
+   "kind": "cites"
+  },
+  {
+   "source": "/what-if-the-alien-isnt-a-person-at-all/",
+   "target": "https://english.lem.pl/works/novels/solaris",
+   "kind": "cites"
+  },
+  {
+   "source": "/what-if-the-alien-isnt-a-person-at-all/",
+   "target": "https://www.simonandschuster.com/books/Dragons-Egg/Robert-L-Forward/9780345435293",
+   "kind": "cites"
+  },
+  {
+   "source": "/what-if-the-alien-isnt-a-person-at-all/",
+   "target": "https://en.wikipedia.org/wiki/Mission_of_Gravity",
+   "kind": "cites"
+  },
+  {
+   "source": "/what-if-the-alien-isnt-a-person-at-all/",
+   "target": "https://en.wikipedia.org/wiki/Cephalopod_intelligence",
+   "kind": "cites"
+  },
+  {
+   "source": "/what-if-the-alien-isnt-a-person-at-all/",
+   "target": "https://www.pnas.org/doi/10.1073/pnas.1001821107",
+   "kind": "cites"
+  },
+  {
+   "source": "/what-if-the-alien-isnt-a-person-at-all/",
+   "target": "https://astrobiology.nasa.gov/research/life/",
+   "kind": "cites"
+  },
+  {
+   "source": "/what-if-the-alien-isnt-a-person-at-all/",
+   "target": "https://plato.stanford.edu/entries/consciousness/",
+   "kind": "cites"
+  },
+  {
+   "source": "/what-if-the-alien-isnt-a-person-at-all/",
+   "target": "https://plato.stanford.edu/entries/multiple-realizability/",
+   "kind": "cites"
+  },
+  {
+   "source": "/what-if-the-alien-isnt-a-person-at-all/",
+   "target": "https://plato.stanford.edu/entries/chinese-room/",
+   "kind": "cites"
+  },
+  {
+   "source": "/what-if-the-alien-isnt-a-person-at-all/",
+   "target": "https://www.rifters.com/real/Blindsight.htm",
+   "kind": "cites"
+  },
+  {
+   "source": "/what-if-the-alien-isnt-a-person-at-all/",
+   "target": "https://english.lem.pl/works/novels/solaris",
+   "kind": "cites"
+  },
+  {
+   "source": "/what-if-the-alien-isnt-a-person-at-all/",
+   "target": "https://en.wikipedia.org/wiki/The_Black_Cloud",
+   "kind": "cites"
+  },
+  {
+   "source": "/what-if-the-alien-isnt-a-person-at-all/",
+   "target": "https://sf-encyclopedia.com/entry/aliens",
+   "kind": "cites"
+  },
+  {
+   "source": "/what-if-the-alien-isnt-a-person-at-all/",
+   "target": "https://en.wikipedia.org/wiki/Mission_of_Gravity",
+   "kind": "cites"
+  },
+  {
+   "source": "/what-if-the-alien-isnt-a-person-at-all/",
+   "target": "https://www.simonandschuster.com/books/Dragons-Egg/Robert-L-Forward/9780345435293",
+   "kind": "cites"
+  },
+  {
+   "source": "/what-if-the-alien-isnt-a-person-at-all/",
+   "target": "https://www.panmacmillan.com/authors/adrian-tchaikovsky/children-of-time/9781447273301",
+   "kind": "cites"
+  },
+  {
+   "source": "/what-if-the-alien-isnt-a-person-at-all/",
+   "target": "https://en.wikipedia.org/wiki/A_Darkling_Sea",
+   "kind": "cites"
+  },
+  {
+   "source": "/what-if-the-alien-isnt-a-person-at-all/",
+   "target": "https://www.penguinrandomhouse.com/books/610257/project-hail-mary-by-andy-weir/",
+   "kind": "cites"
+  },
+  {
+   "source": "/what-if-the-alien-isnt-a-person-at-all/",
+   "target": "https://en.wikipedia.org/wiki/Cephalopod_intelligence",
+   "kind": "cites"
+  },
+  {
+   "source": "/what-if-the-alien-isnt-a-person-at-all/",
+   "target": "https://www.pnas.org/doi/10.1073/pnas.1001821107",
+   "kind": "cites"
+  },
+  {
+   "source": "/what-if-the-alien-isnt-a-person-at-all/",
+   "target": "https://evolution.berkeley.edu/evolution-101/mechanisms-the-processes-of-evolution/convergence/",
+   "kind": "cites"
+  },
+  {
+   "source": "/what-if-the-alien-isnt-a-person-at-all/",
+   "target": "https://us.macmillan.com/books/9780812515282/afireuponthedeep",
+   "kind": "cites"
+  },
+  {
+   "source": "/what-if-the-alien-isnt-a-person-at-all/",
+   "target": "https://en.wikipedia.org/wiki/Cephalopod_intelligence",
+   "kind": "cites"
+  },
+  {
+   "source": "/what-if-the-alien-isnt-a-person-at-all/",
+   "target": "https://www.pnas.org/doi/10.1073/pnas.1001821107",
+   "kind": "cites"
+  },
+  {
+   "source": "/what-if-the-alien-isnt-a-person-at-all/",
+   "target": "https://plato.stanford.edu/entries/intentionality/",
+   "kind": "cites"
+  },
+  {
+   "source": "/what-if-the-alien-isnt-a-person-at-all/",
+   "target": "https://plato.stanford.edu/entries/cognition-animal/",
+   "kind": "cites"
+  },
+  {
+   "source": "/what-if-the-alien-isnt-a-person-at-all/",
+   "target": "https://www.chicagoreviewpress.com/roadside-picnic-products-9781613743416.php",
+   "kind": "cites"
+  },
+  {
+   "source": "/what-if-the-alien-isnt-a-person-at-all/",
+   "target": "https://english.lem.pl/works/novels/solaris",
+   "kind": "cites"
+  },
+  {
+   "source": "/what-if-the-alien-isnt-a-person-at-all/",
+   "target": "https://www.penguinrandomhouse.com/books/21018/the-sparrow-by-mary-doria-russell/",
+   "kind": "cites"
+  },
+  {
+   "source": "/what-if-the-alien-isnt-a-person-at-all/",
+   "target": "https://www.penguinrandomhouse.com/books/205661/embassytown-by-china-mieville/",
+   "kind": "cites"
+  },
+  {
+   "source": "/what-if-the-alien-isnt-a-person-at-all/",
+   "target": "https://www.simonandschuster.com/books/The-Mote-in-Gods-Eye/Larry-Niven/9780671749214",
+   "kind": "cites"
+  },
+  {
+   "source": "/what-if-the-alien-isnt-a-person-at-all/",
+   "target": "https://www.penguinrandomhouse.com/books/115655/stories-of-your-life-and-others-by-ted-chiang/",
+   "kind": "cites"
+  },
+  {
+   "source": "/what-if-the-alien-isnt-a-person-at-all/",
+   "target": "https://en.wikipedia.org/wiki/Mission_of_Gravity",
+   "kind": "cites"
+  },
+  {
+   "source": "/what-if-the-alien-isnt-a-person-at-all/",
+   "target": "https://www.simonandschuster.com/books/Dragons-Egg/Robert-L-Forward/9780345435293",
+   "kind": "cites"
+  },
+  {
+   "source": "/what-if-the-alien-isnt-a-person-at-all/",
+   "target": "https://en.wikipedia.org/wiki/A_Darkling_Sea",
+   "kind": "cites"
+  },
+  {
+   "source": "/what-if-the-alien-isnt-a-person-at-all/",
+   "target": "https://us.macmillan.com/books/9780812515282/afireuponthedeep",
+   "kind": "cites"
+  },
+  {
+   "source": "/what-if-the-alien-isnt-a-person-at-all/",
+   "target": "https://www.pnas.org/doi/10.1073/pnas.1001821107",
+   "kind": "cites"
+  },
+  {
+   "source": "/what-if-the-alien-isnt-a-person-at-all/",
+   "target": "https://www.rifters.com/real/Blindsight.htm",
+   "kind": "cites"
+  },
+  {
+   "source": "/what-if-the-alien-isnt-a-person-at-all/",
+   "target": "https://plato.stanford.edu/entries/chinese-room/",
+   "kind": "cites"
+  },
+  {
+   "source": "/what-if-the-alien-isnt-a-person-at-all/",
+   "target": "https://www.chicagoreviewpress.com/roadside-picnic-products-9781613743416.php",
+   "kind": "cites"
+  },
+  {
+   "source": "/what-if-the-alien-isnt-a-person-at-all/",
+   "target": "https://english.lem.pl/works/novels/solaris",
+   "kind": "cites"
+  },
+  {
+   "source": "/what-if-the-alien-isnt-a-person-at-all/",
+   "target": "https://www.penguinrandomhouse.com/books/21018/the-sparrow-by-mary-doria-russell/",
+   "kind": "cites"
+  },
+  {
+   "source": "/what-if-the-alien-isnt-a-person-at-all/",
+   "target": "https://science.nasa.gov/exoplanets/are-we-alone/",
+   "kind": "cites"
+  },
+  {
+   "source": "/what-if-the-alien-isnt-a-person-at-all/",
+   "target": "https://www.seti.org/technosignatures",
+   "kind": "cites"
+  },
+  {
+   "source": "/what-if-the-alien-isnt-a-person-at-all/",
+   "target": "https://astrobiology.nasa.gov/research/life/",
+   "kind": "cites"
+  },
+  {
+   "source": "/what-if-the-alien-isnt-a-person-at-all/",
+   "target": "https://en.wikipedia.org/wiki/Cephalopod_intelligence",
+   "kind": "cites"
+  },
+  {
+   "source": "/what-if-the-alien-isnt-a-person-at-all/",
+   "target": "https://evolution.berkeley.edu/evolution-101/mechanisms-the-processes-of-evolution/convergence/",
+   "kind": "cites"
+  },
+  {
+   "source": "/what-if-the-alien-isnt-a-person-at-all/",
+   "target": "https://sf-encyclopedia.com/entry/hard_sf",
+   "kind": "cites"
+  },
+  {
+   "source": "/what-if-the-alien-isnt-a-person-at-all/",
+   "target": "https://sf-encyclopedia.com/entry/first_contact",
+   "kind": "cites"
+  },
+  {
+   "source": "/could-we-actually-decode-a-message/",
+   "target": "/first-contact-with-extraterrestrial/",
+   "kind": "links_to"
+  },
+  {
+   "source": "/could-we-actually-decode-a-message/",
+   "target": "/should-we-answer/",
+   "kind": "links_to"
+  },
+  {
+   "source": "/could-we-actually-decode-a-message/",
+   "target": "/what-if-the-alien-isnt-a-person-at-all/",
+   "kind": "links_to"
+  },
+  {
+   "source": "/could-we-actually-decode-a-message/",
+   "target": "https://people.math.harvard.edu/~ctm/home/text/others/shannon/entropy/entropy.pdf",
+   "kind": "cites"
+  },
+  {
+   "source": "/could-we-actually-decode-a-message/",
+   "target": "https://plato.stanford.edu/entries/information/",
+   "kind": "cites"
+  },
+  {
+   "source": "/could-we-actually-decode-a-message/",
+   "target": "https://science.nasa.gov/exoplanets/what-is-a-light-year/",
+   "kind": "cites"
+  },
+  {
+   "source": "/could-we-actually-decode-a-message/",
+   "target": "https://science.nasa.gov/exoplanets/are-we-alone/",
+   "kind": "cites"
+  },
+  {
+   "source": "/could-we-actually-decode-a-message/",
+   "target": "https://www.nature.com/articles/184844a0",
+   "kind": "cites"
+  },
+  {
+   "source": "/could-we-actually-decode-a-message/",
+   "target": "https://www.seti.org/arecibo-message",
+   "kind": "cites"
+  },
+  {
+   "source": "/could-we-actually-decode-a-message/",
+   "target": "https://science.nasa.gov/resource/pioneer-plaque/",
+   "kind": "cites"
+  },
+  {
+   "source": "/could-we-actually-decode-a-message/",
+   "target": "https://science.nasa.gov/resource/voyager-golden-record/",
+   "kind": "cites"
+  },
+  {
+   "source": "/could-we-actually-decode-a-message/",
+   "target": "https://en.wikipedia.org/wiki/Lincos_language",
+   "kind": "cites"
+  },
+  {
+   "source": "/could-we-actually-decode-a-message/",
+   "target": "https://people.math.harvard.edu/~ctm/home/text/others/shannon/entropy/entropy.pdf",
+   "kind": "cites"
+  },
+  {
+   "source": "/could-we-actually-decode-a-message/",
+   "target": "https://plato.stanford.edu/entries/information/",
+   "kind": "cites"
+  },
+  {
+   "source": "/could-we-actually-decode-a-message/",
+   "target": "https://www.seti.org/technosignatures",
+   "kind": "cites"
+  },
+  {
+   "source": "/could-we-actually-decode-a-message/",
+   "target": "https://www.seti.org/post-detection-protocol",
+   "kind": "cites"
+  },
+  {
+   "source": "/could-we-actually-decode-a-message/",
+   "target": "https://www.seti.org/wow-signal",
+   "kind": "cites"
+  },
+  {
+   "source": "/could-we-actually-decode-a-message/",
+   "target": "https://www.seti.org/technosignatures",
+   "kind": "cites"
+  },
+  {
+   "source": "/could-we-actually-decode-a-message/",
+   "target": "https://science.nasa.gov/universe/search-for-life/searching-for-life-in-the-universe/",
+   "kind": "cites"
+  },
+  {
+   "source": "/could-we-actually-decode-a-message/",
+   "target": "https://mitpress.mit.edu/9780262621052/his-masters-voice/",
+   "kind": "cites"
+  },
+  {
+   "source": "/could-we-actually-decode-a-message/",
+   "target": "https://english.lem.pl/works/novels/solaris",
+   "kind": "cites"
+  },
+  {
+   "source": "/could-we-actually-decode-a-message/",
+   "target": "https://en.wikipedia.org/wiki/The_Listeners_(novel)",
+   "kind": "cites"
+  },
+  {
+   "source": "/could-we-actually-decode-a-message/",
+   "target": "https://en.wikipedia.org/wiki/The_Hercules_Text",
+   "kind": "cites"
+  },
+  {
+   "source": "/could-we-actually-decode-a-message/",
+   "target": "https://en.wikipedia.org/wiki/A_for_Andromeda",
+   "kind": "cites"
+  },
+  {
+   "source": "/could-we-actually-decode-a-message/",
+   "target": "https://www.simonandschuster.com/books/Contact/Carl-Sagan/9780671004101",
+   "kind": "cites"
+  },
+  {
+   "source": "/could-we-actually-decode-a-message/",
+   "target": "https://www.penguinrandomhouse.com/books/115655/stories-of-your-life-and-others-by-ted-chiang/",
+   "kind": "cites"
+  },
+  {
+   "source": "/could-we-actually-decode-a-message/",
+   "target": "https://www.penguinrandomhouse.com/books/205661/embassytown-by-china-mieville/",
+   "kind": "cites"
+  },
+  {
+   "source": "/could-we-actually-decode-a-message/",
+   "target": "https://en.wikipedia.org/wiki/A_for_Andromeda",
+   "kind": "cites"
+  },
+  {
+   "source": "/could-we-actually-decode-a-message/",
+   "target": "https://www.simonandschuster.com/books/Contact/Carl-Sagan/9780671004101",
+   "kind": "cites"
+  },
+  {
+   "source": "/could-we-actually-decode-a-message/",
+   "target": "https://science.nasa.gov/exoplanets/what-is-a-light-year/",
+   "kind": "cites"
+  },
+  {
+   "source": "/could-we-actually-decode-a-message/",
+   "target": "https://science.nasa.gov/exoplanet-catalog/proxima-centauri-b/",
+   "kind": "cites"
+  },
+  {
+   "source": "/could-we-actually-decode-a-message/",
+   "target": "https://www.seti.org/post-detection-protocol",
+   "kind": "cites"
+  },
+  {
+   "source": "/could-we-actually-decode-a-message/",
+   "target": "https://iaaseti.org/en/declaration-of-principles/",
+   "kind": "cites"
+  },
+  {
+   "source": "/could-we-actually-decode-a-message/",
+   "target": "https://us.macmillan.com/books/9780765382030/thethreebodyproblem",
+   "kind": "cites"
+  },
+  {
+   "source": "/could-we-actually-decode-a-message/",
+   "target": "https://www.simonandschuster.com/books/Dragons-Egg/Robert-L-Forward/9780345435293",
+   "kind": "cites"
+  },
+  {
+   "source": "/could-we-actually-decode-a-message/",
+   "target": "https://en.wikipedia.org/wiki/Lincos_language",
+   "kind": "cites"
+  },
+  {
+   "source": "/could-we-actually-decode-a-message/",
+   "target": "https://meti.org/",
+   "kind": "cites"
+  },
+  {
+   "source": "/could-we-actually-decode-a-message/",
+   "target": "https://sf-encyclopedia.com/entry/hard_sf",
+   "kind": "cites"
+  },
+  {
+   "source": "/could-we-actually-decode-a-message/",
+   "target": "https://www.nature.com/articles/184844a0",
+   "kind": "cites"
+  },
+  {
+   "source": "/could-we-actually-decode-a-message/",
+   "target": "https://en.wikipedia.org/wiki/Lincos_language",
+   "kind": "cites"
+  },
+  {
+   "source": "/could-we-actually-decode-a-message/",
+   "target": "https://www.seti.org/technosignatures",
+   "kind": "cites"
+  },
+  {
+   "source": "/could-we-actually-decode-a-message/",
+   "target": "https://www.seti.org/post-detection-protocol",
+   "kind": "cites"
+  },
+  {
+   "source": "/could-we-actually-decode-a-message/",
+   "target": "https://iaaseti.org/en/declaration-of-principles/",
+   "kind": "cites"
+  },
+  {
+   "source": "/could-we-actually-decode-a-message/",
+   "target": "https://science.nasa.gov/universe/search-for-life/searching-for-life-in-the-universe/",
+   "kind": "cites"
+  },
+  {
+   "source": "/could-we-actually-decode-a-message/",
+   "target": "https://science.nasa.gov/exoplanets/what-is-a-light-year/",
+   "kind": "cites"
+  },
+  {
+   "source": "/could-we-actually-decode-a-message/",
+   "target": "https://meti.org/",
+   "kind": "cites"
+  },
+  {
+   "source": "/could-we-actually-decode-a-message/",
+   "target": "https://sf-encyclopedia.com/entry/first_contact",
+   "kind": "cites"
+  },
+  {
+   "source": "/should-we-answer/",
+   "target": "/could-we-actually-decode-a-message/",
+   "kind": "links_to"
+  },
+  {
+   "source": "/should-we-answer/",
+   "target": "/first-contact-with-extraterrestrial/",
+   "kind": "links_to"
+  },
+  {
+   "source": "/should-we-answer/",
+   "target": "/what-if-the-alien-isnt-a-person-at-all/",
+   "kind": "links_to"
+  },
+  {
+   "source": "/should-we-answer/",
+   "target": "https://iaaseti.org/en/declaration-of-principles/",
+   "kind": "cites"
+  },
+  {
+   "source": "/should-we-answer/",
+   "target": "https://www.seti.org/post-detection-protocol",
+   "kind": "cites"
+  },
+  {
+   "source": "/should-we-answer/",
+   "target": "https://meti.org/",
+   "kind": "cites"
+  },
+  {
+   "source": "/should-we-answer/",
+   "target": "https://www.seti.org/technosignatures",
+   "kind": "cites"
+  },
+  {
+   "source": "/should-we-answer/",
+   "target": "https://science.nasa.gov/universe/search-for-life/searching-for-life-in-the-universe/",
+   "kind": "cites"
+  },
+  {
+   "source": "/should-we-answer/",
+   "target": "https://iaaseti.org/en/declaration-of-principles/",
+   "kind": "cites"
+  },
+  {
+   "source": "/should-we-answer/",
+   "target": "https://www.seti.org/post-detection-protocol",
+   "kind": "cites"
+  },
+  {
+   "source": "/should-we-answer/",
+   "target": "https://iaaseti.org/",
+   "kind": "cites"
+  },
+  {
+   "source": "/should-we-answer/",
+   "target": "https://iaaseti.org/en/declaration-of-principles/",
+   "kind": "cites"
+  },
+  {
+   "source": "/should-we-answer/",
+   "target": "https://www.unoosa.org/oosa/en/ourwork/spacelaw/treaties/outerspacetreaty.html",
+   "kind": "cites"
+  },
+  {
+   "source": "/should-we-answer/",
+   "target": "https://www.unoosa.org/oosa/en/ourwork/copuos/index.html",
+   "kind": "cites"
+  },
+  {
+   "source": "/should-we-answer/",
+   "target": "https://doi.org/10.1016/j.actaastro.2006.08.005",
+   "kind": "cites"
+  },
+  {
+   "source": "/should-we-answer/",
+   "target": "https://www.seti.org/arecibo-message",
+   "kind": "cites"
+  },
+  {
+   "source": "/should-we-answer/",
+   "target": "https://en.wikipedia.org/wiki/Communication_with_extraterrestrial_intelligence",
+   "kind": "cites"
+  },
+  {
+   "source": "/should-we-answer/",
+   "target": "https://arxiv.org/abs/2204.11841",
+   "kind": "cites"
+  },
+  {
+   "source": "/should-we-answer/",
+   "target": "https://en.wikipedia.org/wiki/Communication_with_extraterrestrial_intelligence",
+   "kind": "cites"
+  },
+  {
+   "source": "/should-we-answer/",
+   "target": "https://meti.org/",
+   "kind": "cites"
+  },
+  {
+   "source": "/should-we-answer/",
+   "target": "https://lifeboat.com/ex/shouting.at.the.cosmos",
+   "kind": "cites"
+  },
+  {
+   "source": "/should-we-answer/",
+   "target": "https://us.macmillan.com/books/9780765382030/thethreebodyproblem",
+   "kind": "cites"
+  },
+  {
+   "source": "/should-we-answer/",
+   "target": "https://www.seti.org/fermi-paradox",
+   "kind": "cites"
+  },
+  {
+   "source": "/should-we-answer/",
+   "target": "https://www.theguardian.com/science/2010/apr/25/stephen-hawking-aliens",
+   "kind": "cites"
+  },
+  {
+   "source": "/should-we-answer/",
+   "target": "https://www.bbc.com/news/uk-10782002",
+   "kind": "cites"
+  },
+  {
+   "source": "/should-we-answer/",
+   "target": "https://lifeboat.com/ex/shouting.at.the.cosmos",
+   "kind": "cites"
+  },
+  {
+   "source": "/should-we-answer/",
+   "target": "https://www.seti.org/fermi-paradox",
+   "kind": "cites"
+  },
+  {
+   "source": "/should-we-answer/",
+   "target": "https://en.wikipedia.org/wiki/The_Listeners_(novel)",
+   "kind": "cites"
+  },
+  {
+   "source": "/should-we-answer/",
+   "target": "https://www.simonandschuster.com/books/Contact/Carl-Sagan/9780671004101",
+   "kind": "cites"
+  },
+  {
+   "source": "/should-we-answer/",
+   "target": "https://en.wikipedia.org/wiki/A_for_Andromeda",
+   "kind": "cites"
+  },
+  {
+   "source": "/should-we-answer/",
+   "target": "https://iaaseti.org/en/declaration-of-principles/",
+   "kind": "cites"
+  },
+  {
+   "source": "/should-we-answer/",
+   "target": "https://www.unoosa.org/oosa/en/ourwork/spacelaw/treaties/outerspacetreaty.html",
+   "kind": "cites"
+  },
+  {
+   "source": "/should-we-answer/",
+   "target": "https://www.unoosa.org/oosa/en/ourwork/copuos/index.html",
+   "kind": "cites"
+  },
+  {
+   "source": "/should-we-answer/",
+   "target": "https://www.seti.org/post-detection-protocol",
+   "kind": "cites"
+  },
+  {
+   "source": "/should-we-answer/",
+   "target": "https://www.simonandschuster.com/books/Contact/Carl-Sagan/9780671004101",
+   "kind": "cites"
+  },
+  {
+   "source": "/should-we-answer/",
+   "target": "https://www.penguinrandomhouse.com/books/21018/the-sparrow-by-mary-doria-russell/",
+   "kind": "cites"
+  },
+  {
+   "source": "/should-we-answer/",
+   "target": "https://www.chicagoreviewpress.com/roadside-picnic-products-9781613743416.php",
+   "kind": "cites"
+  },
+  {
+   "source": "/should-we-answer/",
+   "target": "https://us.macmillan.com/books/9780765382030/thethreebodyproblem",
+   "kind": "cites"
+  },
+  {
+   "source": "/should-we-answer/",
+   "target": "https://iaaseti.org/en/declaration-of-principles/",
+   "kind": "cites"
+  },
+  {
+   "source": "/should-we-answer/",
+   "target": "https://doi.org/10.1016/j.actaastro.2006.08.005",
+   "kind": "cites"
+  },
+  {
+   "source": "/should-we-answer/",
+   "target": "https://mitpress.mit.edu/9780262621052/his-masters-voice/",
+   "kind": "cites"
+  },
+  {
+   "source": "/should-we-answer/",
+   "target": "https://en.wikipedia.org/wiki/The_Listeners_(novel)",
+   "kind": "cites"
+  },
+  {
+   "source": "/should-we-answer/",
+   "target": "https://www.simonandschuster.com/books/Contact/Carl-Sagan/9780671004101",
+   "kind": "cites"
+  },
+  {
+   "source": "/should-we-answer/",
+   "target": "https://en.wikipedia.org/wiki/A_for_Andromeda",
+   "kind": "cites"
+  },
+  {
+   "source": "/should-we-answer/",
+   "target": "https://www.penguinrandomhouse.com/books/21018/the-sparrow-by-mary-doria-russell/",
+   "kind": "cites"
+  },
+  {
+   "source": "/should-we-answer/",
+   "target": "https://sf-encyclopedia.com/entry/hard_sf",
+   "kind": "cites"
+  },
+  {
+   "source": "/should-we-answer/",
+   "target": "https://sf-encyclopedia.com/entry/first_contact",
+   "kind": "cites"
+  },
+  {
+   "source": "/should-we-answer/",
+   "target": "https://www.seti.org/technosignatures",
+   "kind": "cites"
+  },
+  {
+   "source": "/should-we-answer/",
+   "target": "https://science.nasa.gov/exoplanets/are-we-alone/",
+   "kind": "cites"
+  },
+  {
+   "source": "/should-we-answer/",
+   "target": "https://www.seti.org/wow-signal",
+   "kind": "cites"
+  },
+  {
+   "source": "/should-we-answer/",
+   "target": "https://www.seti.org/drake-equation",
+   "kind": "cites"
+  },
+  {
+   "source": "/should-we-answer/",
+   "target": "https://meti.org/",
+   "kind": "cites"
+  },
+  {
+   "source": "/should-we-answer/",
+   "target": "https://iaaseti.org/en/declaration-of-principles/",
+   "kind": "cites"
+  },
+  {
+   "source": "/should-we-answer/",
+   "target": "https://www.scientificamerican.com/article/should-we-send-messages-to-aliens/",
+   "kind": "cites"
+  }
+ ]
+}

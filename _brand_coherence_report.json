@@ -1,0 +1,18 @@
+{
+ "brand_config_error": "",
+ "brand_name": "Hard Contact",
+ "brand_tokens_searched": [
+  "hard",
+  "contact"
+ ],
+ "full_phrase_match_count": 1,
+ "generated_at": "2026-12-21T00:24:55",
+ "message": "Configured brand appears verbatim in page sources. evidence=index.md: \"...terrestrial/' | relative_url }}\" title=\"hard contact\" aria-label=\"open page: hard contact\">...\"",
+ "page_sources_scanned": 6,
+ "page_sources_unread": 0,
+ "page_sources_unread_paths": [],
+ "schema_version": 2,
+ "token_match_count": 5,
+ "verdict": "coherent",
+ "warning": false
+}

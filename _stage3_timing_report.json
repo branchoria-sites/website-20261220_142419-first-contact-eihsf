@@ -1,0 +1,288 @@
+{
+  "version": 1,
+  "page_count": 4,
+  "total_page_seconds": 63.6657,
+  "average_page_seconds": 15.9164,
+  "phase_totals_seconds": {
+    "media_svg": 48.1407,
+    "monetization": 13.3733,
+    "content_assembly": 0.8965,
+    "quality_write": 0.8867,
+    "internal_links": 0.1825,
+    "content_cleanup_final": 0.1691,
+    "youtube": 0.0148,
+    "content_cleanup_initial": 0.002,
+    "preparation": 0.0004
+  },
+  "slowest_pages": [
+    {
+      "base_name": "First_contact_with_extraterrestria_b12e88_alien_minds_cognition_b52a7e",
+      "level": 2,
+      "outcome": "rebuilt",
+      "total_seconds": 18.4058,
+      "phases": {
+        "preparation": 0.0001,
+        "content_cleanup_initial": 0.0006,
+        "internal_links": 0.069,
+        "content_cleanup_final": 0.045,
+        "media_svg": 12.5687,
+        "youtube": 0.0039,
+        "content_assembly": 0.2506,
+        "monetization": 5.2671,
+        "quality_write": 0.201
+      }
+    },
+    {
+      "base_name": "First_contact_with_extraterrestria_b12e88_decoding_alien_signals_3f6dad",
+      "level": 2,
+      "outcome": "rebuilt",
+      "total_seconds": 16.3081,
+      "phases": {
+        "preparation": 0.0001,
+        "content_cleanup_initial": 0.0002,
+        "internal_links": 0.0179,
+        "content_cleanup_final": 0.0324,
+        "media_svg": 12.628,
+        "youtube": 0.0027,
+        "content_assembly": 0.172,
+        "monetization": 3.3097,
+        "quality_write": 0.145
+      }
+    },
+    {
+      "base_name": "First_contact_with_extraterrestria_b12e88",
+      "level": 1,
+      "outcome": "rebuilt",
+      "total_seconds": 14.8765,
+      "phases": {
+        "preparation": 0.0001,
+        "content_cleanup_initial": 0.0006,
+        "internal_links": 0.0524,
+        "content_cleanup_final": 0.0488,
+        "media_svg": 11.4338,
+        "youtube": 0.0045,
+        "content_assembly": 0.2667,
+        "monetization": 2.7386,
+        "quality_write": 0.3311
+      }
+    },
+    {
+      "base_name": "First_contact_with_extraterrestria_b12e88_meti_reply_debate_78215f",
+      "level": 2,
+      "outcome": "rebuilt",
+      "total_seconds": 14.0753,
+      "phases": {
+        "preparation": 0.0001,
+        "content_cleanup_initial": 0.0006,
+        "internal_links": 0.0432,
+        "content_cleanup_final": 0.0429,
+        "media_svg": 11.5102,
+        "youtube": 0.0037,
+        "content_assembly": 0.2072,
+        "monetization": 2.0579,
+        "quality_write": 0.2096
+      }
+    }
+  ],
+  "pages": [
+    {
+      "base_name": "First_contact_with_extraterrestria_b12e88",
+      "level": 1,
+      "outcome": "rebuilt",
+      "total_seconds": 14.8765,
+      "phases": {
+        "preparation": 0.0001,
+        "content_cleanup_initial": 0.0006,
+        "internal_links": 0.0524,
+        "content_cleanup_final": 0.0488,
+        "media_svg": 11.4338,
+        "youtube": 0.0045,
+        "content_assembly": 0.2667,
+        "monetization": 2.7386,
+        "quality_write": 0.3311
+      }
+    },
+    {
+      "base_name": "First_contact_with_extraterrestria_b12e88_meti_reply_debate_78215f",
+      "level": 2,
+      "outcome": "rebuilt",
+      "total_seconds": 14.0753,
+      "phases": {
+        "preparation": 0.0001,
+        "content_cleanup_initial": 0.0006,
+        "internal_links": 0.0432,
+        "content_cleanup_final": 0.0429,
+        "media_svg": 11.5102,
+        "youtube": 0.0037,
+        "content_assembly": 0.2072,
+        "monetization": 2.0579,
+        "quality_write": 0.2096
+      }
+    },
+    {
+      "base_name": "First_contact_with_extraterrestria_b12e88_alien_minds_cognition_b52a7e",
+      "level": 2,
+      "outcome": "rebuilt",
+      "total_seconds": 18.4058,
+      "phases": {
+        "preparation": 0.0001,
+        "content_cleanup_initial": 0.0006,
+        "internal_links": 0.069,
+        "content_cleanup_final": 0.045,
+        "media_svg": 12.5687,
+        "youtube": 0.0039,
+        "content_assembly": 0.2506,
+        "monetization": 5.2671,
+        "quality_write": 0.201
+      }
+    },
+    {
+      "base_name": "First_contact_with_extraterrestria_b12e88_decoding_alien_signals_3f6dad",
+      "level": 2,
+      "outcome": "rebuilt",
+      "total_seconds": 16.3081,
+      "phases": {
+        "preparation": 0.0001,
+        "content_cleanup_initial": 0.0002,
+        "internal_links": 0.0179,
+        "content_cleanup_final": 0.0324,
+        "media_svg": 12.628,
+        "youtube": 0.0027,
+        "content_assembly": 0.172,
+        "monetization": 3.3097,
+        "quality_write": 0.145
+      }
+    }
+  ],
+  "timed_pages": 4,
+  "denominator_scope": "timed_pages_only",
+  "parallel": {
+    "enabled": true,
+    "mode": "process",
+    "worker_count": 3,
+    "workers_raw": "auto",
+    "max_workers": 3,
+    "progress_interval_seconds": 60.0,
+    "queued_rebuild_pages": 4,
+    "reused_pages": 0,
+    "rebuilt_pages": 4,
+    "error_pages": 0,
+    "page_work_wall_seconds": 36.9279,
+    "rebuilt_pages_per_minute": 6.4992,
+    "queued_rebuild_pages_per_minute": 6.4992,
+    "apparent_page_work_speedup": 1.7241,
+    "worker_cpu_clock": "process",
+    "worker_cpu_seconds": 44.7344,
+    "worker_process_cpu_seconds": 44.7344,
+    "worker_thread_cpu_seconds": 44.7344,
+    "worker_cpu_to_wall_ratio": 1.2114,
+    "page_work_parallel_efficiency": 0.5747,
+    "worker_cpu_per_slot": 0.4038,
+    "youtube_cache_prepare": {
+      "entries": 11,
+      "updated": false,
+      "elapsed_seconds": 0.0013
+    },
+    "process_worker_diagnostics": {
+      "completed_pages": 4,
+      "successful_pages": 4,
+      "failed_pages": 0,
+      "worker_summary": {
+        "34480": {
+          "pages": 2,
+          "successes": 2,
+          "failures": 0,
+          "total_worker_seconds": 31.199,
+          "max_worker_seconds": 16.3143,
+          "total_worker_process_cpu_seconds": 22.1563,
+          "total_worker_thread_cpu_seconds": 22.1563,
+          "total_worker_cpu_seconds": 22.1563,
+          "last_base_name": "First_contact_with_extraterrestria_b12e88_decoding_alien_signals_3f6dad"
+        },
+        "26604": {
+          "pages": 1,
+          "successes": 1,
+          "failures": 0,
+          "total_worker_seconds": 14.0821,
+          "max_worker_seconds": 14.0821,
+          "total_worker_process_cpu_seconds": 11.2812,
+          "total_worker_thread_cpu_seconds": 11.2812,
+          "total_worker_cpu_seconds": 11.2812,
+          "last_base_name": "First_contact_with_extraterrestria_b12e88_meti_reply_debate_78215f"
+        },
+        "13136": {
+          "pages": 1,
+          "successes": 1,
+          "failures": 0,
+          "total_worker_seconds": 18.4121,
+          "max_worker_seconds": 18.4121,
+          "total_worker_process_cpu_seconds": 11.2969,
+          "total_worker_thread_cpu_seconds": 11.2969,
+          "total_worker_cpu_seconds": 11.2969,
+          "last_base_name": "First_contact_with_extraterrestria_b12e88_alien_minds_cognition_b52a7e"
+        }
+      },
+      "slowest_worker_pages": [
+        {
+          "base_name": "First_contact_with_extraterrestria_b12e88_alien_minds_cognition_b52a7e",
+          "level": 2,
+          "success": true,
+          "worker_pid": 13136,
+          "worker_duration_seconds": 18.4121,
+          "worker_process_cpu_seconds": 11.2969,
+          "worker_thread_cpu_seconds": 11.2969,
+          "total_seconds": 18.4058,
+          "worker_started_at_utc": "2026-12-21T00:24:08.711886Z",
+          "worker_finished_at_utc": "2026-12-21T00:24:27.117709Z",
+          "result_merge_seconds": 0.0
+        },
+        {
+          "base_name": "First_contact_with_extraterrestria_b12e88_decoding_alien_signals_3f6dad",
+          "level": 2,
+          "success": true,
+          "worker_pid": 34480,
+          "worker_duration_seconds": 16.3143,
+          "worker_process_cpu_seconds": 11.0625,
+          "worker_thread_cpu_seconds": 11.0625,
+          "total_seconds": 16.3081,
+          "worker_started_at_utc": "2026-12-21T00:24:13.269649Z",
+          "worker_finished_at_utc": "2026-12-21T00:24:29.577750Z",
+          "result_merge_seconds": 0.0
+        },
+        {
+          "base_name": "First_contact_with_extraterrestria_b12e88",
+          "level": 1,
+          "success": true,
+          "worker_pid": 34480,
+          "worker_duration_seconds": 14.8847,
+          "worker_process_cpu_seconds": 11.0938,
+          "worker_thread_cpu_seconds": 11.0938,
+          "total_seconds": 14.8765,
+          "worker_started_at_utc": "2026-12-21T00:23:58.384555Z",
+          "worker_finished_at_utc": "2026-12-21T00:24:13.261126Z",
+          "result_merge_seconds": 0.0
+        },
+        {
+          "base_name": "First_contact_with_extraterrestria_b12e88_meti_reply_debate_78215f",
+          "level": 2,
+          "success": true,
+          "worker_pid": 26604,
+          "worker_duration_seconds": 14.0821,
+          "worker_process_cpu_seconds": 11.2812,
+          "worker_thread_cpu_seconds": 11.2812,
+          "total_seconds": 14.0753,
+          "worker_started_at_utc": "2026-12-21T00:24:03.604408Z",
+          "worker_finished_at_utc": "2026-12-21T00:24:17.679769Z",
+          "result_merge_seconds": 0.0
+        }
+      ],
+      "cpu_clock": "process",
+      "worker_cpu_seconds": 44.7344,
+      "total_worker_cpu_seconds": 44.7344,
+      "worker_process_cpu_seconds": 44.7344,
+      "worker_thread_cpu_seconds": 44.7344,
+      "total_worker_process_cpu_seconds": 44.7344,
+      "total_worker_thread_cpu_seconds": 44.7344
+    }
+  }
+}
